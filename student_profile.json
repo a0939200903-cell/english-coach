@@ -80,6 +80,12 @@
       "title": "Navigating Office Small Talk and Networking",
       "category": "Business & Daily English",
       "toeic_score": 550
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Navigating Office Small Talk and Networking",
+      "category": "Business Communication",
+      "toeic_score": 550
     }
   ],
   "vocab_bank": [
@@ -297,114 +303,116 @@
       "word": "Approachable",
       "meaning_zh": "平易近人的",
       "date": "2026-11-29"
+    },
+    {
+      "word": "Morale",
+      "meaning_zh": "士氣",
+      "date": "2026-11-30"
+    },
+    {
+      "word": "Authentic",
+      "meaning_zh": "真實的；真誠的",
+      "date": "2026-11-30"
     }
   ],
   "latest_topic": "Navigating Office Small Talk and Networking",
   "latest_questions": [
-    "What is your favorite topic to talk about when you meet someone new for the first time?",
-    "In a professional setting, how do you handle a situation where you have to talk to a client you don't know well?"
+    "What is your go-to topic when you want to start a conversation with someone you don't know well?",
+    "How do you usually handle awkward silences during a business meeting or a networking event?"
   ],
   "latest_lesson": {
     "topic_title": "Navigating Office Small Talk and Networking",
-    "category": "Business & Daily English",
-    "article": "In today’s fast-paced work environment, small talk is more than just filler; it is a vital tool for building professional relationships. Many employees feel nervous when they have to chat with colleagues or clients before a meeting begins. However, mastering this skill is actually simpler than it seems. If you find yourself in an awkward silence, just ask an open-ended question. For instance, rather than asking 'Did you have a good weekend?', you could say, 'What was the highlight of your weekend?' This small shift encourages the other person to share more details. Not only does this build rapport, but it also makes you appear more approachable. Furthermore, should you need to discuss a project, remember to keep your tone light and professional. Never underestimate the power of a genuine smile and active listening. By practicing these simple habits, you will soon find that networking becomes second nature. Whether you are grabbing a coffee in the breakroom or waiting for a Zoom call to start, these moments are perfect opportunities to grow your network. If you follow these tips, you will definitely feel more confident in any business setting.",
+    "category": "Business Communication",
+    "article": "In today’s fast-paced work environment, mastering small talk is just as important as technical skills. Many employees feel nervous when they have to chat with colleagues or clients near the coffee machine. However, casual conversation is the secret to building strong professional relationships. For instance, if you are stuck in an elevator with a manager, don't just stare at your phone. Instead, try asking about their weekend plans or a recent project. Not only does this break the ice, but it also makes you appear more approachable. Never had I realized how much a simple 'How is your day going?' could influence a team's morale until I started practicing it daily. If I were you, I would try to initiate one brief conversation with someone outside your department today. You might find that networking is less about impressing people and more about being genuinely interested in them. Remember, business is ultimately about human connection. By being authentic and showing interest, you will leave a lasting impression. So, next time you are grabbing a coffee, take a deep breath and say hello. It could be the start of a productive partnership or a new friendship.",
     "vocabulary": [
       {
-        "word": "Small talk",
-        "meaning_zh": "閒聊",
-        "example": "Small talk is a great way to break the ice before a formal meeting starts."
-      },
-      {
-        "word": "Open-ended question",
-        "meaning_zh": "開放式問題",
-        "example": "Using open-ended questions helps you learn more about your colleagues' interests."
-      },
-      {
-        "word": "Rapport",
-        "meaning_zh": "融洽關係",
-        "example": "He quickly built a good rapport with the new clients during the lunch break."
+        "word": "Break the ice",
+        "meaning_zh": "打破僵局",
+        "example": "He told a funny joke to break the ice at the start of the meeting."
       },
       {
         "word": "Approachable",
-        "meaning_zh": "平易近人的",
-        "example": "Our manager is very approachable, so feel free to share your ideas with her."
+        "meaning_zh": "平易近人的；好親近的",
+        "example": "She is a very approachable manager who always listens to her team's concerns."
       },
       {
-        "word": "Second nature",
-        "meaning_zh": "習以為常的事、第二天性",
-        "example": "After practicing for months, speaking English in meetings became second nature to him."
+        "word": "Initiate",
+        "meaning_zh": "發起；開始",
+        "example": "It is important to initiate communication before a problem gets worse."
+      },
+      {
+        "word": "Morale",
+        "meaning_zh": "士氣",
+        "example": "The team's morale improved significantly after the successful project launch."
+      },
+      {
+        "word": "Authentic",
+        "meaning_zh": "真實的；真誠的",
+        "example": "People appreciate an authentic leader who isn't afraid to show their true self."
       }
     ],
     "podcast_script": [
       {
         "speaker": "Alex",
-        "text": "Hey Maya, I read this interesting article about small talk in the office. Do you think it’s really that important?"
+        "text": "Hey Maya, I just read this interesting article about small talk in the office. Do you think it’s actually that important?"
       },
       {
         "speaker": "Maya",
-        "text": "Oh, definitely! Honestly, I used to find it quite awkward, but now I see it as a way to connect with people."
+        "text": "Oh, absolutely! Honestly, I used to be terrible at it, but it really makes a difference in how people perceive you."
       },
       {
         "speaker": "Alex",
-        "text": "I agree. The article mentioned using open-ended questions. I usually just ask 'How are you?' and get a one-word answer."
+        "text": "I get that. I usually just look at my phone when I'm waiting for the elevator. It feels safer, you know?"
       },
       {
         "speaker": "Maya",
-        "text": "Exactly! That’s a common trap. Try asking something like 'What are you working on this week?' instead."
+        "text": "I totally get why you'd do that, but it's a missed opportunity. Why not try saying something simple like, 'How's your week going?'"
       },
       {
         "speaker": "Alex",
-        "text": "That’s a great point. It makes the conversation feel much more natural, right?"
+        "text": "True. The article mentioned that if I were more proactive, I might build better connections. It sounds easy, but it’s hard to start."
       },
       {
         "speaker": "Maya",
-        "text": "For sure. It really helps to build a good rapport with your team members."
+        "text": "It’s all about practice. Never had I imagined that a two-minute chat could lead to a new project offer, but it happened to me."
       },
       {
         "speaker": "Alex",
-        "text": "What about when you’re nervous? Do you have any tips?"
+        "text": "Wow, really? That's quite impressive. I guess I should stop hiding behind my screen."
       },
       {
         "speaker": "Maya",
-        "text": "Just keep it light! And remember, active listening is just as important as speaking."
-      },
-      {
-        "speaker": "Alex",
-        "text": "True. I guess practice makes perfect, right?"
-      },
-      {
-        "speaker": "Maya",
-        "text": "Exactly, it will become second nature before you know it!"
+        "text": "Exactly! Just be yourself. People can tell when you’re being authentic, and that’s what really counts in networking."
       }
     ],
     "comprehension_quiz": [
       {
-        "question": "What does the author suggest to avoid awkward silences?",
+        "question": "What does the author suggest about small talk in the workplace?",
         "options": [
-          "Keeping the conversation focused only on work projects",
-          "Asking open-ended questions to encourage more sharing",
-          "Staying quiet until someone else starts talking",
-          "Asking simple yes or no questions"
-        ],
-        "correct_index": 1,
-        "explanation_zh": "文中提到透過開放式問題（open-ended questions）可以鼓勵對方分享更多細節，避免尷尬沈默。"
-      },
-      {
-        "question": "According to the article, why is small talk considered a 'vital tool'?",
-        "options": [
-          "It helps employees finish their work faster",
-          "It is required by company policy in most offices",
-          "It helps build professional relationships",
-          "It is the only way to get a promotion"
+          "It is a waste of time compared to technical skills.",
+          "It is only useful for managers and senior staff.",
+          "It helps in building professional relationships.",
+          "It should be avoided to maintain a serious office environment."
         ],
         "correct_index": 2,
-        "explanation_zh": "文中第一句明確指出小閒聊是建立專業人際關係的重要工具（vital tool for building professional relationships）。"
+        "explanation_zh": "文章提到閒聊是建立強大專業人際關係的秘訣，因此選項 2 是正確的。"
+      },
+      {
+        "question": "Which grammatical structure is used in the sentence: 'Never had I realized how much a simple chat could influence morale'?",
+        "options": [
+          "Passive voice",
+          "Inversion",
+          "Third conditional",
+          "Relative clause"
+        ],
+        "correct_index": 1,
+        "explanation_zh": "當句子以否定副詞（如 Never）開頭時，主詞與助動詞需要倒裝（Inversion），故選 1。"
       }
     ],
     "speaking_questions": [
-      "What is your favorite topic to talk about when you meet someone new for the first time?",
-      "In a professional setting, how do you handle a situation where you have to talk to a client you don't know well?"
+      "What is your go-to topic when you want to start a conversation with someone you don't know well?",
+      "How do you usually handle awkward silences during a business meeting or a networking event?"
     ]
   },
-  "latest_lesson_date": "2026-11-29"
+  "latest_lesson_date": "2026-11-30"
 }
