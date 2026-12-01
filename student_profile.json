@@ -86,6 +86,12 @@
       "title": "Navigating Office Small Talk and Networking",
       "category": "Business Communication",
       "toeic_score": 550
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Navigating Office Small Talk",
+      "category": "Business Communication",
+      "toeic_score": 550
     }
   ],
   "vocab_bank": [
@@ -313,106 +319,116 @@
       "word": "Authentic",
       "meaning_zh": "真實的；真誠的",
       "date": "2026-11-30"
+    },
+    {
+      "word": "Controversial",
+      "meaning_zh": "有爭議的",
+      "date": "2026-12-01"
+    },
+    {
+      "word": "Navigate",
+      "meaning_zh": "駕馭；應對（複雜情況）",
+      "date": "2026-12-01"
     }
   ],
-  "latest_topic": "Navigating Office Small Talk and Networking",
+  "latest_topic": "Navigating Office Small Talk",
   "latest_questions": [
-    "What is your go-to topic when you want to start a conversation with someone you don't know well?",
-    "How do you usually handle awkward silences during a business meeting or a networking event?"
+    "What do you usually talk about when you meet a new person at a social gathering?",
+    "If you were asked to give a presentation to a new client, how would you start a small conversation to break the ice?"
   ],
   "latest_lesson": {
-    "topic_title": "Navigating Office Small Talk and Networking",
+    "topic_title": "Navigating Office Small Talk",
     "category": "Business Communication",
-    "article": "In today’s fast-paced work environment, mastering small talk is just as important as technical skills. Many employees feel nervous when they have to chat with colleagues or clients near the coffee machine. However, casual conversation is the secret to building strong professional relationships. For instance, if you are stuck in an elevator with a manager, don't just stare at your phone. Instead, try asking about their weekend plans or a recent project. Not only does this break the ice, but it also makes you appear more approachable. Never had I realized how much a simple 'How is your day going?' could influence a team's morale until I started practicing it daily. If I were you, I would try to initiate one brief conversation with someone outside your department today. You might find that networking is less about impressing people and more about being genuinely interested in them. Remember, business is ultimately about human connection. By being authentic and showing interest, you will leave a lasting impression. So, next time you are grabbing a coffee, take a deep breath and say hello. It could be the start of a productive partnership or a new friendship.",
+    "article": "In today’s fast-paced work environment, mastering the art of small talk is just as important as meeting deadlines. Many professionals find it tricky to balance being friendly with staying professional. For instance, when you are waiting for the elevator or grabbing coffee, you might feel the need to fill the silence. Should you talk about the weather or ask about the weekend? Not only does small talk build rapport, but it also helps you understand your colleagues better. However, never should you bring up controversial topics like politics or religion in the office. If you were to focus on positive, neutral subjects, you would likely build stronger connections. Recently, a colleague of mine mentioned that he was nervous about an upcoming presentation. By simply listening and offering a few words of encouragement, I helped him feel more confident. It is not about having a deep conversation every time; rather, it is about showing that you are approachable. Remember, little interactions often lead to bigger opportunities. If you master these simple exchanges, you will navigate the office culture with ease and improve your overall job satisfaction. Keep it light, be genuine, and watch your professional network grow.",
     "vocabulary": [
       {
-        "word": "Break the ice",
-        "meaning_zh": "打破僵局",
-        "example": "He told a funny joke to break the ice at the start of the meeting."
+        "word": "Rapport",
+        "meaning_zh": "建立關係；融洽的關係",
+        "example": "Building rapport with clients is essential for long-term business success."
       },
       {
         "word": "Approachable",
-        "meaning_zh": "平易近人的；好親近的",
-        "example": "She is a very approachable manager who always listens to her team's concerns."
+        "meaning_zh": "易於親近的；友善的",
+        "example": "Our manager is very approachable, so don't hesitate to ask her questions."
       },
       {
-        "word": "Initiate",
-        "meaning_zh": "發起；開始",
-        "example": "It is important to initiate communication before a problem gets worse."
+        "word": "Controversial",
+        "meaning_zh": "有爭議的",
+        "example": "It is best to avoid controversial topics during a lunch meeting with colleagues."
       },
       {
-        "word": "Morale",
-        "meaning_zh": "士氣",
-        "example": "The team's morale improved significantly after the successful project launch."
+        "word": "Navigate",
+        "meaning_zh": "駕馭；應對（複雜情況）",
+        "example": "He knows how to navigate the complex office politics effectively."
       },
       {
-        "word": "Authentic",
-        "meaning_zh": "真實的；真誠的",
-        "example": "People appreciate an authentic leader who isn't afraid to show their true self."
+        "word": "Genuine",
+        "meaning_zh": "真誠的",
+        "example": "She showed genuine interest in my ideas, which made me feel valued."
       }
     ],
     "podcast_script": [
       {
         "speaker": "Alex",
-        "text": "Hey Maya, I just read this interesting article about small talk in the office. Do you think it’s actually that important?"
+        "text": "Hey Maya, I just read a short piece about office small talk. Honestly, I used to think it was just a waste of time."
       },
       {
         "speaker": "Maya",
-        "text": "Oh, absolutely! Honestly, I used to be terrible at it, but it really makes a difference in how people perceive you."
+        "text": "Oh, really? I actually think it’s super important. It’s how you build rapport with people you don't work with directly."
       },
       {
         "speaker": "Alex",
-        "text": "I get that. I usually just look at my phone when I'm waiting for the elevator. It feels safer, you know?"
+        "text": "I get that. But sometimes it’s awkward, right? Like, what do you even say besides 'how's the weather'?"
       },
       {
         "speaker": "Maya",
-        "text": "I totally get why you'd do that, but it's a missed opportunity. Why not try saying something simple like, 'How's your week going?'"
+        "text": "True, but you can ask about their weekend or a project they are excited about. It’s all about being approachable."
       },
       {
         "speaker": "Alex",
-        "text": "True. The article mentioned that if I were more proactive, I might build better connections. It sounds easy, but it’s hard to start."
+        "text": "That makes sense. The article mentioned that 'never should you bring up politics.' I definitely agree with that!"
       },
       {
         "speaker": "Maya",
-        "text": "It’s all about practice. Never had I imagined that a two-minute chat could lead to a new project offer, but it happened to me."
+        "text": "Exactly! Keep it neutral and light. It really helps you navigate the office environment much better."
       },
       {
         "speaker": "Alex",
-        "text": "Wow, really? That's quite impressive. I guess I should stop hiding behind my screen."
+        "text": "I guess I should try to be more social at the coffee machine instead of just looking at my phone."
       },
       {
         "speaker": "Maya",
-        "text": "Exactly! Just be yourself. People can tell when you’re being authentic, and that’s what really counts in networking."
+        "text": "Exactly! You’d be surprised how those small chats can lead to better teamwork later on."
       }
     ],
     "comprehension_quiz": [
       {
-        "question": "What does the author suggest about small talk in the workplace?",
+        "question": "According to the passage, what is a good rule for office small talk?",
         "options": [
-          "It is a waste of time compared to technical skills.",
-          "It is only useful for managers and senior staff.",
-          "It helps in building professional relationships.",
-          "It should be avoided to maintain a serious office environment."
+          "Avoid talking about work projects entirely.",
+          "Discuss controversial topics to show your personality.",
+          "Focus on neutral and positive subjects.",
+          "Keep the conversation as long as possible."
         ],
         "correct_index": 2,
-        "explanation_zh": "文章提到閒聊是建立強大專業人際關係的秘訣，因此選項 2 是正確的。"
+        "explanation_zh": "文章提到應該專注於正面且中立的話題，以建立良好的職場關係。"
       },
       {
-        "question": "Which grammatical structure is used in the sentence: 'Never had I realized how much a simple chat could influence morale'?",
+        "question": "Which of the following sentences uses the inversion structure correctly?",
         "options": [
-          "Passive voice",
-          "Inversion",
-          "Third conditional",
-          "Relative clause"
+          "Never I have talked about politics at work.",
+          "Never should you bring up politics at work.",
+          "Never you should bring up politics at work.",
+          "Never do you bringing up politics at work."
         ],
         "correct_index": 1,
-        "explanation_zh": "當句子以否定副詞（如 Never）開頭時，主詞與助動詞需要倒裝（Inversion），故選 1。"
+        "explanation_zh": "當句首使用否定副詞（如 Never）時，句子需要倒裝，即助動詞需提前至主詞之前。"
       }
     ],
     "speaking_questions": [
-      "What is your go-to topic when you want to start a conversation with someone you don't know well?",
-      "How do you usually handle awkward silences during a business meeting or a networking event?"
+      "What do you usually talk about when you meet a new person at a social gathering?",
+      "If you were asked to give a presentation to a new client, how would you start a small conversation to break the ice?"
     ]
   },
-  "latest_lesson_date": "2026-11-30"
+  "latest_lesson_date": "2026-12-01"
 }
