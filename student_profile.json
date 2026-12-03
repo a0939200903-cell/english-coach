@@ -98,6 +98,12 @@
       "title": "Balancing Work and Casual Chat",
       "category": "Business and Daily Life",
       "toeic_score": 550
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Navigating Office Small Talk and Networking",
+      "category": "Business Communication",
+      "toeic_score": 550
     }
   ],
   "vocab_bank": [
@@ -340,106 +346,121 @@
       "word": "pull off",
       "meaning_zh": "成功完成、辦到",
       "date": "2026-12-03"
+    },
+    {
+      "word": "Breakthrough",
+      "meaning_zh": "突破；重大進展",
+      "date": "2026-12-04"
+    },
+    {
+      "word": "Bump into",
+      "meaning_zh": "偶然遇見",
+      "date": "2026-12-04"
+    },
+    {
+      "word": "Pass the time",
+      "meaning_zh": "打發時間",
+      "date": "2026-12-04"
     }
   ],
-  "latest_topic": "Balancing Work and Casual Chat",
+  "latest_topic": "Navigating Office Small Talk and Networking",
   "latest_questions": [
-    "How do you usually start a casual conversation with someone you just met at a social event?",
-    "Describe a time when you had to balance casual chat and serious tasks in a professional environment. How did you handle it?"
+    "What do you usually talk about when you are chatting with your colleagues during a break?",
+    "If you were assigned to a new project with people you don't know, how would you initiate a conversation with your new team members?"
   ],
   "latest_lesson": {
-    "topic_title": "Balancing Work and Casual Chat",
-    "category": "Business and Daily Life",
-    "article": "In today's fast-paced office, grabbing a quick cup of coffee is often the best way to catch up with colleagues. Last Tuesday, Sarah ran into her manager near the pantry. Instead of just talking about the upcoming budget report, they started chatting about weekend plans. Not only did they discuss the marketing strategy, but they also shared tips on local restaurants. To pull off a successful project, building good rapport is just as important as meeting deadlines. If you were in her shoes, would you strike up a casual conversation with your boss? Rarely do people regret being friendly and approachable at work. By mixing professional duties with a little bit of casual talk, employees can create a much more relaxing and productive environment every single day.",
+    "topic_title": "Navigating Office Small Talk and Networking",
+    "category": "Business Communication",
+    "article": "In today’s fast-paced work environment, mastering the art of small talk is just as important as meeting deadlines. Many employees feel nervous when they have to chat with colleagues or clients during coffee breaks. However, small talk is not just about passing time; it is a vital tool for building professional relationships. If you were more comfortable initiating conversations, you would find networking much easier. Rarely do we realize how a simple 'How is your week going?' can open doors to new opportunities. For instance, last week, I bumped into a project manager near the breakroom. Had I stayed silent, I would have missed out on a chance to learn about a new upcoming assignment. Remember, you don't need to be an expert in every topic. The goal is to show genuine interest and be an active listener. Not only does this make you appear more approachable, but it also helps you understand the company culture better. So, next time you are standing by the water cooler, don't just check your phone. Take a deep breath and say hello. Little interactions like these often lead to the most significant career breakthroughs.",
     "vocabulary": [
       {
-        "word": "run into",
-        "meaning_zh": "偶遇、撞見",
-        "example": "I happened to run into my old friend at the grocery store yesterday."
+        "word": "Initiate",
+        "meaning_zh": "發起；開始",
+        "example": "It is important to initiate conversations with new team members to build rapport."
       },
       {
-        "word": "pull off",
-        "meaning_zh": "成功完成、辦到",
-        "example": "It was a tough presentation, but our team managed to pull it off."
+        "word": "Approachable",
+        "meaning_zh": "平易近人的；好親近的",
+        "example": "He is very approachable, so don't hesitate to ask him for help with the project."
       },
       {
-        "word": "strike up",
-        "meaning_zh": "開始（談話、友誼等）",
-        "example": "She is very outgoing and finds it easy to strike up a conversation with strangers."
+        "word": "Breakthrough",
+        "meaning_zh": "突破；重大進展",
+        "example": "This new software update is a major breakthrough for our productivity."
       },
       {
-        "word": "rapport",
-        "meaning_zh": "融洽的關係、和諧",
-        "example": "Sales representatives need to build a good rapport with their clients."
+        "word": "Bump into",
+        "meaning_zh": "偶然遇見",
+        "example": "I happened to bump into my former boss at the airport yesterday."
       },
       {
-        "word": "rarely",
-        "meaning_zh": "很少、難得（常搭配倒裝句）",
-        "example": "Rarely do we see such dedication from a new employee."
+        "word": "Pass the time",
+        "meaning_zh": "打發時間",
+        "example": "We played cards to pass the time while waiting for the delayed flight."
       }
     ],
     "podcast_script": [
       {
         "speaker": "Alex",
-        "text": "Hey Maya, did you read the short article about office chatting?"
+        "text": "Hey Maya, did you read that article about small talk in the office? It really hit home for me."
       },
       {
         "speaker": "Maya",
-        "text": "Yes, I did! It was quite interesting. You know, running into the manager by the coffee machine sounds very relatable."
+        "text": "Oh, hi Alex! Yes, I did. Honestly, I used to find office chatting so awkward, but the article makes a good point."
       },
       {
         "speaker": "Alex",
-        "text": "Totally. At first, I thought talking about non-work stuff was a waste of time, but the text says it helps build good rapport."
+        "text": "Exactly! I loved the part about how small talk isn't just about passing the time, but building real connections."
       },
       {
         "speaker": "Maya",
-        "text": "Exactly. Building rapport is essential if you want to pull off a big project smoothly."
+        "text": "Totally. I mean, if I were more confident, I'd definitely talk to the higher-ups more often."
       },
       {
         "speaker": "Alex",
-        "text": "I agree. But honestly, would you feel comfortable striking up a casual chat with the big boss?"
+        "text": "Right? And the article mentioned that 'rarely do we realize' how a simple greeting can change things."
       },
       {
         "speaker": "Maya",
-        "text": "Well, it can be a bit nerve-wracking, but rarely do people regret being friendly. As long as you keep it professional, it's fine."
+        "text": "That's a great example. I actually bumped into the marketing director yesterday just by saying hello near the coffee machine."
       },
       {
         "speaker": "Alex",
-        "text": "That makes sense. I guess I need to practice being more approachable at work."
+        "text": "See? That's a huge breakthrough! Sometimes just being approachable is the key."
       },
       {
         "speaker": "Maya",
-        "text": "You got this, Alex! Just start by saying hi during your next coffee break."
+        "text": "You're right. I'll try to put my phone away next time and just start a conversation."
       }
     ],
     "comprehension_quiz": [
       {
-        "question": "According to the article, why is building rapport important at work?",
+        "question": "What is the main purpose of small talk according to the article?",
         "options": [
-          "It helps employees finish tough projects successfully.",
-          "It guarantees a higher salary.",
-          "It allows workers to avoid meetings completely.",
-          "It reduces the need to drink coffee."
-        ],
-        "correct_index": 0,
-        "explanation_zh": "文章中提到 To pull off a successful project, building good rapport is just as important，意即建立良好關係對於成功執行專案非常重要，因此選項 (A) 為正確答案。"
-      },
-      {
-        "question": "Which of the following grammar structures is used in the article?",
-        "options": [
-          "First Conditional",
-          "Negative Inversion with 'Rarely'",
-          "Passive Causative",
-          "Future Perfect Continuous"
+          "To finish work faster",
+          "To build professional relationships",
+          "To criticize company culture",
+          "To avoid working during breaks"
         ],
         "correct_index": 1,
-        "explanation_zh": "文章中使用了 Rarely do people regret being friendly...，這是一個典型的否定副詞放句首的倒裝句結構（Negative Inversion），故選 (B)。"
+        "explanation_zh": "文章提到 small talk 不僅是為了打發時間，更是建立職業關係的重要工具。"
+      },
+      {
+        "question": "Which sentence correctly follows the grammar rule mentioned in the text: 'Rarely do we realize...'?",
+        "options": [
+          "Rarely we do realize the importance of networking.",
+          "Rarely do we realize the importance of networking.",
+          "Rarely we realize do the importance of networking.",
+          "Do rarely we realize the importance of networking."
+        ],
+        "correct_index": 1,
+        "explanation_zh": "當句首使用否定副詞（如 Rarely）時，句子必須使用倒裝結構，即助動詞 do 置於主詞 we 之前。"
       }
     ],
     "speaking_questions": [
-      "How do you usually start a casual conversation with someone you just met at a social event?",
-      "Describe a time when you had to balance casual chat and serious tasks in a professional environment. How did you handle it?"
+      "What do you usually talk about when you are chatting with your colleagues during a break?",
+      "If you were assigned to a new project with people you don't know, how would you initiate a conversation with your new team members?"
     ]
   },
-  "latest_lesson_date": "2026-12-03"
+  "latest_lesson_date": "2026-12-04"
 }
