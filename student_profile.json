@@ -101,8 +101,8 @@
     },
     {
       "date": "2026-12-04",
-      "title": "Navigating Office Small Talk and Networking",
-      "category": "Business Communication",
+      "title": "Navigating Office Communication: From Small Talk to Deadlines",
+      "category": "Business & Daily Life",
       "toeic_score": 550
     }
   ],
@@ -361,105 +361,120 @@
       "word": "Pass the time",
       "meaning_zh": "打發時間",
       "date": "2026-12-04"
+    },
+    {
+      "word": "Quarterly",
+      "meaning_zh": "每季度的",
+      "date": "2026-12-04"
+    },
+    {
+      "word": "Not only... but also",
+      "meaning_zh": "不但...而且",
+      "date": "2026-12-04"
+    },
+    {
+      "word": "Had I...",
+      "meaning_zh": "（倒裝句型）如果我當時...（用於假設語氣）",
+      "date": "2026-12-04"
     }
   ],
-  "latest_topic": "Navigating Office Small Talk and Networking",
+  "latest_topic": "Navigating Office Communication: From Small Talk to Deadlines",
   "latest_questions": [
-    "What do you usually talk about when you are chatting with your colleagues during a break?",
-    "If you were assigned to a new project with people you don't know, how would you initiate a conversation with your new team members?"
+    "How do you usually spend your time during coffee breaks or lunch at work? Do you prefer to talk to coworkers or have some quiet time?",
+    "If you were a manager, how would you encourage your team to maintain a good balance between meeting deadlines and building relationships?"
   ],
   "latest_lesson": {
-    "topic_title": "Navigating Office Small Talk and Networking",
-    "category": "Business Communication",
-    "article": "In today’s fast-paced work environment, mastering the art of small talk is just as important as meeting deadlines. Many employees feel nervous when they have to chat with colleagues or clients during coffee breaks. However, small talk is not just about passing time; it is a vital tool for building professional relationships. If you were more comfortable initiating conversations, you would find networking much easier. Rarely do we realize how a simple 'How is your week going?' can open doors to new opportunities. For instance, last week, I bumped into a project manager near the breakroom. Had I stayed silent, I would have missed out on a chance to learn about a new upcoming assignment. Remember, you don't need to be an expert in every topic. The goal is to show genuine interest and be an active listener. Not only does this make you appear more approachable, but it also helps you understand the company culture better. So, next time you are standing by the water cooler, don't just check your phone. Take a deep breath and say hello. Little interactions like these often lead to the most significant career breakthroughs.",
+    "topic_title": "Navigating Office Communication: From Small Talk to Deadlines",
+    "category": "Business & Daily Life",
+    "article": "In a modern office, balancing professional demands with lighthearted small talk is a key skill. Many employees feel pressured to stay strictly on task, yet building rapport with colleagues often happens during coffee breaks. Last week, I was working on a tight deadline for our quarterly report. I was so stressed that I nearly ignored my coworker Sarah when she asked about my weekend. Only after I finished the report did I realize how rude I must have appeared. Not only is it important to complete your assignments on time, but it is also vital to maintain human connections. If I had taken a moment to chat, I would have felt more refreshed. In the future, I plan to manage my time better so I don't have to choose between being productive and being friendly. Remember, had I been more organized, I wouldn't have been so overwhelmed. Work isn't just about the numbers; it is about the people you work with every day. Striking a balance is difficult, but it is necessary for long-term success. Never underestimate the power of a simple 'How are you?' to brighten someone's day and improve your own office experience.",
     "vocabulary": [
       {
-        "word": "Initiate",
-        "meaning_zh": "發起；開始",
-        "example": "It is important to initiate conversations with new team members to build rapport."
+        "word": "Rapport",
+        "meaning_zh": "融洽關係",
+        "example": "It is essential to build a good rapport with your new clients during the first meeting."
       },
       {
-        "word": "Approachable",
-        "meaning_zh": "平易近人的；好親近的",
-        "example": "He is very approachable, so don't hesitate to ask him for help with the project."
+        "word": "Quarterly",
+        "meaning_zh": "每季度的",
+        "example": "We have a quarterly review to discuss our progress and adjust our goals."
       },
       {
-        "word": "Breakthrough",
-        "meaning_zh": "突破；重大進展",
-        "example": "This new software update is a major breakthrough for our productivity."
+        "word": "Underestimate",
+        "meaning_zh": "低估",
+        "example": "Don't underestimate the difficulty of this project; it requires careful planning."
       },
       {
-        "word": "Bump into",
-        "meaning_zh": "偶然遇見",
-        "example": "I happened to bump into my former boss at the airport yesterday."
+        "word": "Not only... but also",
+        "meaning_zh": "不但...而且",
+        "example": "She is not only a talented designer but also a great leader."
       },
       {
-        "word": "Pass the time",
-        "meaning_zh": "打發時間",
-        "example": "We played cards to pass the time while waiting for the delayed flight."
+        "word": "Had I...",
+        "meaning_zh": "（倒裝句型）如果我當時...（用於假設語氣）",
+        "example": "Had I known about the traffic, I would have left home earlier."
       }
     ],
     "podcast_script": [
       {
         "speaker": "Alex",
-        "text": "Hey Maya, did you read that article about small talk in the office? It really hit home for me."
+        "text": "Hey Maya, I just read this interesting article about balancing small talk and deadlines at work. Do you ever struggle with that?"
       },
       {
         "speaker": "Maya",
-        "text": "Oh, hi Alex! Yes, I did. Honestly, I used to find office chatting so awkward, but the article makes a good point."
+        "text": "Oh, definitely, Alex. Sometimes I get so focused on my tasks that I feel like I'm ignoring everyone around me."
       },
       {
         "speaker": "Alex",
-        "text": "Exactly! I loved the part about how small talk isn't just about passing the time, but building real connections."
+        "text": "Exactly! The article mentioned that building rapport is just as important as finishing the report on time."
       },
       {
         "speaker": "Maya",
-        "text": "Totally. I mean, if I were more confident, I'd definitely talk to the higher-ups more often."
+        "text": "I agree, but it's tough when you're under pressure. Like, if I had more time, I'd love to chat more, but the workload is crazy."
       },
       {
         "speaker": "Alex",
-        "text": "Right? And the article mentioned that 'rarely do we realize' how a simple greeting can change things."
+        "text": "True. The author used a cool grammar structure: 'Had I been more organized, I wouldn't have been so overwhelmed.' It's a bit formal, right?"
       },
       {
         "speaker": "Maya",
-        "text": "That's a great example. I actually bumped into the marketing director yesterday just by saying hello near the coffee machine."
+        "text": "Yeah, it sounds professional. It's a good way to reflect on mistakes without sounding too negative."
       },
       {
         "speaker": "Alex",
-        "text": "See? That's a huge breakthrough! Sometimes just being approachable is the key."
+        "text": "For sure. I think I'll try to be more friendly next week, even if I'm busy."
       },
       {
         "speaker": "Maya",
-        "text": "You're right. I'll try to put my phone away next time and just start a conversation."
+        "text": "That's a great mindset. A quick 'how are you' goes a long way in keeping the office atmosphere positive."
       }
     ],
     "comprehension_quiz": [
       {
-        "question": "What is the main purpose of small talk according to the article?",
+        "question": "What is the main point of the article?",
         "options": [
-          "To finish work faster",
-          "To build professional relationships",
-          "To criticize company culture",
-          "To avoid working during breaks"
+          "Completing reports is the only thing that matters.",
+          "Small talk is a waste of time in a professional office.",
+          "Balancing productivity and social interaction is important for success.",
+          "Employees should avoid talking to coworkers to finish work faster."
         ],
-        "correct_index": 1,
-        "explanation_zh": "文章提到 small talk 不僅是為了打發時間，更是建立職業關係的重要工具。"
+        "correct_index": 2,
+        "explanation_zh": "文章強調在職場中，在完成工作任務（生產力）與與同事建立關係（社交）之間取得平衡是成功的關鍵。"
       },
       {
-        "question": "Which sentence correctly follows the grammar rule mentioned in the text: 'Rarely do we realize...'?",
+        "question": "Which sentence correctly uses the inversion structure mentioned in the text?",
         "options": [
-          "Rarely we do realize the importance of networking.",
-          "Rarely do we realize the importance of networking.",
-          "Rarely we realize do the importance of networking.",
-          "Do rarely we realize the importance of networking."
+          "If I had known, I would have told you.",
+          "Had I known, I would have told you.",
+          "I had known, I would have told you.",
+          "Known I had, I would have told you."
         ],
         "correct_index": 1,
-        "explanation_zh": "當句首使用否定副詞（如 Rarely）時，句子必須使用倒裝結構，即助動詞 do 置於主詞 we 之前。"
+        "explanation_zh": "選項 1 是正確的條件句，但選項 2 使用了倒裝句型 'Had I...'，這與文中提到的進階語法結構一致。"
       }
     ],
     "speaking_questions": [
-      "What do you usually talk about when you are chatting with your colleagues during a break?",
-      "If you were assigned to a new project with people you don't know, how would you initiate a conversation with your new team members?"
+      "How do you usually spend your time during coffee breaks or lunch at work? Do you prefer to talk to coworkers or have some quiet time?",
+      "If you were a manager, how would you encourage your team to maintain a good balance between meeting deadlines and building relationships?"
     ]
   },
   "latest_lesson_date": "2026-12-04"
