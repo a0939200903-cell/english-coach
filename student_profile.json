@@ -104,6 +104,12 @@
       "title": "Navigating Office Communication: From Small Talk to Deadlines",
       "category": "Business & Daily Life",
       "toeic_score": 550
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Navigating Office Small Talk and Networking",
+      "category": "Business Communication",
+      "toeic_score": 550
     }
   ],
   "vocab_bank": [
@@ -378,104 +384,104 @@
       "date": "2026-12-04"
     }
   ],
-  "latest_topic": "Navigating Office Communication: From Small Talk to Deadlines",
+  "latest_topic": "Navigating Office Small Talk and Networking",
   "latest_questions": [
-    "How do you usually spend your time during coffee breaks or lunch at work? Do you prefer to talk to coworkers or have some quiet time?",
-    "If you were a manager, how would you encourage your team to maintain a good balance between meeting deadlines and building relationships?"
+    "What is one topic you usually talk about when you meet a new person at a social gathering?",
+    "If you were asked to give a short introduction about yourself at a new job, what three things would you highlight?"
   ],
   "latest_lesson": {
-    "topic_title": "Navigating Office Communication: From Small Talk to Deadlines",
-    "category": "Business & Daily Life",
-    "article": "In a modern office, balancing professional demands with lighthearted small talk is a key skill. Many employees feel pressured to stay strictly on task, yet building rapport with colleagues often happens during coffee breaks. Last week, I was working on a tight deadline for our quarterly report. I was so stressed that I nearly ignored my coworker Sarah when she asked about my weekend. Only after I finished the report did I realize how rude I must have appeared. Not only is it important to complete your assignments on time, but it is also vital to maintain human connections. If I had taken a moment to chat, I would have felt more refreshed. In the future, I plan to manage my time better so I don't have to choose between being productive and being friendly. Remember, had I been more organized, I wouldn't have been so overwhelmed. Work isn't just about the numbers; it is about the people you work with every day. Striking a balance is difficult, but it is necessary for long-term success. Never underestimate the power of a simple 'How are you?' to brighten someone's day and improve your own office experience.",
+    "topic_title": "Navigating Office Small Talk and Networking",
+    "category": "Business Communication",
+    "article": "In today’s fast-paced workplace, mastering small talk is more than just being polite; it is a key skill for career growth. Whether you are at a coffee station or a formal networking event, the ability to strike up a conversation can open many doors. However, many professionals feel nervous about what to say. If only I had known how important networking was earlier, I would have spent more time chatting with colleagues instead of just staring at my computer. Not only is building rapport essential for team projects, but it also helps you stay informed about company updates. If you were to attend a conference next week, would you feel comfortable introducing yourself to a stranger? The secret is to keep it simple. Start by asking open-ended questions like, 'What are you working on these days?' or 'How did you get started in this industry?' Remember, rarely does a great opportunity come to those who stay silent. By practicing these small interactions, you will find that networking becomes second nature. Never underestimate the power of a friendly 'hello'—it could be the start of your next big project or a lasting professional friendship.",
     "vocabulary": [
       {
-        "word": "Rapport",
-        "meaning_zh": "融洽關係",
-        "example": "It is essential to build a good rapport with your new clients during the first meeting."
+        "word": "Strike up",
+        "meaning_zh": "開始（對話、友誼等）",
+        "example": "He tried to strike up a conversation with his neighbor on the train."
       },
       {
-        "word": "Quarterly",
-        "meaning_zh": "每季度的",
-        "example": "We have a quarterly review to discuss our progress and adjust our goals."
+        "word": "Rapport",
+        "meaning_zh": "融洽的關係",
+        "example": "She has a great rapport with her clients, which makes her a top salesperson."
+      },
+      {
+        "word": "Open-ended",
+        "meaning_zh": "開放式的（問題，無法用是或否回答）",
+        "example": "To get more information, try asking open-ended questions during the interview."
+      },
+      {
+        "word": "Second nature",
+        "meaning_zh": "習以為常的事，第二天性",
+        "example": "After driving for years, shifting gears becomes second nature."
       },
       {
         "word": "Underestimate",
         "meaning_zh": "低估",
-        "example": "Don't underestimate the difficulty of this project; it requires careful planning."
-      },
-      {
-        "word": "Not only... but also",
-        "meaning_zh": "不但...而且",
-        "example": "She is not only a talented designer but also a great leader."
-      },
-      {
-        "word": "Had I...",
-        "meaning_zh": "（倒裝句型）如果我當時...（用於假設語氣）",
-        "example": "Had I known about the traffic, I would have left home earlier."
+        "example": "Never underestimate the impact of a positive attitude in the workplace."
       }
     ],
     "podcast_script": [
       {
         "speaker": "Alex",
-        "text": "Hey Maya, I just read this interesting article about balancing small talk and deadlines at work. Do you ever struggle with that?"
+        "text": "Hey Maya, I was just reading this article about office small talk. Do you find it easy to chat with people you don't know well?"
       },
       {
         "speaker": "Maya",
-        "text": "Oh, definitely, Alex. Sometimes I get so focused on my tasks that I feel like I'm ignoring everyone around me."
+        "text": "Honestly, Alex? Not really. It’s always a bit awkward at first, isn't it?"
       },
       {
         "speaker": "Alex",
-        "text": "Exactly! The article mentioned that building rapport is just as important as finishing the report on time."
+        "text": "Totally. The article says that if only I had realized the value of networking sooner, I would be better at it now."
       },
       {
         "speaker": "Maya",
-        "text": "I agree, but it's tough when you're under pressure. Like, if I had more time, I'd love to chat more, but the workload is crazy."
+        "text": "I feel the same way. I used to just bury my head in my laptop, but now I try to ask those open-ended questions mentioned in the text."
       },
       {
         "speaker": "Alex",
-        "text": "True. The author used a cool grammar structure: 'Had I been more organized, I wouldn't have been so overwhelmed.' It's a bit formal, right?"
+        "text": "That’s a good point. Like, instead of just saying 'Hi,' you ask 'What project are you working on?'"
       },
       {
         "speaker": "Maya",
-        "text": "Yeah, it sounds professional. It's a good way to reflect on mistakes without sounding too negative."
+        "text": "Exactly. It takes the pressure off. And rarely does someone react negatively to a friendly question."
       },
       {
         "speaker": "Alex",
-        "text": "For sure. I think I'll try to be more friendly next week, even if I'm busy."
+        "text": "True. I guess it just takes practice until it becomes second nature."
       },
       {
         "speaker": "Maya",
-        "text": "That's a great mindset. A quick 'how are you' goes a long way in keeping the office atmosphere positive."
+        "text": "For sure. Next time we have a team lunch, let's challenge ourselves to talk to someone new!"
       }
     ],
     "comprehension_quiz": [
       {
-        "question": "What is the main point of the article?",
+        "question": "According to the article, why is small talk considered important in the workplace?",
         "options": [
-          "Completing reports is the only thing that matters.",
-          "Small talk is a waste of time in a professional office.",
-          "Balancing productivity and social interaction is important for success.",
-          "Employees should avoid talking to coworkers to finish work faster."
+          "It helps you finish your work faster.",
+          "It is required by company policy.",
+          "It helps build rapport and can lead to professional opportunities.",
+          "It is the best way to avoid meeting with your boss."
         ],
         "correct_index": 2,
-        "explanation_zh": "文章強調在職場中，在完成工作任務（生產力）與與同事建立關係（社交）之間取得平衡是成功的關鍵。"
+        "explanation_zh": "文章提到建立融洽關係（rapport）對於團隊合作及職業發展至關重要，因此選項 2 正確。"
       },
       {
-        "question": "Which sentence correctly uses the inversion structure mentioned in the text?",
+        "question": "Which sentence from the text uses an advanced grammatical structure (inversion)?",
         "options": [
-          "If I had known, I would have told you.",
-          "Had I known, I would have told you.",
-          "I had known, I would have told you.",
-          "Known I had, I would have told you."
+          "If only I had known how important networking was earlier.",
+          "Rarely does a great opportunity come to those who stay silent.",
+          "The secret is to keep it simple.",
+          "Never underestimate the power of a friendly hello."
         ],
         "correct_index": 1,
-        "explanation_zh": "選項 1 是正確的條件句，但選項 2 使用了倒裝句型 'Had I...'，這與文中提到的進階語法結構一致。"
+        "explanation_zh": "Rarely 放在句首時，主詞與助動詞需要倒裝（does a great opportunity come），這是典型的倒裝句結構。"
       }
     ],
     "speaking_questions": [
-      "How do you usually spend your time during coffee breaks or lunch at work? Do you prefer to talk to coworkers or have some quiet time?",
-      "If you were a manager, how would you encourage your team to maintain a good balance between meeting deadlines and building relationships?"
+      "What is one topic you usually talk about when you meet a new person at a social gathering?",
+      "If you were asked to give a short introduction about yourself at a new job, what three things would you highlight?"
     ]
   },
-  "latest_lesson_date": "2026-12-04"
+  "latest_lesson_date": "2026-12-05"
 }
