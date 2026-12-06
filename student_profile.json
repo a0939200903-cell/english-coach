@@ -110,6 +110,12 @@
       "title": "Navigating Office Small Talk and Networking",
       "category": "Business Communication",
       "toeic_score": 550
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Navigating Office Small Talk and Scheduling",
+      "category": "Business Communication",
+      "toeic_score": 550
     }
   ],
   "vocab_bank": [
@@ -382,106 +388,121 @@
       "word": "Had I...",
       "meaning_zh": "（倒裝句型）如果我當時...（用於假設語氣）",
       "date": "2026-12-04"
+    },
+    {
+      "word": "water-cooler talk",
+      "meaning_zh": "辦公室閒聊",
+      "date": "2026-12-06"
+    },
+    {
+      "word": "jam-packed",
+      "meaning_zh": "塞滿的、非常忙碌的",
+      "date": "2026-12-06"
+    },
+    {
+      "word": "catch up on",
+      "meaning_zh": "更新進度、了解最新情況",
+      "date": "2026-12-06"
     }
   ],
-  "latest_topic": "Navigating Office Small Talk and Networking",
+  "latest_topic": "Navigating Office Small Talk and Scheduling",
   "latest_questions": [
-    "What is one topic you usually talk about when you meet a new person at a social gathering?",
-    "If you were asked to give a short introduction about yourself at a new job, what three things would you highlight?"
+    "What is your favorite way to start a casual conversation with a new colleague?",
+    "If your manager asks you to take on an extra project when your schedule is already jam-packed, how would you politely decline or negotiate?"
   ],
   "latest_lesson": {
-    "topic_title": "Navigating Office Small Talk and Networking",
+    "topic_title": "Navigating Office Small Talk and Scheduling",
     "category": "Business Communication",
-    "article": "In today’s fast-paced workplace, mastering small talk is more than just being polite; it is a key skill for career growth. Whether you are at a coffee station or a formal networking event, the ability to strike up a conversation can open many doors. However, many professionals feel nervous about what to say. If only I had known how important networking was earlier, I would have spent more time chatting with colleagues instead of just staring at my computer. Not only is building rapport essential for team projects, but it also helps you stay informed about company updates. If you were to attend a conference next week, would you feel comfortable introducing yourself to a stranger? The secret is to keep it simple. Start by asking open-ended questions like, 'What are you working on these days?' or 'How did you get started in this industry?' Remember, rarely does a great opportunity come to those who stay silent. By practicing these small interactions, you will find that networking becomes second nature. Never underestimate the power of a friendly 'hello'—it could be the start of your next big project or a lasting professional friendship.",
+    "article": "In today’s fast-paced work environment, building rapport with colleagues is just as important as meeting deadlines. However, many employees feel awkward when transitioning from casual water-cooler talk to formal business discussions. For instance, if you want to invite a coworker to discuss a project, you shouldn't just blurt out, 'I need to talk to you.' Instead, try a softer approach: 'Do you have a moment to catch up on the quarterly report?' Not only does this sound more professional, but it also shows respect for their time. Interestingly, rarely do we consider how much our tone influences these interactions. Had I known the importance of active listening earlier in my career, I would have avoided many misunderstandings. When you are scheduling a meeting, being specific is key. Avoid vague phrases like 'sometime next week.' Instead, suggest a concrete time: 'Would Tuesday afternoon work for you, or is your schedule already jam-packed?' By mastering these simple yet effective communication habits, you can build stronger professional relationships and ensure your daily interactions remain productive and stress-free. Remember, confidence comes from practice, so don't be afraid to test these phrases during your next coffee break.",
     "vocabulary": [
       {
-        "word": "Strike up",
-        "meaning_zh": "開始（對話、友誼等）",
-        "example": "He tried to strike up a conversation with his neighbor on the train."
+        "word": "build rapport",
+        "meaning_zh": "建立良好關係",
+        "example": "It is essential to build rapport with new clients during the first meeting."
       },
       {
-        "word": "Rapport",
-        "meaning_zh": "融洽的關係",
-        "example": "She has a great rapport with her clients, which makes her a top salesperson."
+        "word": "water-cooler talk",
+        "meaning_zh": "辦公室閒聊",
+        "example": "Most of the office gossip happens during water-cooler talk in the breakroom."
       },
       {
-        "word": "Open-ended",
-        "meaning_zh": "開放式的（問題，無法用是或否回答）",
-        "example": "To get more information, try asking open-ended questions during the interview."
+        "word": "jam-packed",
+        "meaning_zh": "塞滿的、非常忙碌的",
+        "example": "My schedule is jam-packed this week, so I cannot take on new tasks."
       },
       {
-        "word": "Second nature",
-        "meaning_zh": "習以為常的事，第二天性",
-        "example": "After driving for years, shifting gears becomes second nature."
+        "word": "rarely",
+        "meaning_zh": "很少地（用於句首需倒裝）",
+        "example": "Rarely do we find such a talented candidate for this entry-level position."
       },
       {
-        "word": "Underestimate",
-        "meaning_zh": "低估",
-        "example": "Never underestimate the impact of a positive attitude in the workplace."
+        "word": "catch up on",
+        "meaning_zh": "更新進度、了解最新情況",
+        "example": "Let's grab a coffee to catch up on the latest marketing project."
       }
     ],
     "podcast_script": [
       {
         "speaker": "Alex",
-        "text": "Hey Maya, I was just reading this article about office small talk. Do you find it easy to chat with people you don't know well?"
+        "text": "Hey Maya, do you ever feel like office small talk is harder than the actual work?"
       },
       {
         "speaker": "Maya",
-        "text": "Honestly, Alex? Not really. It’s always a bit awkward at first, isn't it?"
+        "text": "Oh, definitely! It’s tricky to strike the right balance between being friendly and staying professional."
       },
       {
         "speaker": "Alex",
-        "text": "Totally. The article says that if only I had realized the value of networking sooner, I would be better at it now."
+        "text": "Exactly. I read that using softer phrases makes a huge difference, like asking 'Do you have a moment?' instead of just demanding time."
       },
       {
         "speaker": "Maya",
-        "text": "I feel the same way. I used to just bury my head in my laptop, but now I try to ask those open-ended questions mentioned in the text."
+        "text": "That's a great point. It shows you respect their workload. I usually try to be specific with scheduling too."
       },
       {
         "speaker": "Alex",
-        "text": "That’s a good point. Like, instead of just saying 'Hi,' you ask 'What project are you working on?'"
+        "text": "Right, like avoiding 'sometime next week' and suggesting a concrete time. It saves so much back-and-forth emailing."
       },
       {
         "speaker": "Maya",
-        "text": "Exactly. It takes the pressure off. And rarely does someone react negatively to a friendly question."
+        "text": "Totally. Also, the article mentioned using inversion, like 'Rarely do we consider our tone.' It sounds a bit formal but quite sophisticated."
       },
       {
         "speaker": "Alex",
-        "text": "True. I guess it just takes practice until it becomes second nature."
+        "text": "True, though I think I'd stick to simpler language for daily chats. I don't want to sound like a textbook!"
       },
       {
         "speaker": "Maya",
-        "text": "For sure. Next time we have a team lunch, let's challenge ourselves to talk to someone new!"
+        "text": "Haha, fair enough. But it’s good to have those tools in your back pocket for important meetings."
       }
     ],
     "comprehension_quiz": [
       {
-        "question": "According to the article, why is small talk considered important in the workplace?",
+        "question": "What does the author suggest when inviting a coworker to discuss a project?",
         "options": [
-          "It helps you finish your work faster.",
-          "It is required by company policy.",
-          "It helps build rapport and can lead to professional opportunities.",
-          "It is the best way to avoid meeting with your boss."
-        ],
-        "correct_index": 2,
-        "explanation_zh": "文章提到建立融洽關係（rapport）對於團隊合作及職業發展至關重要，因此選項 2 正確。"
-      },
-      {
-        "question": "Which sentence from the text uses an advanced grammatical structure (inversion)?",
-        "options": [
-          "If only I had known how important networking was earlier.",
-          "Rarely does a great opportunity come to those who stay silent.",
-          "The secret is to keep it simple.",
-          "Never underestimate the power of a friendly hello."
+          "Demand their immediate attention to save time.",
+          "Use a polite, specific request to show respect for their time.",
+          "Avoid discussing work projects during water-cooler talk.",
+          "Always send an email instead of talking in person."
         ],
         "correct_index": 1,
-        "explanation_zh": "Rarely 放在句首時，主詞與助動詞需要倒裝（does a great opportunity come），這是典型的倒裝句結構。"
+        "explanation_zh": "文中提到應使用較委婉的方式，如 'Do you have a moment...'，這顯示對對方時間的尊重。"
+      },
+      {
+        "question": "Which sentence correctly uses the advanced grammatical structure mentioned in the text?",
+        "options": [
+          "Rarely we do consider our tone.",
+          "Rarely do we consider our tone.",
+          "We rarely do consider our tone.",
+          "Do rarely we consider our tone."
+        ],
+        "correct_index": 1,
+        "explanation_zh": "當 'Rarely' 置於句首時，句子需採用倒裝句法，即助動詞 'do' 需置於主詞 'we' 之前。"
       }
     ],
     "speaking_questions": [
-      "What is one topic you usually talk about when you meet a new person at a social gathering?",
-      "If you were asked to give a short introduction about yourself at a new job, what three things would you highlight?"
+      "What is your favorite way to start a casual conversation with a new colleague?",
+      "If your manager asks you to take on an extra project when your schedule is already jam-packed, how would you politely decline or negotiate?"
     ]
   },
-  "latest_lesson_date": "2026-12-05"
+  "latest_lesson_date": "2026-12-06"
 }
