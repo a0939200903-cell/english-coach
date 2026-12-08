@@ -122,6 +122,12 @@
       "title": "Navigating Office Small Talk and Networking",
       "category": "Business & Daily Life",
       "toeic_score": 550
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Balancing Daily Work and Personal Life",
+      "category": "Business and Daily Conversation",
+      "toeic_score": 550
     }
   ],
   "vocab_bank": [
@@ -429,114 +435,130 @@
       "word": "comfort zone",
       "meaning_zh": "舒適圈",
       "date": "2026-12-07"
+    },
+    {
+      "word": "exhausted",
+      "meaning_zh": "筋疲力竭的、非常累的",
+      "date": "2026-12-08"
+    },
+    {
+      "word": "set boundaries",
+      "meaning_zh": "設定界線",
+      "date": "2026-12-08"
+    },
+    {
+      "word": "prioritize",
+      "meaning_zh": "把...排優先順序",
+      "date": "2026-12-08"
+    },
+    {
+      "word": "burnout",
+      "meaning_zh": "過勞、職業倦怠",
+      "date": "2026-12-08"
     }
   ],
-  "latest_topic": "Navigating Office Small Talk and Networking",
+  "latest_topic": "Balancing Daily Work and Personal Life",
   "latest_questions": [
-    "What is your favorite way to start a conversation when you meet someone new at a party?",
-    "How do you usually handle small talk with your colleagues during lunch breaks at work?"
+    "How do you usually relax after a long and tiring day at work or school?",
+    "In a professional environment, what are some effective ways to manage your time and avoid burnout?"
   ],
   "latest_lesson": {
-    "topic_title": "Navigating Office Small Talk and Networking",
-    "category": "Business & Daily Life",
-    "article": "In today’s fast-paced office environment, mastering the art of small talk is just as crucial as meeting your project deadlines. Many professionals feel anxious about initiating conversations, especially during coffee breaks or networking events. However, you don't need to be an expert to make a good impression. The trick is to keep things light and avoid controversial topics. For instance, instead of diving into complex market analysis, try asking a colleague about their weekend plans or how they are settling into a new project. Not only does this build rapport, but it also creates a relaxed atmosphere where collaboration can thrive. Remember, rarely does a successful partnership start with a formal presentation; more often, it begins with a simple, 'How is your day going?' If you find yourself at a networking mixer, don't just stand in the corner. If only you could step out of your comfort zone, you would discover that most people are just as nervous as you are. By listening actively and showing genuine interest in others, you will find that building professional relationships becomes much easier over time. Consistency is key, so start small and watch your confidence grow.",
+    "topic_title": "Balancing Daily Work and Personal Life",
+    "category": "Business and Daily Conversation",
+    "article": "Many office workers struggle to find a good balance between their professional duties and personal lives. Yesterday, Alex ran into Maya at a coffee shop and they started chatting about how busy things have been. Maya mentioned that she had to stay late at the office again. Not only was she exhausted, but she also missed dinner with her family. Alex suggested that she should set clear boundaries. If she leaves the office on time more often, she will have more energy for her hobbies. To achieve this, employees must prioritize their tasks efficiently. By doing so, they can improve productivity while avoiding burnout. Balancing your schedule is not easy, but it is totally worth it in the long run.",
     "vocabulary": [
       {
-        "word": "rapport",
-        "meaning_zh": "融洽關係",
-        "example": "We quickly built a good rapport with the new clients during the lunch meeting."
+        "word": "run into",
+        "meaning_zh": "偶遇、撞見",
+        "example": "I ran into my former boss at the supermarket yesterday."
       },
       {
-        "word": "thrive",
-        "meaning_zh": "茁壯成長、興旺",
-        "example": "The company continues to thrive despite the economic downturn."
+        "word": "exhausted",
+        "meaning_zh": "筋疲力竭的、非常累的",
+        "example": "She felt completely exhausted after working for ten hours straight."
       },
       {
-        "word": "settle into",
-        "meaning_zh": "適應（新環境、新工作）",
-        "example": "It took me a few weeks to settle into my new role as a team leader."
+        "word": "set boundaries",
+        "meaning_zh": "設定界線",
+        "example": "It is important to set boundaries between your work life and personal life."
       },
       {
-        "word": "mixer",
-        "meaning_zh": "社交聚會",
-        "example": "There is a networking mixer tonight for everyone in the marketing department."
+        "word": "prioritize",
+        "meaning_zh": "把...排優先順序",
+        "example": "You need to prioritize your tasks before the morning meeting."
       },
       {
-        "word": "comfort zone",
-        "meaning_zh": "舒適圈",
-        "example": "To improve your English, you need to step out of your comfort zone and speak more often."
+        "word": "burnout",
+        "meaning_zh": "過勞、職業倦怠",
+        "example": "Taking regular breaks can help prevent mental burnout."
       }
     ],
     "podcast_script": [
       {
         "speaker": "Alex",
-        "text": "Hey Maya, I just read a piece about small talk in the office. It’s actually pretty interesting."
+        "text": "Hey Maya, I am so glad I ran into you today! How have things been at work lately?"
       },
       {
         "speaker": "Maya",
-        "text": "Oh, really? I used to find that super awkward. What does it say?"
+        "text": "Hey Alex. To be honest, I am pretty exhausted. I had to stay late at the office three times this week."
       },
       {
         "speaker": "Alex",
-        "text": "It says it's crucial for building rapport. Instead of jumping into work, just ask about their day."
+        "text": "Oh no, that sounds rough. Did you finish all your projects?"
       },
       {
         "speaker": "Maya",
-        "text": "That makes sense. I guess I was always too focused on the project deadlines."
+        "text": "Sort of, but not only was I tired, I also missed dinner with my family two nights in a row."
       },
       {
         "speaker": "Alex",
-        "text": "Exactly. If only you could relax a bit, you would find people are actually quite friendly."
+        "text": "You really need to set clear boundaries with your boss, you know."
       },
       {
         "speaker": "Maya",
-        "text": "True. By the way, are you going to that networking mixer this Friday?"
+        "text": "You are right. If I leave the office on time more often, I will have more energy for myself."
       },
       {
         "speaker": "Alex",
-        "text": "I’m thinking about it, but honestly, it’s a bit outside my comfort zone."
+        "text": "Exactly. You must prioritize your tasks during the day so you do not have to work overtime."
       },
       {
         "speaker": "Maya",
-        "text": "Come on, Alex! You should go. It’s a great way to meet people from other departments."
+        "text": "That is a good point. I will try to organize my schedule better starting tomorrow."
       },
       {
         "speaker": "Alex",
-        "text": "You’re right. I’ll give it a shot. Thanks for the push, Maya!"
-      },
-      {
-        "speaker": "Maya",
-        "text": "Anytime! Let's go together so it's less intimidating."
+        "text": "Good luck! Let us grab coffee again soon when you are less busy."
       }
     ],
     "comprehension_quiz": [
       {
-        "question": "According to the text, what is a good way to start a conversation with a colleague?",
+        "question": "What happened to Maya after staying late at the office?",
         "options": [
-          "Ask about complex market analysis",
-          "Discuss controversial political topics",
-          "Ask about their weekend or current projects",
-          "Give a formal presentation immediately"
-        ],
-        "correct_index": 2,
-        "explanation_zh": "文章建議從輕鬆的話題開始，例如週末計畫或工作適應情況，而非過於正式或具有爭議性的主題。"
-      },
-      {
-        "question": "Which of the following sentences uses the inversion structure correctly?",
-        "options": [
-          "Rarely a successful partnership starts with a presentation.",
-          "Rarely does a successful partnership start with a presentation.",
-          "Rarely a successful partnership does start with a presentation.",
-          "A successful partnership rarely does start with a presentation."
+          "She got a promotion.",
+          "She was exhausted and missed family dinners.",
+          "She finished all her work for the month.",
+          "She decided to quit her job."
         ],
         "correct_index": 1,
-        "explanation_zh": "當句子由否定副詞（如 Rarely）開頭時，必須使用倒裝句結構，即助動詞（does）要放在主詞（a successful partnership）之前。"
+        "explanation_zh": "根據文章內容與對話，Maya 因為加班感到筋疲力竭（exhausted），並且錯過了和家人的晚餐，因此選項 1 是正確答案。"
+      },
+      {
+        "question": "What did Alex suggest Maya should do?",
+        "options": [
+          "Work even harder on weekends.",
+          "Change her career completely.",
+          "Set clear boundaries and leave on time.",
+          "Ignore her daily tasks."
+        ],
+        "correct_index": 2,
+        "explanation_zh": "Alex 建議 Maya 應該設定明確的界線（set clear boundaries），準時下班才有更多精力留給自己，因此選項 2 是正確答案。"
       }
     ],
     "speaking_questions": [
-      "What is your favorite way to start a conversation when you meet someone new at a party?",
-      "How do you usually handle small talk with your colleagues during lunch breaks at work?"
+      "How do you usually relax after a long and tiring day at work or school?",
+      "In a professional environment, what are some effective ways to manage your time and avoid burnout?"
     ]
   },
-  "latest_lesson_date": "2026-12-07"
+  "latest_lesson_date": "2026-12-08"
 }
