@@ -128,6 +128,12 @@
       "title": "Balancing Daily Work and Personal Life",
       "category": "Business and Daily Conversation",
       "toeic_score": 550
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Navigating Office Small Talk and Meetings",
+      "category": "Business Communication",
+      "toeic_score": 550
     }
   ],
   "vocab_bank": [
@@ -455,110 +461,121 @@
       "word": "burnout",
       "meaning_zh": "過勞、職業倦怠",
       "date": "2026-12-08"
+    },
+    {
+      "word": "pivot",
+      "meaning_zh": "轉向、轉移焦點",
+      "date": "2026-12-09"
+    },
+    {
+      "word": "water-cooler conversation",
+      "meaning_zh": "茶水間閒聊",
+      "date": "2026-12-09"
+    },
+    {
+      "word": "concise",
+      "meaning_zh": "簡潔的",
+      "date": "2026-12-09"
     }
   ],
-  "latest_topic": "Balancing Daily Work and Personal Life",
+  "latest_topic": "Navigating Office Small Talk and Meetings",
   "latest_questions": [
-    "How do you usually relax after a long and tiring day at work or school?",
-    "In a professional environment, what are some effective ways to manage your time and avoid burnout?"
+    "What is your favorite way to start a conversation with a new colleague at work?",
+    "If you were leading a meeting that is going off-topic, how would you politely guide the team back to the main agenda?"
   ],
   "latest_lesson": {
-    "topic_title": "Balancing Daily Work and Personal Life",
-    "category": "Business and Daily Conversation",
-    "article": "Many office workers struggle to find a good balance between their professional duties and personal lives. Yesterday, Alex ran into Maya at a coffee shop and they started chatting about how busy things have been. Maya mentioned that she had to stay late at the office again. Not only was she exhausted, but she also missed dinner with her family. Alex suggested that she should set clear boundaries. If she leaves the office on time more often, she will have more energy for her hobbies. To achieve this, employees must prioritize their tasks efficiently. By doing so, they can improve productivity while avoiding burnout. Balancing your schedule is not easy, but it is totally worth it in the long run.",
+    "topic_title": "Navigating Office Small Talk and Meetings",
+    "category": "Business Communication",
+    "article": "In today’s fast-paced workplace, mastering the art of small talk is just as important as technical skills. Many professionals find it challenging to shift from casual water-cooler conversations to formal meeting discussions. For instance, if you are stuck in a conversation about the weekend, you might feel awkward transitioning to a project update. A great tip is to use a transition phrase: 'I really enjoyed hearing about your trip, but I’d like to pivot to our current project if you don’t mind.' Not only does this show professional courtesy, but it also keeps the meeting on track. Furthermore, rarely have I seen someone succeed in a team environment without these soft skills. Should you find yourself in a long meeting, try to listen more than you speak. If you are asked for your opinion, be direct and concise. Never had a team meeting been so productive until everyone started respecting time boundaries. By balancing friendly interaction with clear communication, you will build better relationships and appear more confident. Remember, rarely does a great leader ignore the importance of building rapport with their colleagues. It is all about finding the right balance between being approachable and maintaining a professional focus.",
     "vocabulary": [
       {
-        "word": "run into",
-        "meaning_zh": "偶遇、撞見",
-        "example": "I ran into my former boss at the supermarket yesterday."
+        "word": "pivot",
+        "meaning_zh": "轉向、轉移焦點",
+        "example": "Let's pivot to the next agenda item to save time."
       },
       {
-        "word": "exhausted",
-        "meaning_zh": "筋疲力竭的、非常累的",
-        "example": "She felt completely exhausted after working for ten hours straight."
+        "word": "water-cooler conversation",
+        "meaning_zh": "茶水間閒聊",
+        "example": "Water-cooler conversations are essential for team bonding."
       },
       {
-        "word": "set boundaries",
-        "meaning_zh": "設定界線",
-        "example": "It is important to set boundaries between your work life and personal life."
+        "word": "rapport",
+        "meaning_zh": "建立關係、和諧融洽的關係",
+        "example": "He quickly built a good rapport with his new clients."
       },
       {
-        "word": "prioritize",
-        "meaning_zh": "把...排優先順序",
-        "example": "You need to prioritize your tasks before the morning meeting."
+        "word": "concise",
+        "meaning_zh": "簡潔的",
+        "example": "Please keep your report concise and to the point."
       },
       {
-        "word": "burnout",
-        "meaning_zh": "過勞、職業倦怠",
-        "example": "Taking regular breaks can help prevent mental burnout."
+        "word": "approachable",
+        "meaning_zh": "平易近人的",
+        "example": "My manager is very approachable if you have any questions."
       }
     ],
     "podcast_script": [
       {
         "speaker": "Alex",
-        "text": "Hey Maya, I am so glad I ran into you today! How have things been at work lately?"
+        "text": "Hey Maya, did you read that article about office small talk? It felt pretty relevant, right?"
       },
       {
         "speaker": "Maya",
-        "text": "Hey Alex. To be honest, I am pretty exhausted. I had to stay late at the office three times this week."
+        "text": "Oh, definitely. I used to struggle with that transition from casual chatting to business talk."
       },
       {
         "speaker": "Alex",
-        "text": "Oh no, that sounds rough. Did you finish all your projects?"
+        "text": "Same here. I like the tip about using the word 'pivot'. It sounds professional but not too stiff."
       },
       {
         "speaker": "Maya",
-        "text": "Sort of, but not only was I tired, I also missed dinner with my family two nights in a row."
+        "text": "Exactly. It’s better than just suddenly stopping the conversation and talking about work."
       },
       {
         "speaker": "Alex",
-        "text": "You really need to set clear boundaries with your boss, you know."
+        "text": "True. The article also mentioned using inversion, like 'Rarely have I seen...' to sound more formal."
       },
       {
         "speaker": "Maya",
-        "text": "You are right. If I leave the office on time more often, I will have more energy for myself."
+        "text": "Yeah, that's a bit advanced for me, but it does make you sound more authoritative in meetings."
       },
       {
         "speaker": "Alex",
-        "text": "Exactly. You must prioritize your tasks during the day so you do not have to work overtime."
+        "text": "I agree. It’s all about finding the balance, as the author said."
       },
       {
         "speaker": "Maya",
-        "text": "That is a good point. I will try to organize my schedule better starting tomorrow."
-      },
-      {
-        "speaker": "Alex",
-        "text": "Good luck! Let us grab coffee again soon when you are less busy."
+        "text": "Totally. I’m going to try being more concise in our team meeting tomorrow."
       }
     ],
     "comprehension_quiz": [
       {
-        "question": "What happened to Maya after staying late at the office?",
+        "question": "What does the article suggest doing when you want to change the topic during a conversation?",
         "options": [
-          "She got a promotion.",
-          "She was exhausted and missed family dinners.",
-          "She finished all her work for the month.",
-          "She decided to quit her job."
+          "Ignore the current topic and start talking about work immediately.",
+          "Use a polite transition phrase to shift the focus to the project.",
+          "Ask the other person to stop talking about personal matters.",
+          "Wait until the meeting is over to discuss work."
         ],
         "correct_index": 1,
-        "explanation_zh": "根據文章內容與對話，Maya 因為加班感到筋疲力竭（exhausted），並且錯過了和家人的晚餐，因此選項 1 是正確答案。"
+        "explanation_zh": "文章提到使用轉折詞（transition phrase）如 'pivot' 可以禮貌地將對話焦點轉移到工作事項上。"
       },
       {
-        "question": "What did Alex suggest Maya should do?",
+        "question": "Which of the following sentences uses the inversion structure correctly as described in the text?",
         "options": [
-          "Work even harder on weekends.",
-          "Change her career completely.",
-          "Set clear boundaries and leave on time.",
-          "Ignore her daily tasks."
+          "Rarely I have seen such a productive meeting.",
+          "I have rarely seen such a productive meeting.",
+          "Rarely have I seen such a productive meeting.",
+          "Have I rarely seen such a productive meeting."
         ],
         "correct_index": 2,
-        "explanation_zh": "Alex 建議 Maya 應該設定明確的界線（set clear boundaries），準時下班才有更多精力留給自己，因此選項 2 是正確答案。"
+        "explanation_zh": "當否定副詞（如 Rarely）置於句首時，句子必須進行倒裝，即助動詞需移至主詞前。"
       }
     ],
     "speaking_questions": [
-      "How do you usually relax after a long and tiring day at work or school?",
-      "In a professional environment, what are some effective ways to manage your time and avoid burnout?"
+      "What is your favorite way to start a conversation with a new colleague at work?",
+      "If you were leading a meeting that is going off-topic, how would you politely guide the team back to the main agenda?"
     ]
   },
-  "latest_lesson_date": "2026-12-08"
+  "latest_lesson_date": "2026-12-09"
 }
