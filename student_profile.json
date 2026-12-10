@@ -134,6 +134,12 @@
       "title": "Navigating Office Small Talk and Meetings",
       "category": "Business Communication",
       "toeic_score": 550
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Balancing Daily Small Talk and Workplace Deadlines",
+      "category": "Business and Daily Conversation",
+      "toeic_score": 550
     }
   ],
   "vocab_bank": [
@@ -476,106 +482,135 @@
       "word": "concise",
       "meaning_zh": "簡潔的",
       "date": "2026-12-09"
+    },
+    {
+      "word": "by no means",
+      "meaning_zh": "絕不、一點也不",
+      "date": "2026-12-10"
+    },
+    {
+      "word": "productivity",
+      "meaning_zh": "生產力、產能",
+      "date": "2026-12-10"
+    },
+    {
+      "word": "seldom",
+      "meaning_zh": "很少、不常",
+      "date": "2026-12-10"
+    },
+    {
+      "word": "extension",
+      "meaning_zh": "延期、延長",
+      "date": "2026-12-10"
+    },
+    {
+      "word": "courteous",
+      "meaning_zh": "有禮貌的、客氣的",
+      "date": "2026-12-10"
     }
   ],
-  "latest_topic": "Navigating Office Small Talk and Meetings",
+  "latest_topic": "Balancing Daily Small Talk and Workplace Deadlines",
   "latest_questions": [
-    "What is your favorite way to start a conversation with a new colleague at work?",
-    "If you were leading a meeting that is going off-topic, how would you politely guide the team back to the main agenda?"
+    "How do you usually start a casual conversation with a coworker you don't know very well?",
+    "Describe a time when you had to ask your boss for a deadline extension. What did you say in your email?"
   ],
   "latest_lesson": {
-    "topic_title": "Navigating Office Small Talk and Meetings",
-    "category": "Business Communication",
-    "article": "In today’s fast-paced workplace, mastering the art of small talk is just as important as technical skills. Many professionals find it challenging to shift from casual water-cooler conversations to formal meeting discussions. For instance, if you are stuck in a conversation about the weekend, you might feel awkward transitioning to a project update. A great tip is to use a transition phrase: 'I really enjoyed hearing about your trip, but I’d like to pivot to our current project if you don’t mind.' Not only does this show professional courtesy, but it also keeps the meeting on track. Furthermore, rarely have I seen someone succeed in a team environment without these soft skills. Should you find yourself in a long meeting, try to listen more than you speak. If you are asked for your opinion, be direct and concise. Never had a team meeting been so productive until everyone started respecting time boundaries. By balancing friendly interaction with clear communication, you will build better relationships and appear more confident. Remember, rarely does a great leader ignore the importance of building rapport with their colleagues. It is all about finding the right balance between being approachable and maintaining a professional focus.",
+    "topic_title": "Balancing Daily Small Talk and Workplace Deadlines",
+    "category": "Business and Daily Conversation",
+    "article": "In today's fast-paced office, mastering both casual conversation and professional emails is essential. Yesterday, Maya walked into the breakroom and grabbed a cup of coffee. She looked tired, so Alex decided to make some friendly small talk. By no means should work consume your entire life, Alex reminded her with a warm smile. Only when we take short breaks can we truly boost our overall productivity in the afternoon. Later that day, Maya had to handle a critical client request. Seldom does she miss a project deadline, but this time the task was quite challenging. She drafted a polite email to request an extension, ensuring her tone remained professional and courteous. Balancing daily chats with strict deadlines helps employees build strong team relationships while maintaining high work standards. Ultimately, communication is the key to surviving and thriving in any modern workplace.",
     "vocabulary": [
       {
-        "word": "pivot",
-        "meaning_zh": "轉向、轉移焦點",
-        "example": "Let's pivot to the next agenda item to save time."
+        "word": "by no means",
+        "meaning_zh": "絕不、一點也不",
+        "example": "By no means should you skip the team meeting today."
       },
       {
-        "word": "water-cooler conversation",
-        "meaning_zh": "茶水間閒聊",
-        "example": "Water-cooler conversations are essential for team bonding."
+        "word": "productivity",
+        "meaning_zh": "生產力、產能",
+        "example": "Taking a short walk helps boost afternoon productivity."
       },
       {
-        "word": "rapport",
-        "meaning_zh": "建立關係、和諧融洽的關係",
-        "example": "He quickly built a good rapport with his new clients."
+        "word": "seldom",
+        "meaning_zh": "很少、不常",
+        "example": "Seldom does he arrive late for important client meetings."
       },
       {
-        "word": "concise",
-        "meaning_zh": "簡潔的",
-        "example": "Please keep your report concise and to the point."
+        "word": "extension",
+        "meaning_zh": "延期、延長",
+        "example": "She asked her manager for a two-day project extension."
       },
       {
-        "word": "approachable",
-        "meaning_zh": "平易近人的",
-        "example": "My manager is very approachable if you have any questions."
+        "word": "courteous",
+        "meaning_zh": "有禮貌的、客氣的",
+        "example": "It is important to remain courteous when dealing with angry clients."
       }
     ],
     "podcast_script": [
       {
         "speaker": "Alex",
-        "text": "Hey Maya, did you read that article about office small talk? It felt pretty relevant, right?"
+        "text": "Hey Maya, how is your day going? You looked a bit exhausted in the breakroom earlier."
       },
       {
         "speaker": "Maya",
-        "text": "Oh, definitely. I used to struggle with that transition from casual chatting to business talk."
+        "text": "Hi Alex! You know how it is. By no means is this week easy with all these tight deadlines."
       },
       {
         "speaker": "Alex",
-        "text": "Same here. I like the tip about using the word 'pivot'. It sounds professional but not too stiff."
+        "text": "I totally get it. But remember, only when we take short breaks can we actually get more work done."
       },
       {
         "speaker": "Maya",
-        "text": "Exactly. It’s better than just suddenly stopping the conversation and talking about work."
+        "text": "That is so true. I usually forget to step away from my screen."
       },
       {
         "speaker": "Alex",
-        "text": "True. The article also mentioned using inversion, like 'Rarely have I seen...' to sound more formal."
+        "text": "Well, chatting with coworkers is a great way to unwind and build relationships."
       },
       {
         "speaker": "Maya",
-        "text": "Yeah, that's a bit advanced for me, but it does make you sound more authoritative in meetings."
+        "text": "Totally. Besides, being courteous to teammates makes the office environment much better."
       },
       {
         "speaker": "Alex",
-        "text": "I agree. It’s all about finding the balance, as the author said."
+        "text": "Did you end up asking for that project extension you were worried about?"
       },
       {
         "speaker": "Maya",
-        "text": "Totally. I’m going to try being more concise in our team meeting tomorrow."
+        "text": "Yes, I did! Seldom do I ask for extra time, but my manager was very understanding."
+      },
+      {
+        "speaker": "Alex",
+        "text": "See? Good communication always solves problems."
       }
     ],
     "comprehension_quiz": [
       {
-        "question": "What does the article suggest doing when you want to change the topic during a conversation?",
+        "question": "According to the article, what happens when employees take short breaks?",
         "options": [
-          "Ignore the current topic and start talking about work immediately.",
-          "Use a polite transition phrase to shift the focus to the project.",
-          "Ask the other person to stop talking about personal matters.",
-          "Wait until the meeting is over to discuss work."
+          "They miss important project deadlines.",
+          "They can truly boost their overall productivity.",
+          "They spend too much time drinking coffee.",
+          "They annoy their managers."
         ],
         "correct_index": 1,
-        "explanation_zh": "文章提到使用轉折詞（transition phrase）如 'pivot' 可以禮貌地將對話焦點轉移到工作事項上。"
+        "explanation_zh": "根據文章內容 \"Only when we take short breaks can we truly boost our overall productivity in the afternoon\"，短暫休息能真正提升下午的整體生產力，故選 (B)。"
       },
       {
-        "question": "Which of the following sentences uses the inversion structure correctly as described in the text?",
+        "question": "Which of the following grammar structures is used in the article?",
         "options": [
-          "Rarely I have seen such a productive meeting.",
-          "I have rarely seen such a productive meeting.",
-          "Rarely have I seen such a productive meeting.",
-          "Have I rarely seen such a productive meeting."
+          "Future continuous tense",
+          "Passive voice in the past tense",
+          "Negative inversion with 'Seldom'",
+          "Third conditional"
         ],
         "correct_index": 2,
-        "explanation_zh": "當否定副詞（如 Rarely）置於句首時，句子必須進行倒裝，即助動詞需移至主詞前。"
+        "explanation_zh": "文章中使用了 \"Seldom does she miss a project deadline\"，這是包含助動詞提前的否定副詞倒裝句型 (Negative Inversion)，故選 (C)。"
       }
     ],
     "speaking_questions": [
-      "What is your favorite way to start a conversation with a new colleague at work?",
-      "If you were leading a meeting that is going off-topic, how would you politely guide the team back to the main agenda?"
+      "How do you usually start a casual conversation with a coworker you don't know very well?",
+      "Describe a time when you had to ask your boss for a deadline extension. What did you say in your email?"
     ]
   },
-  "latest_lesson_date": "2026-12-09"
+  "latest_lesson_date": "2026-12-10"
 }
