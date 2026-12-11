@@ -140,6 +140,12 @@
       "title": "Balancing Daily Small Talk and Workplace Deadlines",
       "category": "Business and Daily Conversation",
       "toeic_score": 550
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Balancing Work and Coffee Breaks",
+      "category": "Business and Daily Conversation",
+      "toeic_score": 550
     }
   ],
   "vocab_bank": [
@@ -507,110 +513,131 @@
       "word": "courteous",
       "meaning_zh": "有禮貌的、客氣的",
       "date": "2026-12-10"
+    },
+    {
+      "word": "pending",
+      "meaning_zh": "待處理的、未決定的",
+      "date": "2026-12-11"
+    },
+    {
+      "word": "boost",
+      "meaning_zh": "提高、增進",
+      "date": "2026-12-11"
+    },
+    {
+      "word": "bring up",
+      "meaning_zh": "提出、提及（話題）",
+      "date": "2026-12-11"
+    },
+    {
+      "word": "tackle",
+      "meaning_zh": "處理、克服（難題）",
+      "date": "2026-12-11"
+    },
+    {
+      "word": "essential",
+      "meaning_zh": "必要的、不可或缺的",
+      "date": "2026-12-11"
     }
   ],
-  "latest_topic": "Balancing Daily Small Talk and Workplace Deadlines",
+  "latest_topic": "Balancing Work and Coffee Breaks",
   "latest_questions": [
-    "How do you usually start a casual conversation with a coworker you don't know very well?",
-    "Describe a time when you had to ask your boss for a deadline extension. What did you say in your email?"
+    "What do you usually like to do during your short breaks at work or school to relax?",
+    "In your opinion, how can companies encourage employees to maintain a healthy work-life balance?"
   ],
   "latest_lesson": {
-    "topic_title": "Balancing Daily Small Talk and Workplace Deadlines",
+    "topic_title": "Balancing Work and Coffee Breaks",
     "category": "Business and Daily Conversation",
-    "article": "In today's fast-paced office, mastering both casual conversation and professional emails is essential. Yesterday, Maya walked into the breakroom and grabbed a cup of coffee. She looked tired, so Alex decided to make some friendly small talk. By no means should work consume your entire life, Alex reminded her with a warm smile. Only when we take short breaks can we truly boost our overall productivity in the afternoon. Later that day, Maya had to handle a critical client request. Seldom does she miss a project deadline, but this time the task was quite challenging. She drafted a polite email to request an extension, ensuring her tone remained professional and courteous. Balancing daily chats with strict deadlines helps employees build strong team relationships while maintaining high work standards. Ultimately, communication is the key to surviving and thriving in any modern workplace.",
+    "article": "Working in a busy office can be exhausting. Yesterday, Alex and Maya decided to take a quick break to grab some coffee. Even though they had a pile of pending tasks, Maya suggested they step away for just ten minutes. Seldom do employees realize how much a short break can boost their daily productivity. As they walked down the street, Alex brought up the upcoming project deadline. He said, 'If we finish the report by Friday, the manager will be very happy.' Maya agreed and added that good communication is the key to teamwork. Not only do coffee breaks help clear your mind, but they also give coworkers a chance to chat about personal topics. By the time they returned to their desks, they felt refreshed and ready to tackle more work. Little did they know that taking this small pause would actually make their afternoon go much faster. Striking a balance between hard work and relaxation is essential for everyone in the modern workplace.",
     "vocabulary": [
       {
-        "word": "by no means",
-        "meaning_zh": "絕不、一點也不",
-        "example": "By no means should you skip the team meeting today."
+        "word": "pending",
+        "meaning_zh": "待處理的、未決定的",
+        "example": "We need to deal with all the pending orders before leaving the office."
       },
       {
-        "word": "productivity",
-        "meaning_zh": "生產力、產能",
-        "example": "Taking a short walk helps boost afternoon productivity."
+        "word": "boost",
+        "meaning_zh": "提高、增進",
+        "example": "Taking a short walk in the afternoon can boost your energy levels."
       },
       {
-        "word": "seldom",
-        "meaning_zh": "很少、不常",
-        "example": "Seldom does he arrive late for important client meetings."
+        "word": "bring up",
+        "meaning_zh": "提出、提及（話題）",
+        "example": "Alex decided to bring up the budget issue during the meeting."
       },
       {
-        "word": "extension",
-        "meaning_zh": "延期、延長",
-        "example": "She asked her manager for a two-day project extension."
+        "word": "tackle",
+        "meaning_zh": "處理、克服（難題）",
+        "example": "We will tackle the hardest tasks first thing tomorrow morning."
       },
       {
-        "word": "courteous",
-        "meaning_zh": "有禮貌的、客氣的",
-        "example": "It is important to remain courteous when dealing with angry clients."
+        "word": "essential",
+        "meaning_zh": "必要的、不可或缺的",
+        "example": "Good communication skills are essential for career success."
       }
     ],
     "podcast_script": [
       {
         "speaker": "Alex",
-        "text": "Hey Maya, how is your day going? You looked a bit exhausted in the breakroom earlier."
+        "text": "Hey Maya, do you have a second? I feel like my brain is totally fried today."
       },
       {
         "speaker": "Maya",
-        "text": "Hi Alex! You know how it is. By no means is this week easy with all these tight deadlines."
+        "text": "Actually, I was just thinking the same thing. Let's grab a coffee and take a quick break."
       },
       {
         "speaker": "Alex",
-        "text": "I totally get it. But remember, only when we take short breaks can we actually get more work done."
+        "text": "That sounds great, but we still have so many pending tasks on our desks."
       },
       {
         "speaker": "Maya",
-        "text": "That is so true. I usually forget to step away from my screen."
+        "text": "Don't worry about it. Seldom do we take a proper break, and stepping away for ten minutes will actually boost our productivity."
       },
       {
         "speaker": "Alex",
-        "text": "Well, chatting with coworkers is a great way to unwind and build relationships."
+        "text": "You are totally right. By the way, while we walk, I want to bring up the project deadline for next week."
       },
       {
         "speaker": "Maya",
-        "text": "Totally. Besides, being courteous to teammates makes the office environment much better."
+        "text": "Oh, right. If we finish the report by Friday, the manager will definitely be happy."
       },
       {
         "speaker": "Alex",
-        "text": "Did you end up asking for that project extension you were worried about?"
+        "text": "Exactly. Not only do coffee breaks help clear our minds, but they also give us a chance to chat."
       },
       {
         "speaker": "Maya",
-        "text": "Yes, I did! Seldom do I ask for extra time, but my manager was very understanding."
-      },
-      {
-        "speaker": "Alex",
-        "text": "See? Good communication always solves problems."
+        "text": "See? It is essential to strike a balance between hard work and relaxation. Let's go!"
       }
     ],
     "comprehension_quiz": [
       {
-        "question": "According to the article, what happens when employees take short breaks?",
+        "question": "What did Maya suggest they do to handle their tiredness?",
         "options": [
-          "They miss important project deadlines.",
-          "They can truly boost their overall productivity.",
-          "They spend too much time drinking coffee.",
-          "They annoy their managers."
+          "Stay at their desks and work faster",
+          "Take a quick break to grab some coffee",
+          "Go home early for the day",
+          "Call the manager for help"
         ],
         "correct_index": 1,
-        "explanation_zh": "根據文章內容 \"Only when we take short breaks can we truly boost our overall productivity in the afternoon\"，短暫休息能真正提升下午的整體生產力，故選 (B)。"
+        "explanation_zh": "根據文章內容，Maya 建議他們暫時離開座位去喝杯咖啡休息十分鐘（Maya suggested they step away for just ten minutes to grab some coffee）。故選項 (1) 為正確答案。"
       },
       {
-        "question": "Which of the following grammar structures is used in the article?",
+        "question": "According to the article, what happens when employees take a short break?",
         "options": [
-          "Future continuous tense",
-          "Passive voice in the past tense",
-          "Negative inversion with 'Seldom'",
-          "Third conditional"
+          "They miss important deadlines.",
+          "They forget about their pending tasks.",
+          "It can boost their daily productivity.",
+          "They get in trouble with the manager."
         ],
         "correct_index": 2,
-        "explanation_zh": "文章中使用了 \"Seldom does she miss a project deadline\"，這是包含助動詞提前的否定副詞倒裝句型 (Negative Inversion)，故選 (C)。"
+        "explanation_zh": "文章中提到「Seldom do employees realize how much a short break can boost their daily productivity.」，顯示短暫休息有助於提升生產力。故選項 (2) 為正確答案。"
       }
     ],
     "speaking_questions": [
-      "How do you usually start a casual conversation with a coworker you don't know very well?",
-      "Describe a time when you had to ask your boss for a deadline extension. What did you say in your email?"
+      "What do you usually like to do during your short breaks at work or school to relax?",
+      "In your opinion, how can companies encourage employees to maintain a healthy work-life balance?"
     ]
   },
-  "latest_lesson_date": "2026-12-10"
+  "latest_lesson_date": "2026-12-11"
 }
