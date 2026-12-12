@@ -146,6 +146,12 @@
       "title": "Balancing Work and Coffee Breaks",
       "category": "Business and Daily Conversation",
       "toeic_score": 550
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Navigating the First Week of a New Job",
+      "category": "Business English & Daily Life",
+      "toeic_score": 550
     }
   ],
   "vocab_bank": [
@@ -538,106 +544,129 @@
       "word": "essential",
       "meaning_zh": "必要的、不可或缺的",
       "date": "2026-12-11"
+    },
+    {
+      "word": "learn the ropes",
+      "meaning_zh": "熟悉工作流程、學習基本技能",
+      "date": "2026-12-12"
+    },
+    {
+      "word": "learning curve",
+      "meaning_zh": "學習曲線（指學習新事物的難度與過程）",
+      "date": "2026-12-12"
+    },
+    {
+      "word": "proactive",
+      "meaning_zh": "主動的、積極進取的",
+      "date": "2026-12-12"
     }
   ],
-  "latest_topic": "Balancing Work and Coffee Breaks",
+  "latest_topic": "Navigating the First Week of a New Job",
   "latest_questions": [
-    "What do you usually like to do during your short breaks at work or school to relax?",
-    "In your opinion, how can companies encourage employees to maintain a healthy work-life balance?"
+    "How do you usually break the ice when you meet someone new in a social setting?",
+    "If you were assigned a task you have never done before, what steps would you take to be proactive and ensure you complete it successfully?"
   ],
   "latest_lesson": {
-    "topic_title": "Balancing Work and Coffee Breaks",
-    "category": "Business and Daily Conversation",
-    "article": "Working in a busy office can be exhausting. Yesterday, Alex and Maya decided to take a quick break to grab some coffee. Even though they had a pile of pending tasks, Maya suggested they step away for just ten minutes. Seldom do employees realize how much a short break can boost their daily productivity. As they walked down the street, Alex brought up the upcoming project deadline. He said, 'If we finish the report by Friday, the manager will be very happy.' Maya agreed and added that good communication is the key to teamwork. Not only do coffee breaks help clear your mind, but they also give coworkers a chance to chat about personal topics. By the time they returned to their desks, they felt refreshed and ready to tackle more work. Little did they know that taking this small pause would actually make their afternoon go much faster. Striking a balance between hard work and relaxation is essential for everyone in the modern workplace.",
+    "topic_title": "Navigating the First Week of a New Job",
+    "category": "Business English & Daily Life",
+    "article": "Starting a new job is always a bit nerve-wracking. Not only do you have to learn the ropes, but you also need to build rapport with your new colleagues. Last week, I joined a tech firm downtown. On my first day, I was worried about whether I would fit in. Never had I felt so anxious before! However, my manager was very welcoming. She suggested that I take it slow and focus on observing the workflow first. If I had rushed into projects immediately, I might have made unnecessary mistakes. During lunch breaks, I try to strike up a conversation with my teammates. It is important to be proactive, but you should also be mindful of others' busy schedules. I have learned that asking thoughtful questions is the best way to show you are eager to learn. Although the learning curve is steep, I feel more confident every day. If you stay positive and keep an open mind, you will settle in before you know it. Remember, everyone was new at some point, so don't be too hard on yourself when you face minor setbacks.",
     "vocabulary": [
       {
-        "word": "pending",
-        "meaning_zh": "待處理的、未決定的",
-        "example": "We need to deal with all the pending orders before leaving the office."
+        "word": "learn the ropes",
+        "meaning_zh": "熟悉工作流程、學習基本技能",
+        "example": "It took me a few weeks to learn the ropes of the new software."
       },
       {
-        "word": "boost",
-        "meaning_zh": "提高、增進",
-        "example": "Taking a short walk in the afternoon can boost your energy levels."
+        "word": "build rapport",
+        "meaning_zh": "建立良好關係",
+        "example": "She is excellent at building rapport with new clients."
       },
       {
-        "word": "bring up",
-        "meaning_zh": "提出、提及（話題）",
-        "example": "Alex decided to bring up the budget issue during the meeting."
+        "word": "strike up",
+        "meaning_zh": "開始（對話或關係）",
+        "example": "He tried to strike up a conversation with the person sitting next to him."
       },
       {
-        "word": "tackle",
-        "meaning_zh": "處理、克服（難題）",
-        "example": "We will tackle the hardest tasks first thing tomorrow morning."
+        "word": "learning curve",
+        "meaning_zh": "學習曲線（指學習新事物的難度與過程）",
+        "example": "There is a steep learning curve when you start a job in a new industry."
       },
       {
-        "word": "essential",
-        "meaning_zh": "必要的、不可或缺的",
-        "example": "Good communication skills are essential for career success."
+        "word": "proactive",
+        "meaning_zh": "主動的、積極進取的",
+        "example": "Employers value proactive employees who solve problems before they escalate."
       }
     ],
     "podcast_script": [
       {
         "speaker": "Alex",
-        "text": "Hey Maya, do you have a second? I feel like my brain is totally fried today."
+        "text": "Hey Maya, I just started a new job last week. To be honest, I was pretty nervous."
       },
       {
         "speaker": "Maya",
-        "text": "Actually, I was just thinking the same thing. Let's grab a coffee and take a quick break."
+        "text": "Oh, I totally get that! Starting a new role is always a bit nerve-wracking, isn't it?"
       },
       {
         "speaker": "Alex",
-        "text": "That sounds great, but we still have so many pending tasks on our desks."
+        "text": "Exactly. Never had I felt so overwhelmed! It took me a while to learn the ropes."
       },
       {
         "speaker": "Maya",
-        "text": "Don't worry about it. Seldom do we take a proper break, and stepping away for ten minutes will actually boost our productivity."
+        "text": "That's normal. Did you manage to build rapport with your teammates yet?"
       },
       {
         "speaker": "Alex",
-        "text": "You are totally right. By the way, while we walk, I want to bring up the project deadline for next week."
+        "text": "Yeah, I’ve been trying to strike up conversations during lunch breaks."
       },
       {
         "speaker": "Maya",
-        "text": "Oh, right. If we finish the report by Friday, the manager will definitely be happy."
+        "text": "That’s a great approach. Being proactive really helps you settle in."
       },
       {
         "speaker": "Alex",
-        "text": "Exactly. Not only do coffee breaks help clear our minds, but they also give us a chance to chat."
+        "text": "True. If I hadn't asked questions, I would have been lost for sure."
       },
       {
         "speaker": "Maya",
-        "text": "See? It is essential to strike a balance between hard work and relaxation. Let's go!"
+        "text": "Exactly, asking questions shows you're eager to learn, even if the learning curve is steep."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Thanks, Maya. I feel much better hearing that from you."
+      },
+      {
+        "speaker": "Maya",
+        "text": "No problem! You'll be a pro in no time, just keep that positive attitude."
       }
     ],
     "comprehension_quiz": [
       {
-        "question": "What did Maya suggest they do to handle their tiredness?",
+        "question": "What does the author suggest is the best way to show you are eager to learn?",
         "options": [
-          "Stay at their desks and work faster",
-          "Take a quick break to grab some coffee",
-          "Go home early for the day",
-          "Call the manager for help"
+          "Finishing all projects as quickly as possible",
+          "Asking thoughtful questions",
+          "Working through lunch breaks",
+          "Observing the workflow without speaking"
         ],
         "correct_index": 1,
-        "explanation_zh": "根據文章內容，Maya 建議他們暫時離開座位去喝杯咖啡休息十分鐘（Maya suggested they step away for just ten minutes to grab some coffee）。故選項 (1) 為正確答案。"
+        "explanation_zh": "文章中提到 'asking thoughtful questions is the best way to show you are eager to learn'，故選 1。"
       },
       {
-        "question": "According to the article, what happens when employees take a short break?",
+        "question": "Which sentence correctly uses the advanced grammar structure mentioned in the text?",
         "options": [
-          "They miss important deadlines.",
-          "They forget about their pending tasks.",
-          "It can boost their daily productivity.",
-          "They get in trouble with the manager."
+          "Never I had felt so anxious.",
+          "Never had I felt so anxious.",
+          "I had never felt so anxious, had I?",
+          "Never had I feel so anxious."
         ],
-        "correct_index": 2,
-        "explanation_zh": "文章中提到「Seldom do employees realize how much a short break can boost their daily productivity.」，顯示短暫休息有助於提升生產力。故選項 (2) 為正確答案。"
+        "correct_index": 1,
+        "explanation_zh": "當句子以否定副詞 Never 開頭時，必須進行倒裝句（Inversion），即將助動詞 had 移至主詞 I 之前，故選 1。"
       }
     ],
     "speaking_questions": [
-      "What do you usually like to do during your short breaks at work or school to relax?",
-      "In your opinion, how can companies encourage employees to maintain a healthy work-life balance?"
+      "How do you usually break the ice when you meet someone new in a social setting?",
+      "If you were assigned a task you have never done before, what steps would you take to be proactive and ensure you complete it successfully?"
     ]
   },
-  "latest_lesson_date": "2026-12-11"
+  "latest_lesson_date": "2026-12-12"
 }
