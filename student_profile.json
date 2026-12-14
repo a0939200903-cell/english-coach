@@ -158,6 +158,12 @@
       "title": "Navigating the First Week of a New Job",
       "category": "Business English & Daily Life",
       "toeic_score": 550
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Navigating Office Small Talk and Networking",
+      "category": "Business Communication",
+      "toeic_score": 550
     }
   ],
   "vocab_bank": [
@@ -585,114 +591,121 @@
       "word": "If only",
       "meaning_zh": "要是…就好了（用於表達遺憾或願望）",
       "date": "2026-12-13"
+    },
+    {
+      "word": "Dead-end",
+      "meaning_zh": "死胡同、無進展的狀態",
+      "date": "2026-12-14"
+    },
+    {
+      "word": "Engaged",
+      "meaning_zh": "投入的、感興趣的",
+      "date": "2026-12-14"
+    },
+    {
+      "word": "Down the road",
+      "meaning_zh": "未來、稍後",
+      "date": "2026-12-14"
     }
   ],
-  "latest_topic": "Navigating the First Week of a New Job",
+  "latest_topic": "Navigating Office Small Talk and Networking",
   "latest_questions": [
-    "How do you usually feel when you start something new, like a hobby or a job?",
-    "If you were in charge of the onboarding process at your company, what is one thing you would change to make new employees feel more welcome?"
+    "What is your go-to topic when you want to start a conversation with someone you don't know well?",
+    "If you were at a professional networking event, how would you politely excuse yourself from a long conversation to meet other people?"
   ],
   "latest_lesson": {
-    "topic_title": "Navigating the First Week of a New Job",
-    "category": "Business English & Daily Life",
-    "article": "Starting a new job is always a whirlwind. Last week, I finally joined the marketing team at a tech firm. On my first day, I was nervous, but I told myself, 'If only I had prepared more, I wouldn't be this anxious.' Honestly, the onboarding process was a bit overwhelming. My manager, Sarah, gave me a stack of documents to sign, and she mentioned that we would have a team meeting on Friday to discuss the quarterly goals. Not only did I have to learn new software, but I also had to remember everyone’s names. Thankfully, the team is quite welcoming. During lunch, they invited me to join them at a nearby cafe. It was a great chance to break the ice and chat about things outside of work. Never have I felt so relieved to find such a supportive group! By the end of the week, I realized that building relationships is just as important as mastering the technical tasks. If I were to give advice to someone starting fresh, I would say: be patient with yourself and don't be afraid to ask questions. It takes time to find your footing, but you will get there soon enough.",
+    "topic_title": "Navigating Office Small Talk and Networking",
+    "category": "Business Communication",
+    "article": "In today’s fast-paced workplace, mastering small talk is more than just being polite; it is a key skill for career growth. Whether you are at a coffee station or a formal networking event, the ability to strike up a conversation can open doors. However, many professionals feel anxious about what to say. The secret is to keep it light and focus on shared experiences. For instance, instead of asking 'How are you?', which often leads to a dead-end, try asking 'Have you been working on any interesting projects lately?' or 'How are you finding the new office layout?'. Not only does this show you are engaged, but it also invites the other person to share their thoughts. If you ever find yourself in a situation where you need to excuse yourself, a simple 'It was great chatting with you, but I should probably get back to my desk' works perfectly. Never underestimate the power of a genuine connection. Even if you are naturally shy, practicing these small interactions will eventually make you feel more confident. Not only will your social skills improve, but you will also build a stronger professional network that could lead to new opportunities down the road.",
     "vocabulary": [
       {
-        "word": "Whirlwind",
-        "meaning_zh": "混亂且忙碌的一連串事件",
-        "example": "The first week of the project was a total whirlwind."
+        "word": "Strike up",
+        "meaning_zh": "開始（對話、友誼等）",
+        "example": "He is very outgoing and can strike up a conversation with anyone."
       },
       {
-        "word": "Onboarding",
-        "meaning_zh": "新進員工入職引導與培訓",
-        "example": "The HR department is improving the onboarding process for new hires."
+        "word": "Dead-end",
+        "meaning_zh": "死胡同、無進展的狀態",
+        "example": "The conversation hit a dead-end because neither of us had anything to say."
       },
       {
-        "word": "Break the ice",
-        "meaning_zh": "打破僵局（指初次見面時化解尷尬）",
-        "example": "We played a quick game at the beginning of the meeting to break the ice."
+        "word": "Engaged",
+        "meaning_zh": "投入的、感興趣的",
+        "example": "She stayed fully engaged during the meeting by asking insightful questions."
       },
       {
-        "word": "Find one's footing",
-        "meaning_zh": "適應環境、站穩腳步",
-        "example": "It took me a few months to find my footing in this new city."
+        "word": "Underestimate",
+        "meaning_zh": "低估",
+        "example": "Never underestimate the importance of good communication in a team."
       },
       {
-        "word": "If only",
-        "meaning_zh": "要是…就好了（用於表達遺憾或願望）",
-        "example": "If only I had checked the schedule earlier, I wouldn't have missed the flight."
+        "word": "Down the road",
+        "meaning_zh": "未來、稍後",
+        "example": "We might consider expanding the project down the road."
       }
     ],
     "podcast_script": [
       {
         "speaker": "Alex",
-        "text": "Hey Maya, I just started a new job last week. It’s been a bit of a whirlwind, to be honest."
+        "text": "Hey Maya, do you ever find office small talk a bit awkward?"
       },
       {
         "speaker": "Maya",
-        "text": "Oh, congratulations! That’s exciting. How was your first week?"
+        "text": "Oh, totally! Sometimes I just don't know what to say besides 'How's the weather?'"
       },
       {
         "speaker": "Alex",
-        "text": "It was intense. The onboarding process was way more detailed than I expected."
+        "text": "Right? I read that asking about projects is a much better way to start a chat."
       },
       {
         "speaker": "Maya",
-        "text": "I totally get that. It’s always hard to remember everyone's name while learning new software."
+        "text": "That's a great point. It makes the conversation feel more natural, doesn't it?"
       },
       {
         "speaker": "Alex",
-        "text": "Exactly! If only I had a better memory, I wouldn't have asked my manager for his name twice."
+        "text": "Exactly. It stops the conversation from hitting a dead-end immediately."
       },
       {
         "speaker": "Maya",
-        "text": "Haha, don't worry about that. Did you manage to connect with the team?"
+        "text": "I guess I've been underestimating how important these little chats are for networking."
       },
       {
         "speaker": "Alex",
-        "text": "Yeah, we went out for coffee. It really helped break the ice."
+        "text": "Same here. But hey, practice makes perfect, right?"
       },
       {
         "speaker": "Maya",
-        "text": "That's good to hear. Never have I worked in a place where the team didn't matter as much as the tasks."
-      },
-      {
-        "speaker": "Alex",
-        "text": "I agree. I'm finally starting to find my footing now."
-      },
-      {
-        "speaker": "Maya",
-        "text": "That's great! Just keep asking questions, and you'll be fine."
+        "text": "For sure. I'll definitely try to be more engaged next time I'm at the coffee machine!"
       }
     ],
     "comprehension_quiz": [
       {
-        "question": "What does the author suggest is the best way to handle a new job?",
+        "question": "What does the article suggest as a better alternative to 'How are you?'",
         "options": [
-          "Focusing only on technical tasks",
-          "Working as quickly as possible",
-          "Being patient and asking questions",
-          "Avoiding social interactions"
-        ],
-        "correct_index": 2,
-        "explanation_zh": "文中提到「If I were to give advice... be patient with yourself and don't be afraid to ask questions」，故選項 2 正確。"
-      },
-      {
-        "question": "Which sentence uses the 'Inversion' structure correctly as mentioned in the text?",
-        "options": [
-          "Never I have felt so relieved.",
-          "Never have I felt so relieved.",
-          "I have never felt so relieved.",
-          "Have I never felt so relieved."
+          "Asking about the weather",
+          "Asking about current projects or office changes",
+          "Staying silent to avoid being annoying",
+          "Leaving the conversation as soon as possible"
         ],
         "correct_index": 1,
-        "explanation_zh": "當句子以否定副詞（如 Never）開頭時，必須使用倒裝句結構，助動詞 have 需移至主詞 I 之前。"
+        "explanation_zh": "文章提到詢問對方正在進行的專案或辦公室的新佈局，能讓對話更深入且避免尷尬的冷場。"
+      },
+      {
+        "question": "According to the article, why is small talk important?",
+        "options": [
+          "It helps you finish your work faster",
+          "It is required by company policy",
+          "It helps build professional networks and connections",
+          "It ensures that you never have to work alone"
+        ],
+        "correct_index": 2,
+        "explanation_zh": "文章指出小聊（small talk）能幫助建立人際網絡，並為職涯發展帶來新的機會。"
       }
     ],
     "speaking_questions": [
-      "How do you usually feel when you start something new, like a hobby or a job?",
-      "If you were in charge of the onboarding process at your company, what is one thing you would change to make new employees feel more welcome?"
+      "What is your go-to topic when you want to start a conversation with someone you don't know well?",
+      "If you were at a professional networking event, how would you politely excuse yourself from a long conversation to meet other people?"
     ]
   },
-  "latest_lesson_date": "2026-12-13"
+  "latest_lesson_date": "2026-12-14"
 }
