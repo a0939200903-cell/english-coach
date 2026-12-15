@@ -164,6 +164,12 @@
       "title": "Navigating Office Small Talk and Networking",
       "category": "Business Communication",
       "toeic_score": 550
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Navigating Office Small Talk and Networking",
+      "category": "Business Communication",
+      "toeic_score": 550
     }
   ],
   "vocab_bank": [
@@ -606,106 +612,116 @@
       "word": "Down the road",
       "meaning_zh": "未來、稍後",
       "date": "2026-12-14"
+    },
+    {
+      "word": "Ice-breaker",
+      "meaning_zh": "破冰活動；緩解緊張氣氛的話題",
+      "date": "2026-12-15"
+    },
+    {
+      "word": "Fleeting",
+      "meaning_zh": "短暫的；轉瞬即逝的",
+      "date": "2026-12-15"
     }
   ],
   "latest_topic": "Navigating Office Small Talk and Networking",
   "latest_questions": [
-    "What is your go-to topic when you want to start a conversation with someone you don't know well?",
-    "If you were at a professional networking event, how would you politely excuse yourself from a long conversation to meet other people?"
+    "What is your go-to ice-breaker when you meet someone for the first time at a party?",
+    "If you were tasked with organizing a networking event for your company, what is one strategy you would use to help employees feel more comfortable talking to each other?"
   ],
   "latest_lesson": {
     "topic_title": "Navigating Office Small Talk and Networking",
     "category": "Business Communication",
-    "article": "In today’s fast-paced workplace, mastering small talk is more than just being polite; it is a key skill for career growth. Whether you are at a coffee station or a formal networking event, the ability to strike up a conversation can open doors. However, many professionals feel anxious about what to say. The secret is to keep it light and focus on shared experiences. For instance, instead of asking 'How are you?', which often leads to a dead-end, try asking 'Have you been working on any interesting projects lately?' or 'How are you finding the new office layout?'. Not only does this show you are engaged, but it also invites the other person to share their thoughts. If you ever find yourself in a situation where you need to excuse yourself, a simple 'It was great chatting with you, but I should probably get back to my desk' works perfectly. Never underestimate the power of a genuine connection. Even if you are naturally shy, practicing these small interactions will eventually make you feel more confident. Not only will your social skills improve, but you will also build a stronger professional network that could lead to new opportunities down the road.",
+    "article": "In today’s fast-paced work environment, mastering the art of the 'water cooler chat' is just as important as hitting your KPIs. Many professionals focus strictly on tasks, but building rapport is essential for long-term career growth. Recently, I attended a networking mixer where I felt a bit awkward. I realized that if only I had prepared a few ice-breakers, I would have felt much more comfortable. Not only is it vital to listen actively, but you should also ask open-ended questions to keep the flow going. For instance, instead of asking 'Do you like your job?', try 'What has been the most exciting project you’ve worked on lately?'. If you are ever stuck in a conversation, remember that people love talking about themselves. By showing genuine interest, you create a positive impression that lasts. Furthermore, never underestimate the power of follow-up. Sending a quick LinkedIn message after meeting someone can turn a fleeting encounter into a valuable professional connection. So, next time you are at an office event, don’t just stand by the snack table! Step out of your comfort zone, introduce yourself to someone new, and see where the conversation leads. It is through these small interactions that big opportunities often arise.",
     "vocabulary": [
       {
-        "word": "Strike up",
-        "meaning_zh": "開始（對話、友誼等）",
-        "example": "He is very outgoing and can strike up a conversation with anyone."
+        "word": "Rapport",
+        "meaning_zh": "建立關係；融洽的關係",
+        "example": "He quickly built a good rapport with his new colleagues."
       },
       {
-        "word": "Dead-end",
-        "meaning_zh": "死胡同、無進展的狀態",
-        "example": "The conversation hit a dead-end because neither of us had anything to say."
+        "word": "Ice-breaker",
+        "meaning_zh": "破冰活動；緩解緊張氣氛的話題",
+        "example": "Asking about weekend plans is a great ice-breaker for meetings."
       },
       {
-        "word": "Engaged",
-        "meaning_zh": "投入的、感興趣的",
-        "example": "She stayed fully engaged during the meeting by asking insightful questions."
+        "word": "Open-ended question",
+        "meaning_zh": "開放式問題（無法用是或否回答的問題）",
+        "example": "Using open-ended questions helps you learn more about your clients."
+      },
+      {
+        "word": "Fleeting",
+        "meaning_zh": "短暫的；轉瞬即逝的",
+        "example": "We had a fleeting encounter at the airport before she flew out."
       },
       {
         "word": "Underestimate",
         "meaning_zh": "低估",
-        "example": "Never underestimate the importance of good communication in a team."
-      },
-      {
-        "word": "Down the road",
-        "meaning_zh": "未來、稍後",
-        "example": "We might consider expanding the project down the road."
+        "example": "Never underestimate the importance of networking in your industry."
       }
     ],
     "podcast_script": [
       {
         "speaker": "Alex",
-        "text": "Hey Maya, do you ever find office small talk a bit awkward?"
+        "text": "Hey Maya, I just read this article about office small talk. Honestly, it hit home because I used to be so shy at networking events."
       },
       {
         "speaker": "Maya",
-        "text": "Oh, totally! Sometimes I just don't know what to say besides 'How's the weather?'"
+        "text": "Oh, I totally get that, Alex. It’s not easy to just walk up to strangers, right? But the article makes a good point about using open-ended questions."
       },
       {
         "speaker": "Alex",
-        "text": "Right? I read that asking about projects is a much better way to start a chat."
+        "text": "Exactly. I usually just ask 'How are you?', and the conversation dies immediately. Not only is that boring, but it’s also a total dead end."
       },
       {
         "speaker": "Maya",
-        "text": "That's a great point. It makes the conversation feel more natural, doesn't it?"
+        "text": "Haha, I’ve been there! Try asking about their current projects instead. People love sharing their wins."
       },
       {
         "speaker": "Alex",
-        "text": "Exactly. It stops the conversation from hitting a dead-end immediately."
+        "text": "That’s a solid tip. By the way, have you ever sent a follow-up message after meeting someone?"
       },
       {
         "speaker": "Maya",
-        "text": "I guess I've been underestimating how important these little chats are for networking."
+        "text": "All the time. A simple LinkedIn note goes a long way. It turns a fleeting meeting into a real connection."
       },
       {
         "speaker": "Alex",
-        "text": "Same here. But hey, practice makes perfect, right?"
+        "text": "I guess I’ve been underestimating the power of that. I should definitely start doing it more often."
       },
       {
         "speaker": "Maya",
-        "text": "For sure. I'll definitely try to be more engaged next time I'm at the coffee machine!"
+        "text": "You should! It’s all about practice. The more you do it, the less awkward it feels."
       }
     ],
     "comprehension_quiz": [
       {
-        "question": "What does the article suggest as a better alternative to 'How are you?'",
+        "question": "According to the article, why should you use open-ended questions?",
         "options": [
-          "Asking about the weather",
-          "Asking about current projects or office changes",
-          "Staying silent to avoid being annoying",
-          "Leaving the conversation as soon as possible"
+          "To finish the conversation as quickly as possible.",
+          "To keep the flow of the conversation going.",
+          "To test if the other person knows the facts.",
+          "To avoid talking about yourself."
         ],
         "correct_index": 1,
-        "explanation_zh": "文章提到詢問對方正在進行的專案或辦公室的新佈局，能讓對話更深入且避免尷尬的冷場。"
+        "explanation_zh": "文章中提到使用開放式問題是為了讓對話持續進行（keep the flow going），而非結束對話或測試對方。"
       },
       {
-        "question": "According to the article, why is small talk important?",
+        "question": "What does the author suggest doing after meeting someone at an event?",
         "options": [
-          "It helps you finish your work faster",
-          "It is required by company policy",
-          "It helps build professional networks and connections",
-          "It ensures that you never have to work alone"
+          "Waiting for them to contact you first.",
+          "Asking them to buy you a snack.",
+          "Sending a follow-up message on social media.",
+          "Ignoring them until the next event."
         ],
         "correct_index": 2,
-        "explanation_zh": "文章指出小聊（small talk）能幫助建立人際網絡，並為職涯發展帶來新的機會。"
+        "explanation_zh": "文章建議在活動後發送 LinkedIn 訊息進行後續聯繫（follow-up），這能將短暫的相遇轉化為有價值的關係。"
       }
     ],
     "speaking_questions": [
-      "What is your go-to topic when you want to start a conversation with someone you don't know well?",
-      "If you were at a professional networking event, how would you politely excuse yourself from a long conversation to meet other people?"
+      "What is your go-to ice-breaker when you meet someone for the first time at a party?",
+      "If you were tasked with organizing a networking event for your company, what is one strategy you would use to help employees feel more comfortable talking to each other?"
     ]
   },
-  "latest_lesson_date": "2026-12-14"
+  "latest_lesson_date": "2026-12-15"
 }
