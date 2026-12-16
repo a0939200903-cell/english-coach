@@ -170,6 +170,12 @@
       "title": "Navigating Office Small Talk and Networking",
       "category": "Business Communication",
       "toeic_score": 550
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Navigating Networking Events: Beyond Small Talk",
+      "category": "Business & Daily Life",
+      "toeic_score": 550
     }
   ],
   "vocab_bank": [
@@ -622,106 +628,129 @@
       "word": "Fleeting",
       "meaning_zh": "短暫的；轉瞬即逝的",
       "date": "2026-12-15"
+    },
+    {
+      "word": "chore",
+      "meaning_zh": "乏味的工作；雜務",
+      "date": "2026-12-16"
+    },
+    {
+      "word": "under no circumstances",
+      "meaning_zh": "絕不；在任何情況下都不",
+      "date": "2026-12-16"
+    },
+    {
+      "word": "stand out",
+      "meaning_zh": "突出；顯眼",
+      "date": "2026-12-16"
     }
   ],
-  "latest_topic": "Navigating Office Small Talk and Networking",
+  "latest_topic": "Navigating Networking Events: Beyond Small Talk",
   "latest_questions": [
-    "What is your go-to ice-breaker when you meet someone for the first time at a party?",
-    "If you were tasked with organizing a networking event for your company, what is one strategy you would use to help employees feel more comfortable talking to each other?"
+    "What is the most difficult part for you when meeting new people at social events?",
+    "If you were organizing a business networking event, what specific activities would you include to help people connect better?"
   ],
   "latest_lesson": {
-    "topic_title": "Navigating Office Small Talk and Networking",
-    "category": "Business Communication",
-    "article": "In today’s fast-paced work environment, mastering the art of the 'water cooler chat' is just as important as hitting your KPIs. Many professionals focus strictly on tasks, but building rapport is essential for long-term career growth. Recently, I attended a networking mixer where I felt a bit awkward. I realized that if only I had prepared a few ice-breakers, I would have felt much more comfortable. Not only is it vital to listen actively, but you should also ask open-ended questions to keep the flow going. For instance, instead of asking 'Do you like your job?', try 'What has been the most exciting project you’ve worked on lately?'. If you are ever stuck in a conversation, remember that people love talking about themselves. By showing genuine interest, you create a positive impression that lasts. Furthermore, never underestimate the power of follow-up. Sending a quick LinkedIn message after meeting someone can turn a fleeting encounter into a valuable professional connection. So, next time you are at an office event, don’t just stand by the snack table! Step out of your comfort zone, introduce yourself to someone new, and see where the conversation leads. It is through these small interactions that big opportunities often arise.",
+    "topic_title": "Navigating Networking Events: Beyond Small Talk",
+    "category": "Business & Daily Life",
+    "article": "Attending networking events can feel like a chore, especially when you are stuck making small talk about the weather. However, these events are crucial for career growth. Whether you are at a local cafe or a formal conference, the goal is to build genuine connections rather than just handing out business cards. Not only should you listen more than you speak, but you should also ask open-ended questions to keep the conversation flowing. For example, instead of asking 'Do you like your job?', try 'What led you to work in this industry?'. Never underestimate the power of a follow-up email the next day. If you had a great chat, send a brief note to mention a specific point you discussed. Rarely do people follow up effectively, so doing so will make you stand out. Remember, under no circumstances should you treat these events as a sales pitch. If you are nervous, just focus on being curious about others. By shifting your mindset from 'selling yourself' to 'learning from others', you will find that networking becomes much more natural and far less intimidating.",
     "vocabulary": [
       {
-        "word": "Rapport",
-        "meaning_zh": "建立關係；融洽的關係",
-        "example": "He quickly built a good rapport with his new colleagues."
+        "word": "chore",
+        "meaning_zh": "乏味的工作；雜務",
+        "example": "Doing the laundry feels like a chore, but it has to be done."
       },
       {
-        "word": "Ice-breaker",
-        "meaning_zh": "破冰活動；緩解緊張氣氛的話題",
-        "example": "Asking about weekend plans is a great ice-breaker for meetings."
-      },
-      {
-        "word": "Open-ended question",
-        "meaning_zh": "開放式問題（無法用是或否回答的問題）",
-        "example": "Using open-ended questions helps you learn more about your clients."
-      },
-      {
-        "word": "Fleeting",
-        "meaning_zh": "短暫的；轉瞬即逝的",
-        "example": "We had a fleeting encounter at the airport before she flew out."
-      },
-      {
-        "word": "Underestimate",
+        "word": "underestimate",
         "meaning_zh": "低估",
-        "example": "Never underestimate the importance of networking in your industry."
+        "example": "Never underestimate the importance of good communication skills in the workplace."
+      },
+      {
+        "word": "under no circumstances",
+        "meaning_zh": "絕不；在任何情況下都不",
+        "example": "Under no circumstances should you share your company's private passwords."
+      },
+      {
+        "word": "stand out",
+        "meaning_zh": "突出；顯眼",
+        "example": "His professional attitude really made him stand out during the interview."
+      },
+      {
+        "word": "rarely",
+        "meaning_zh": "很少；罕見",
+        "example": "She rarely misses a deadline, which is why she is so reliable."
       }
     ],
     "podcast_script": [
       {
         "speaker": "Alex",
-        "text": "Hey Maya, I just read this article about office small talk. Honestly, it hit home because I used to be so shy at networking events."
+        "text": "Hey Maya, I just got back from a networking event. Honestly, it felt a bit like a chore."
       },
       {
         "speaker": "Maya",
-        "text": "Oh, I totally get that, Alex. It’s not easy to just walk up to strangers, right? But the article makes a good point about using open-ended questions."
+        "text": "Oh, I totally get it. Sometimes it's hard to move past the small talk, right?"
       },
       {
         "speaker": "Alex",
-        "text": "Exactly. I usually just ask 'How are you?', and the conversation dies immediately. Not only is that boring, but it’s also a total dead end."
+        "text": "Exactly! I felt like I was just handing out cards and hoping for the best."
       },
       {
         "speaker": "Maya",
-        "text": "Haha, I’ve been there! Try asking about their current projects instead. People love sharing their wins."
+        "text": "Well, the article I read suggested focusing on open-ended questions instead."
       },
       {
         "speaker": "Alex",
-        "text": "That’s a solid tip. By the way, have you ever sent a follow-up message after meeting someone?"
+        "text": "That makes sense. I guess I should ask about their industry path rather than just 'what do you do?'"
       },
       {
         "speaker": "Maya",
-        "text": "All the time. A simple LinkedIn note goes a long way. It turns a fleeting meeting into a real connection."
+        "text": "For sure. And did you follow up with anyone after the event?"
       },
       {
         "speaker": "Alex",
-        "text": "I guess I’ve been underestimating the power of that. I should definitely start doing it more often."
+        "text": "Actually, I rarely send follow-ups. Is it that important?"
       },
       {
         "speaker": "Maya",
-        "text": "You should! It’s all about practice. The more you do it, the less awkward it feels."
+        "text": "It really is! It helps you stand out from the crowd."
+      },
+      {
+        "speaker": "Alex",
+        "text": "I'll keep that in mind. Under no circumstances will I ignore the follow-up next time!"
+      },
+      {
+        "speaker": "Maya",
+        "text": "That's the spirit! It's all about building real connections."
       }
     ],
     "comprehension_quiz": [
       {
-        "question": "According to the article, why should you use open-ended questions?",
+        "question": "According to the article, what should you avoid doing at a networking event?",
         "options": [
-          "To finish the conversation as quickly as possible.",
-          "To keep the flow of the conversation going.",
-          "To test if the other person knows the facts.",
-          "To avoid talking about yourself."
+          "Asking open-ended questions",
+          "Treating the event as a sales pitch",
+          "Sending a follow-up email",
+          "Listening more than speaking"
         ],
         "correct_index": 1,
-        "explanation_zh": "文章中提到使用開放式問題是為了讓對話持續進行（keep the flow going），而非結束對話或測試對方。"
+        "explanation_zh": "文中明確指出 Under no circumstances should you treat these events as a sales pitch，意即不應將社交活動當作推銷場合。"
       },
       {
-        "question": "What does the author suggest doing after meeting someone at an event?",
+        "question": "Which of the following is true about following up after an event?",
         "options": [
-          "Waiting for them to contact you first.",
-          "Asking them to buy you a snack.",
-          "Sending a follow-up message on social media.",
-          "Ignoring them until the next event."
+          "It is common for everyone to do it.",
+          "It is only necessary if you want to buy something.",
+          "It helps you stand out because few people do it effectively.",
+          "It should be done by calling the person immediately."
         ],
         "correct_index": 2,
-        "explanation_zh": "文章建議在活動後發送 LinkedIn 訊息進行後續聯繫（follow-up），這能將短暫的相遇轉化為有價值的關係。"
+        "explanation_zh": "文中提到 Rarely do people follow up effectively, so doing so will make you stand out，表示因為很少人會做，所以這能讓你脫穎而出。"
       }
     ],
     "speaking_questions": [
-      "What is your go-to ice-breaker when you meet someone for the first time at a party?",
-      "If you were tasked with organizing a networking event for your company, what is one strategy you would use to help employees feel more comfortable talking to each other?"
+      "What is the most difficult part for you when meeting new people at social events?",
+      "If you were organizing a business networking event, what specific activities would you include to help people connect better?"
     ]
   },
-  "latest_lesson_date": "2026-12-15"
+  "latest_lesson_date": "2026-12-16"
 }
