@@ -176,6 +176,12 @@
       "title": "Navigating Networking Events: Beyond Small Talk",
       "category": "Business & Daily Life",
       "toeic_score": 550
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Navigating Remote Work Challenges",
+      "category": "Business & Daily Life",
+      "toeic_score": 550
     }
   ],
   "vocab_bank": [
@@ -643,114 +649,126 @@
       "word": "stand out",
       "meaning_zh": "突出；顯眼",
       "date": "2026-12-16"
+    },
+    {
+      "word": "Juggling",
+      "meaning_zh": "同時處理多項事務",
+      "date": "2026-12-17"
+    },
+    {
+      "word": "Back-to-back",
+      "meaning_zh": "接連不斷的",
+      "date": "2026-12-17"
+    },
+    {
+      "word": "Dedicated",
+      "meaning_zh": "專用的；專注的",
+      "date": "2026-12-17"
+    },
+    {
+      "word": "Rhythm",
+      "meaning_zh": "節奏；規律",
+      "date": "2026-12-17"
     }
   ],
-  "latest_topic": "Navigating Networking Events: Beyond Small Talk",
+  "latest_topic": "Navigating Remote Work Challenges",
   "latest_questions": [
-    "What is the most difficult part for you when meeting new people at social events?",
-    "If you were organizing a business networking event, what specific activities would you include to help people connect better?"
+    "How do you usually spend your free time after a long day of work or study?",
+    "If your company decided to move to a fully remote model permanently, what would be the biggest challenge for you and why?"
   ],
   "latest_lesson": {
-    "topic_title": "Navigating Networking Events: Beyond Small Talk",
+    "topic_title": "Navigating Remote Work Challenges",
     "category": "Business & Daily Life",
-    "article": "Attending networking events can feel like a chore, especially when you are stuck making small talk about the weather. However, these events are crucial for career growth. Whether you are at a local cafe or a formal conference, the goal is to build genuine connections rather than just handing out business cards. Not only should you listen more than you speak, but you should also ask open-ended questions to keep the conversation flowing. For example, instead of asking 'Do you like your job?', try 'What led you to work in this industry?'. Never underestimate the power of a follow-up email the next day. If you had a great chat, send a brief note to mention a specific point you discussed. Rarely do people follow up effectively, so doing so will make you stand out. Remember, under no circumstances should you treat these events as a sales pitch. If you are nervous, just focus on being curious about others. By shifting your mindset from 'selling yourself' to 'learning from others', you will find that networking becomes much more natural and far less intimidating.",
+    "article": "Working from home has become the new normal for many of us. While the flexibility is great, it often leads to unexpected struggles. Last week, I found myself juggling back-to-back meetings while trying to manage household chores. Not only did I struggle to stay focused, but I also felt disconnected from my team. One major challenge is maintaining a work-life balance. When your living room is also your office, it is hard to switch off. Had I known it would be this demanding, I would have set stricter boundaries earlier. My manager recently suggested that we implement 'no-meeting Fridays' to help everyone catch up on deep work. I think this is a brilliant idea. It gives us space to breathe and prevents burnout. However, staying productive still requires discipline. I have started using a dedicated workspace, which helps me mentally separate my professional tasks from my personal life. If you are struggling, remember that small adjustments can make a big difference. It is all about finding a rhythm that works for you. Don't be afraid to communicate your needs to your supervisor, as they are likely facing similar issues themselves. Communication is key to success in any remote setup.",
     "vocabulary": [
       {
-        "word": "chore",
-        "meaning_zh": "乏味的工作；雜務",
-        "example": "Doing the laundry feels like a chore, but it has to be done."
+        "word": "Juggling",
+        "meaning_zh": "同時處理多項事務",
+        "example": "I have been juggling work and family responsibilities all week."
       },
       {
-        "word": "underestimate",
-        "meaning_zh": "低估",
-        "example": "Never underestimate the importance of good communication skills in the workplace."
+        "word": "Back-to-back",
+        "meaning_zh": "接連不斷的",
+        "example": "She had back-to-back meetings from nine to five today."
       },
       {
-        "word": "under no circumstances",
-        "meaning_zh": "絕不；在任何情況下都不",
-        "example": "Under no circumstances should you share your company's private passwords."
+        "word": "Burnout",
+        "meaning_zh": "過勞；精疲力竭",
+        "example": "Taking regular breaks is essential to avoid burnout."
       },
       {
-        "word": "stand out",
-        "meaning_zh": "突出；顯眼",
-        "example": "His professional attitude really made him stand out during the interview."
+        "word": "Dedicated",
+        "meaning_zh": "專用的；專注的",
+        "example": "It is important to have a dedicated space for your study."
       },
       {
-        "word": "rarely",
-        "meaning_zh": "很少；罕見",
-        "example": "She rarely misses a deadline, which is why she is so reliable."
+        "word": "Rhythm",
+        "meaning_zh": "節奏；規律",
+        "example": "It took me a while to find a good rhythm for my new morning routine."
       }
     ],
     "podcast_script": [
       {
         "speaker": "Alex",
-        "text": "Hey Maya, I just got back from a networking event. Honestly, it felt a bit like a chore."
+        "text": "Hey Maya, have you been feeling overwhelmed with working from home lately?"
       },
       {
         "speaker": "Maya",
-        "text": "Oh, I totally get it. Sometimes it's hard to move past the small talk, right?"
+        "text": "Honestly, yes. It is tough juggling all these chores while trying to focus on my projects."
       },
       {
         "speaker": "Alex",
-        "text": "Exactly! I felt like I was just handing out cards and hoping for the best."
+        "text": "I totally get that. I had back-to-back meetings yesterday and felt exhausted by noon."
       },
       {
         "speaker": "Maya",
-        "text": "Well, the article I read suggested focusing on open-ended questions instead."
+        "text": "Exactly! It is so hard to switch off when your office is right in your living room."
       },
       {
         "speaker": "Alex",
-        "text": "That makes sense. I guess I should ask about their industry path rather than just 'what do you do?'"
+        "text": "My manager mentioned 'no-meeting Fridays' recently. Have you heard about that?"
       },
       {
         "speaker": "Maya",
-        "text": "For sure. And did you follow up with anyone after the event?"
+        "text": "That sounds like a dream! It would definitely help prevent burnout."
       },
       {
         "speaker": "Alex",
-        "text": "Actually, I rarely send follow-ups. Is it that important?"
+        "text": "I agree. I have even started using a dedicated workspace to keep things separate."
       },
       {
         "speaker": "Maya",
-        "text": "It really is! It helps you stand out from the crowd."
-      },
-      {
-        "speaker": "Alex",
-        "text": "I'll keep that in mind. Under no circumstances will I ignore the follow-up next time!"
-      },
-      {
-        "speaker": "Maya",
-        "text": "That's the spirit! It's all about building real connections."
+        "text": "That is a smart move. I think I need to try that to find a better rhythm."
       }
     ],
     "comprehension_quiz": [
       {
-        "question": "According to the article, what should you avoid doing at a networking event?",
+        "question": "What does the author suggest to help maintain a work-life balance?",
         "options": [
-          "Asking open-ended questions",
-          "Treating the event as a sales pitch",
-          "Sending a follow-up email",
-          "Listening more than speaking"
+          "Working longer hours on Fridays",
+          "Having a specific area for work",
+          "Ignoring emails after noon",
+          "Doing household chores during meetings"
         ],
         "correct_index": 1,
-        "explanation_zh": "文中明確指出 Under no circumstances should you treat these events as a sales pitch，意即不應將社交活動當作推銷場合。"
+        "explanation_zh": "文章中提到使用專用辦公空間（dedicated workspace）有助於在心理上將專業任務與個人生活分開。"
       },
       {
-        "question": "Which of the following is true about following up after an event?",
+        "question": "What is the primary purpose of 'no-meeting Fridays'?",
         "options": [
-          "It is common for everyone to do it.",
-          "It is only necessary if you want to buy something.",
-          "It helps you stand out because few people do it effectively.",
-          "It should be done by calling the person immediately."
+          "To allow employees to leave work early",
+          "To host social events for the team",
+          "To provide time for deep, focused work",
+          "To encourage more communication between teams"
         ],
         "correct_index": 2,
-        "explanation_zh": "文中提到 Rarely do people follow up effectively, so doing so will make you stand out，表示因為很少人會做，所以這能讓你脫穎而出。"
+        "explanation_zh": "文章提到 'no-meeting Fridays' 是為了讓員工有時間進行 deep work（深度工作），並幫助大家趕上進度。"
       }
     ],
     "speaking_questions": [
-      "What is the most difficult part for you when meeting new people at social events?",
-      "If you were organizing a business networking event, what specific activities would you include to help people connect better?"
+      "How do you usually spend your free time after a long day of work or study?",
+      "If your company decided to move to a fully remote model permanently, what would be the biggest challenge for you and why?"
     ]
   },
-  "latest_lesson_date": "2026-12-16"
+  "latest_lesson_date": "2026-12-17"
 }
