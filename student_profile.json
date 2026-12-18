@@ -182,6 +182,12 @@
       "title": "Navigating Remote Work Challenges",
       "category": "Business & Daily Life",
       "toeic_score": 550
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Navigating Office Communication Challenges",
+      "category": "Business & Daily Life",
+      "toeic_score": 550
     }
   ],
   "vocab_bank": [
@@ -669,106 +675,116 @@
       "word": "Rhythm",
       "meaning_zh": "節奏；規律",
       "date": "2026-12-17"
+    },
+    {
+      "word": "relatable",
+      "meaning_zh": "有共鳴的、易理解的",
+      "date": "2026-12-18"
+    },
+    {
+      "word": "if I had been",
+      "meaning_zh": "如果我當時是...（與過去事實相反的假設語氣）",
+      "date": "2026-12-18"
     }
   ],
-  "latest_topic": "Navigating Remote Work Challenges",
+  "latest_topic": "Navigating Office Communication Challenges",
   "latest_questions": [
-    "How do you usually spend your free time after a long day of work or study?",
-    "If your company decided to move to a fully remote model permanently, what would be the biggest challenge for you and why?"
+    "How do you usually start a conversation with someone you just met at a social event?",
+    "If you were asked to give a presentation to a new client next week, what steps would you take to prepare?"
   ],
   "latest_lesson": {
-    "topic_title": "Navigating Remote Work Challenges",
+    "topic_title": "Navigating Office Communication Challenges",
     "category": "Business & Daily Life",
-    "article": "Working from home has become the new normal for many of us. While the flexibility is great, it often leads to unexpected struggles. Last week, I found myself juggling back-to-back meetings while trying to manage household chores. Not only did I struggle to stay focused, but I also felt disconnected from my team. One major challenge is maintaining a work-life balance. When your living room is also your office, it is hard to switch off. Had I known it would be this demanding, I would have set stricter boundaries earlier. My manager recently suggested that we implement 'no-meeting Fridays' to help everyone catch up on deep work. I think this is a brilliant idea. It gives us space to breathe and prevents burnout. However, staying productive still requires discipline. I have started using a dedicated workspace, which helps me mentally separate my professional tasks from my personal life. If you are struggling, remember that small adjustments can make a big difference. It is all about finding a rhythm that works for you. Don't be afraid to communicate your needs to your supervisor, as they are likely facing similar issues themselves. Communication is key to success in any remote setup.",
+    "article": "In today’s fast-paced office, clear communication is everything. However, things can get tricky when you have to balance professional tasks with small talk. Last week, I had a meeting with a new client. I was so nervous that I barely spoke, which made the atmosphere quite awkward. Not only did I forget to introduce myself properly, but I also failed to explain our main proposal clearly. Looking back, I realize I should have prepared more casual conversation starters to break the ice. If I had been more confident, the meeting would have gone much smoother. It is a common struggle for many of us, especially when we are worried about making a mistake in front of a supervisor. The key is to practice active listening and remember that everyone appreciates a genuine effort. Instead of aiming for perfection, try to focus on being relatable. Rarely do we see someone who is perfect at everything from day one. By taking small steps, like greeting colleagues or asking thoughtful questions during meetings, you can gradually build your professional presence. Remember, if you were to approach these interactions with a positive mindset, your communication skills would naturally improve over time.",
     "vocabulary": [
       {
-        "word": "Juggling",
-        "meaning_zh": "同時處理多項事務",
-        "example": "I have been juggling work and family responsibilities all week."
+        "word": "break the ice",
+        "meaning_zh": "打破僵局",
+        "example": "I told a small joke at the start of the meeting to help break the ice."
       },
       {
-        "word": "Back-to-back",
-        "meaning_zh": "接連不斷的",
-        "example": "She had back-to-back meetings from nine to five today."
+        "word": "fast-paced",
+        "meaning_zh": "節奏快的",
+        "example": "Working in a fast-paced environment can be stressful but very rewarding."
       },
       {
-        "word": "Burnout",
-        "meaning_zh": "過勞；精疲力竭",
-        "example": "Taking regular breaks is essential to avoid burnout."
+        "word": "relatable",
+        "meaning_zh": "有共鳴的、易理解的",
+        "example": "She makes her presentations very relatable by using everyday examples."
       },
       {
-        "word": "Dedicated",
-        "meaning_zh": "專用的；專注的",
-        "example": "It is important to have a dedicated space for your study."
+        "word": "not only... but also...",
+        "meaning_zh": "不僅...而且...",
+        "example": "He is not only a great manager but also a very kind mentor."
       },
       {
-        "word": "Rhythm",
-        "meaning_zh": "節奏；規律",
-        "example": "It took me a while to find a good rhythm for my new morning routine."
+        "word": "if I had been",
+        "meaning_zh": "如果我當時是...（與過去事實相反的假設語氣）",
+        "example": "If I had been more careful, I wouldn't have made that error."
       }
     ],
     "podcast_script": [
       {
         "speaker": "Alex",
-        "text": "Hey Maya, have you been feeling overwhelmed with working from home lately?"
+        "text": "Hey Maya, have you ever felt super nervous before a big client meeting?"
       },
       {
         "speaker": "Maya",
-        "text": "Honestly, yes. It is tough juggling all these chores while trying to focus on my projects."
+        "text": "Oh, definitely. Just last week, I was worried about my presentation. It’s tough in such a fast-paced office."
       },
       {
         "speaker": "Alex",
-        "text": "I totally get that. I had back-to-back meetings yesterday and felt exhausted by noon."
+        "text": "Tell me about it. I actually struggled to break the ice during my last meeting. It was so awkward."
       },
       {
         "speaker": "Maya",
-        "text": "Exactly! It is so hard to switch off when your office is right in your living room."
+        "text": "I totally get that. Sometimes we overthink things. Did you try to make it more personal?"
       },
       {
         "speaker": "Alex",
-        "text": "My manager mentioned 'no-meeting Fridays' recently. Have you heard about that?"
+        "text": "Not really. But the article I read mentioned that if I had been more relaxed, it would have gone better."
       },
       {
         "speaker": "Maya",
-        "text": "That sounds like a dream! It would definitely help prevent burnout."
+        "text": "That’s true. Being relatable is often better than being perfect. People appreciate that."
       },
       {
         "speaker": "Alex",
-        "text": "I agree. I have even started using a dedicated workspace to keep things separate."
+        "text": "Exactly. I guess I need to stop aiming for 100% perfection every single time."
       },
       {
         "speaker": "Maya",
-        "text": "That is a smart move. I think I need to try that to find a better rhythm."
+        "text": "For sure. Just start with small conversations, and you’ll see, it gets easier!"
       }
     ],
     "comprehension_quiz": [
       {
-        "question": "What does the author suggest to help maintain a work-life balance?",
+        "question": "What does the author suggest about communication in the office?",
         "options": [
-          "Working longer hours on Fridays",
-          "Having a specific area for work",
-          "Ignoring emails after noon",
-          "Doing household chores during meetings"
+          "One must be perfect to be a good communicator.",
+          "Focusing on being relatable is better than aiming for perfection.",
+          "Small talk is unnecessary in professional business meetings.",
+          "You should always let your supervisor speak first."
         ],
         "correct_index": 1,
-        "explanation_zh": "文章中提到使用專用辦公空間（dedicated workspace）有助於在心理上將專業任務與個人生活分開。"
+        "explanation_zh": "文章中提到與其追求完美，不如試著讓人感到親切（relatable），這樣對溝通更有幫助。"
       },
       {
-        "question": "What is the primary purpose of 'no-meeting Fridays'?",
+        "question": "Which sentence correctly reflects the author's past regret using a conditional structure?",
         "options": [
-          "To allow employees to leave work early",
-          "To host social events for the team",
-          "To provide time for deep, focused work",
-          "To encourage more communication between teams"
+          "If I am confident, the meeting goes well.",
+          "If I were confident, the meeting would go well.",
+          "If I had been more confident, the meeting would have gone smoother.",
+          "If I have been confident, the meeting would go smoother."
         ],
         "correct_index": 2,
-        "explanation_zh": "文章提到 'no-meeting Fridays' 是為了讓員工有時間進行 deep work（深度工作），並幫助大家趕上進度。"
+        "explanation_zh": "這是與過去事實相反的假設語氣（Third Conditional），結構為 If + had + p.p., would have + p.p.，故選 2。"
       }
     ],
     "speaking_questions": [
-      "How do you usually spend your free time after a long day of work or study?",
-      "If your company decided to move to a fully remote model permanently, what would be the biggest challenge for you and why?"
+      "How do you usually start a conversation with someone you just met at a social event?",
+      "If you were asked to give a presentation to a new client next week, what steps would you take to prepare?"
     ]
   },
-  "latest_lesson_date": "2026-12-17"
+  "latest_lesson_date": "2026-12-18"
 }
