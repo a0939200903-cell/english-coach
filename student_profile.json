@@ -194,6 +194,12 @@
       "title": "Navigating Office Small Talk and Networking",
       "category": "Business Communication",
       "toeic_score": 550
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Navigating Office Small Talk and Networking",
+      "category": "Business Communication",
+      "toeic_score": 550
     }
   ],
   "vocab_bank": [
@@ -691,106 +697,111 @@
       "word": "if I had been",
       "meaning_zh": "如果我當時是...（與過去事實相反的假設語氣）",
       "date": "2026-12-18"
+    },
+    {
+      "word": "Gravitate toward",
+      "meaning_zh": "被吸引到；傾向於",
+      "date": "2026-12-20"
     }
   ],
   "latest_topic": "Navigating Office Small Talk and Networking",
   "latest_questions": [
-    "How do you usually start a conversation with someone you don't know very well?",
-    "If you were asked to represent your company at a networking event, what is one strategy you would use to make others feel comfortable?"
+    "What is your go-to topic when you want to start a conversation with someone you don't know very well?",
+    "How do you handle small talk in a professional setting when you are feeling tired or busy?"
   ],
   "latest_lesson": {
     "topic_title": "Navigating Office Small Talk and Networking",
     "category": "Business Communication",
-    "article": "In today’s fast-paced work environment, mastering the art of small talk is just as important as meeting deadlines. Many professionals feel anxious when they have to strike up a conversation in the breakroom or at networking events. However, small talk is not just about filling silence; it is the foundation for building professional relationships. If you were to attend a conference next week, would you know how to introduce yourself effectively? Never should you underestimate the power of a genuine connection. Often, people overthink their opening lines. Instead of worrying about sounding perfect, focus on asking open-ended questions like 'How has your week been?' or 'What are you working on lately?' Not only does this show interest, but it also takes the pressure off you to carry the entire conversation. If I had known how simple it was earlier in my career, I would have started networking much sooner. Remember, the goal is to be approachable. Even if you are an introvert, small steps go a long way. By practicing these casual interactions, you will eventually feel more confident, which will surely help you climb the corporate ladder and open doors to new opportunities.",
+    "article": "In today’s fast-paced workplace, mastering small talk is more than just being friendly; it is a key skill for career growth. Whether you are at a coffee station or waiting for a meeting to start, these brief interactions help build rapport with colleagues. However, many professionals feel anxious about what to say. The secret is to keep it light and open-ended. Instead of asking 'How are you?', which often leads to a dead-end response, try asking 'What are you working on these days?' or 'How was your weekend?'. Not only do these questions show interest, but they also give your coworkers space to share. Rarely do we realize how much a simple conversation can influence our professional relationships. Should you ever feel stuck, remember that listening is just as important as speaking. If you show genuine curiosity, people will naturally gravitate toward you. By practicing these small moments, you will eventually find it much easier to network during larger business events. Never underestimate the power of a casual chat to open doors for future collaboration. It is not just about the words; it is about making others feel valued in the professional space.",
     "vocabulary": [
       {
-        "word": "Strike up",
-        "meaning_zh": "開始（對話或關係）",
-        "example": "It can be intimidating to strike up a conversation with someone you just met."
+        "word": "Rapport",
+        "meaning_zh": "融洽關係；和諧的關係",
+        "example": "Building a good rapport with your team is essential for long-term project success."
       },
       {
         "word": "Open-ended",
-        "meaning_zh": "開放式的（無法用是或否回答的）",
-        "example": "Using open-ended questions is a great way to keep a conversation going."
+        "meaning_zh": "開放式的（問題）",
+        "example": "Try using open-ended questions to encourage your clients to share more details."
+      },
+      {
+        "word": "Dead-end",
+        "meaning_zh": "死胡同；無進展的",
+        "example": "The conversation hit a dead-end when I asked a simple yes-no question."
+      },
+      {
+        "word": "Gravitate toward",
+        "meaning_zh": "被吸引到；傾向於",
+        "example": "People tend to gravitate toward positive and enthusiastic colleagues."
       },
       {
         "word": "Underestimate",
         "meaning_zh": "低估",
-        "example": "Never underestimate the importance of active listening in a meeting."
-      },
-      {
-        "word": "Approachable",
-        "meaning_zh": "平易近人的；容易親近的",
-        "example": "Having a smile on your face makes you seem more approachable to your colleagues."
-      },
-      {
-        "word": "Go a long way",
-        "meaning_zh": "有很大的幫助；效果顯著",
-        "example": "A little bit of preparation will go a long way in your job interview."
+        "example": "Never underestimate the importance of preparation before a big presentation."
       }
     ],
     "podcast_script": [
       {
         "speaker": "Alex",
-        "text": "Hey Maya, do you ever find it hard to talk to people at work, like in the breakroom?"
+        "text": "Hey Maya, I was reading this article about office small talk. It says it's actually crucial for networking. What do you think?"
       },
       {
         "speaker": "Maya",
-        "text": "Oh, definitely! Sometimes it feels a bit awkward, doesn't it? I usually just stare at the coffee machine."
+        "text": "Oh, totally! I used to be so nervous about it, but now I realize it's just about being human, you know?"
       },
       {
         "speaker": "Alex",
-        "text": "Exactly! But I read that small talk is actually the key to building real relationships."
+        "text": "Exactly. The article suggests avoiding 'How are you?' because it’s a bit of a dead-end."
       },
       {
         "speaker": "Maya",
-        "text": "That makes sense. But honestly, I never know how to start. I'm always worried about saying something boring."
+        "text": "I agree. If you ask someone 'What are you working on?', it gives them so much more to talk about."
       },
       {
         "speaker": "Alex",
-        "text": "The secret is to ask open-ended questions. Like, instead of 'How are you?', try 'What are you working on lately?'"
+        "text": "True. But wait, should you ever bring up sensitive topics, or just stick to the light stuff?"
       },
       {
         "speaker": "Maya",
-        "text": "That’s a good point. It takes the pressure off me because the other person does the talking!"
+        "text": "Definitely stick to light topics. Keep it professional but friendly. It helps build rapport without being intrusive."
       },
       {
         "speaker": "Alex",
-        "text": "Right! And if I had known that years ago, I would have been much less stressed at networking events."
+        "text": "That makes sense. I guess I've been overthinking it all this time."
       },
       {
         "speaker": "Maya",
-        "text": "I agree. I think I'll try that tomorrow. A little effort really does go a long way, right?"
+        "text": "Don't worry, we've all been there! Just listen more than you speak, and you'll be fine."
       }
     ],
     "comprehension_quiz": [
       {
-        "question": "What does the author suggest to make small talk easier?",
+        "question": "According to the article, why should you avoid asking 'How are you?' during small talk?",
         "options": [
-          "Focus on giving perfect, impressive answers.",
-          "Avoid talking to people unless necessary.",
-          "Ask questions that require more than a 'yes' or 'no' answer.",
-          "Only talk to people who are in your own department."
-        ],
-        "correct_index": 2,
-        "explanation_zh": "文章建議使用開放式問題（open-ended questions），這類問題無法單純以是或否回答，有助於延續對話。"
-      },
-      {
-        "question": "Which sentence correctly reflects the author's advice regarding networking?",
-        "options": [
-          "Networking is only for extroverts.",
-          "You should never underestimate the value of genuine connections.",
-          "Networking should always be done at formal conferences only.",
-          "You must avoid being approachable to remain professional."
+          "It is considered rude in a business setting.",
+          "It usually leads to a short, unengaging response.",
+          "It takes too much time to answer.",
+          "It is only used for close friends, not colleagues."
         ],
         "correct_index": 1,
-        "explanation_zh": "文章中提到 'Never should you underestimate the power of a genuine connection'，強調建立真誠關係的重要性。"
+        "explanation_zh": "文章提到 'How are you?' 常會導致對話中斷（dead-end response），因此建議使用開放式問題來延續對話。"
+      },
+      {
+        "question": "What does the author suggest you do if you feel 'stuck' during a conversation?",
+        "options": [
+          "Change the subject immediately.",
+          "Ask a different person for help.",
+          "Focus on listening to the other person.",
+          "End the conversation politely."
+        ],
+        "correct_index": 2,
+        "explanation_zh": "文章中明確提到 'If you ever feel stuck, remember that listening is just as important as speaking.'，強調傾聽的重要性。"
       }
     ],
     "speaking_questions": [
-      "How do you usually start a conversation with someone you don't know very well?",
-      "If you were asked to represent your company at a networking event, what is one strategy you would use to make others feel comfortable?"
+      "What is your go-to topic when you want to start a conversation with someone you don't know very well?",
+      "How do you handle small talk in a professional setting when you are feeling tired or busy?"
     ]
   },
-  "latest_lesson_date": "2026-12-19"
+  "latest_lesson_date": "2026-12-20"
 }
