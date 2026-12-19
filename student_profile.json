@@ -188,6 +188,12 @@
       "title": "Navigating Office Communication Challenges",
       "category": "Business & Daily Life",
       "toeic_score": 550
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Navigating Office Small Talk and Networking",
+      "category": "Business Communication",
+      "toeic_score": 550
     }
   ],
   "vocab_bank": [
@@ -687,104 +693,104 @@
       "date": "2026-12-18"
     }
   ],
-  "latest_topic": "Navigating Office Communication Challenges",
+  "latest_topic": "Navigating Office Small Talk and Networking",
   "latest_questions": [
-    "How do you usually start a conversation with someone you just met at a social event?",
-    "If you were asked to give a presentation to a new client next week, what steps would you take to prepare?"
+    "How do you usually start a conversation with someone you don't know very well?",
+    "If you were asked to represent your company at a networking event, what is one strategy you would use to make others feel comfortable?"
   ],
   "latest_lesson": {
-    "topic_title": "Navigating Office Communication Challenges",
-    "category": "Business & Daily Life",
-    "article": "In today’s fast-paced office, clear communication is everything. However, things can get tricky when you have to balance professional tasks with small talk. Last week, I had a meeting with a new client. I was so nervous that I barely spoke, which made the atmosphere quite awkward. Not only did I forget to introduce myself properly, but I also failed to explain our main proposal clearly. Looking back, I realize I should have prepared more casual conversation starters to break the ice. If I had been more confident, the meeting would have gone much smoother. It is a common struggle for many of us, especially when we are worried about making a mistake in front of a supervisor. The key is to practice active listening and remember that everyone appreciates a genuine effort. Instead of aiming for perfection, try to focus on being relatable. Rarely do we see someone who is perfect at everything from day one. By taking small steps, like greeting colleagues or asking thoughtful questions during meetings, you can gradually build your professional presence. Remember, if you were to approach these interactions with a positive mindset, your communication skills would naturally improve over time.",
+    "topic_title": "Navigating Office Small Talk and Networking",
+    "category": "Business Communication",
+    "article": "In today’s fast-paced work environment, mastering the art of small talk is just as important as meeting deadlines. Many professionals feel anxious when they have to strike up a conversation in the breakroom or at networking events. However, small talk is not just about filling silence; it is the foundation for building professional relationships. If you were to attend a conference next week, would you know how to introduce yourself effectively? Never should you underestimate the power of a genuine connection. Often, people overthink their opening lines. Instead of worrying about sounding perfect, focus on asking open-ended questions like 'How has your week been?' or 'What are you working on lately?' Not only does this show interest, but it also takes the pressure off you to carry the entire conversation. If I had known how simple it was earlier in my career, I would have started networking much sooner. Remember, the goal is to be approachable. Even if you are an introvert, small steps go a long way. By practicing these casual interactions, you will eventually feel more confident, which will surely help you climb the corporate ladder and open doors to new opportunities.",
     "vocabulary": [
       {
-        "word": "break the ice",
-        "meaning_zh": "打破僵局",
-        "example": "I told a small joke at the start of the meeting to help break the ice."
+        "word": "Strike up",
+        "meaning_zh": "開始（對話或關係）",
+        "example": "It can be intimidating to strike up a conversation with someone you just met."
       },
       {
-        "word": "fast-paced",
-        "meaning_zh": "節奏快的",
-        "example": "Working in a fast-paced environment can be stressful but very rewarding."
+        "word": "Open-ended",
+        "meaning_zh": "開放式的（無法用是或否回答的）",
+        "example": "Using open-ended questions is a great way to keep a conversation going."
       },
       {
-        "word": "relatable",
-        "meaning_zh": "有共鳴的、易理解的",
-        "example": "She makes her presentations very relatable by using everyday examples."
+        "word": "Underestimate",
+        "meaning_zh": "低估",
+        "example": "Never underestimate the importance of active listening in a meeting."
       },
       {
-        "word": "not only... but also...",
-        "meaning_zh": "不僅...而且...",
-        "example": "He is not only a great manager but also a very kind mentor."
+        "word": "Approachable",
+        "meaning_zh": "平易近人的；容易親近的",
+        "example": "Having a smile on your face makes you seem more approachable to your colleagues."
       },
       {
-        "word": "if I had been",
-        "meaning_zh": "如果我當時是...（與過去事實相反的假設語氣）",
-        "example": "If I had been more careful, I wouldn't have made that error."
+        "word": "Go a long way",
+        "meaning_zh": "有很大的幫助；效果顯著",
+        "example": "A little bit of preparation will go a long way in your job interview."
       }
     ],
     "podcast_script": [
       {
         "speaker": "Alex",
-        "text": "Hey Maya, have you ever felt super nervous before a big client meeting?"
+        "text": "Hey Maya, do you ever find it hard to talk to people at work, like in the breakroom?"
       },
       {
         "speaker": "Maya",
-        "text": "Oh, definitely. Just last week, I was worried about my presentation. It’s tough in such a fast-paced office."
+        "text": "Oh, definitely! Sometimes it feels a bit awkward, doesn't it? I usually just stare at the coffee machine."
       },
       {
         "speaker": "Alex",
-        "text": "Tell me about it. I actually struggled to break the ice during my last meeting. It was so awkward."
+        "text": "Exactly! But I read that small talk is actually the key to building real relationships."
       },
       {
         "speaker": "Maya",
-        "text": "I totally get that. Sometimes we overthink things. Did you try to make it more personal?"
+        "text": "That makes sense. But honestly, I never know how to start. I'm always worried about saying something boring."
       },
       {
         "speaker": "Alex",
-        "text": "Not really. But the article I read mentioned that if I had been more relaxed, it would have gone better."
+        "text": "The secret is to ask open-ended questions. Like, instead of 'How are you?', try 'What are you working on lately?'"
       },
       {
         "speaker": "Maya",
-        "text": "That’s true. Being relatable is often better than being perfect. People appreciate that."
+        "text": "That’s a good point. It takes the pressure off me because the other person does the talking!"
       },
       {
         "speaker": "Alex",
-        "text": "Exactly. I guess I need to stop aiming for 100% perfection every single time."
+        "text": "Right! And if I had known that years ago, I would have been much less stressed at networking events."
       },
       {
         "speaker": "Maya",
-        "text": "For sure. Just start with small conversations, and you’ll see, it gets easier!"
+        "text": "I agree. I think I'll try that tomorrow. A little effort really does go a long way, right?"
       }
     ],
     "comprehension_quiz": [
       {
-        "question": "What does the author suggest about communication in the office?",
+        "question": "What does the author suggest to make small talk easier?",
         "options": [
-          "One must be perfect to be a good communicator.",
-          "Focusing on being relatable is better than aiming for perfection.",
-          "Small talk is unnecessary in professional business meetings.",
-          "You should always let your supervisor speak first."
-        ],
-        "correct_index": 1,
-        "explanation_zh": "文章中提到與其追求完美，不如試著讓人感到親切（relatable），這樣對溝通更有幫助。"
-      },
-      {
-        "question": "Which sentence correctly reflects the author's past regret using a conditional structure?",
-        "options": [
-          "If I am confident, the meeting goes well.",
-          "If I were confident, the meeting would go well.",
-          "If I had been more confident, the meeting would have gone smoother.",
-          "If I have been confident, the meeting would go smoother."
+          "Focus on giving perfect, impressive answers.",
+          "Avoid talking to people unless necessary.",
+          "Ask questions that require more than a 'yes' or 'no' answer.",
+          "Only talk to people who are in your own department."
         ],
         "correct_index": 2,
-        "explanation_zh": "這是與過去事實相反的假設語氣（Third Conditional），結構為 If + had + p.p., would have + p.p.，故選 2。"
+        "explanation_zh": "文章建議使用開放式問題（open-ended questions），這類問題無法單純以是或否回答，有助於延續對話。"
+      },
+      {
+        "question": "Which sentence correctly reflects the author's advice regarding networking?",
+        "options": [
+          "Networking is only for extroverts.",
+          "You should never underestimate the value of genuine connections.",
+          "Networking should always be done at formal conferences only.",
+          "You must avoid being approachable to remain professional."
+        ],
+        "correct_index": 1,
+        "explanation_zh": "文章中提到 'Never should you underestimate the power of a genuine connection'，強調建立真誠關係的重要性。"
       }
     ],
     "speaking_questions": [
-      "How do you usually start a conversation with someone you just met at a social event?",
-      "If you were asked to give a presentation to a new client next week, what steps would you take to prepare?"
+      "How do you usually start a conversation with someone you don't know very well?",
+      "If you were asked to represent your company at a networking event, what is one strategy you would use to make others feel comfortable?"
     ]
   },
-  "latest_lesson_date": "2026-12-18"
+  "latest_lesson_date": "2026-12-19"
 }
