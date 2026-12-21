@@ -200,6 +200,12 @@
       "title": "Navigating Office Small Talk and Networking",
       "category": "Business Communication",
       "toeic_score": 550
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Navigating Office Small Talk and Networking",
+      "category": "Business Communication",
+      "toeic_score": 550
     }
   ],
   "vocab_bank": [
@@ -702,106 +708,111 @@
       "word": "Gravitate toward",
       "meaning_zh": "被吸引到；傾向於",
       "date": "2026-12-20"
+    },
+    {
+      "word": "Networking",
+      "meaning_zh": "建立人脈",
+      "date": "2026-12-21"
     }
   ],
   "latest_topic": "Navigating Office Small Talk and Networking",
   "latest_questions": [
     "What is your go-to topic when you want to start a conversation with someone you don't know very well?",
-    "How do you handle small talk in a professional setting when you are feeling tired or busy?"
+    "If you were at a professional conference and didn't know anyone, what steps would you take to introduce yourself to others?"
   ],
   "latest_lesson": {
     "topic_title": "Navigating Office Small Talk and Networking",
     "category": "Business Communication",
-    "article": "In today’s fast-paced workplace, mastering small talk is more than just being friendly; it is a key skill for career growth. Whether you are at a coffee station or waiting for a meeting to start, these brief interactions help build rapport with colleagues. However, many professionals feel anxious about what to say. The secret is to keep it light and open-ended. Instead of asking 'How are you?', which often leads to a dead-end response, try asking 'What are you working on these days?' or 'How was your weekend?'. Not only do these questions show interest, but they also give your coworkers space to share. Rarely do we realize how much a simple conversation can influence our professional relationships. Should you ever feel stuck, remember that listening is just as important as speaking. If you show genuine curiosity, people will naturally gravitate toward you. By practicing these small moments, you will eventually find it much easier to network during larger business events. Never underestimate the power of a casual chat to open doors for future collaboration. It is not just about the words; it is about making others feel valued in the professional space.",
+    "article": "In today’s fast-paced workplace, mastering small talk is just as important as finishing your daily tasks. Many employees feel nervous about starting a conversation, but it is actually a vital skill for career growth. Whether you are grabbing a coffee in the breakroom or waiting for a meeting to start, these brief interactions help you build rapport with colleagues. For instance, instead of looking at your phone, try asking, 'How is your week going so far?' or 'Are you working on anything interesting lately?' Not only do these questions break the ice, but they also show that you are approachable. If you were to attend a professional networking event, you would find that active listening is the secret ingredient. Never underestimate the power of a genuine smile and a follow-up question. Remember, networking isn't just about collecting business cards; it is about creating meaningful connections. Should you find yourself in a silent elevator, don't panic! A simple comment about the weather or a local event can turn an awkward moment into a great conversation. By practicing these small daily interactions, you will gain the confidence needed to handle larger meetings and presentations with ease.",
     "vocabulary": [
       {
-        "word": "Rapport",
-        "meaning_zh": "融洽關係；和諧的關係",
-        "example": "Building a good rapport with your team is essential for long-term project success."
+        "word": "Build rapport",
+        "meaning_zh": "建立關係",
+        "example": "It is essential to build rapport with your team members to ensure smooth collaboration."
       },
       {
-        "word": "Open-ended",
-        "meaning_zh": "開放式的（問題）",
-        "example": "Try using open-ended questions to encourage your clients to share more details."
+        "word": "Break the ice",
+        "meaning_zh": "打破僵局",
+        "example": "He told a funny story to break the ice before the formal meeting began."
       },
       {
-        "word": "Dead-end",
-        "meaning_zh": "死胡同；無進展的",
-        "example": "The conversation hit a dead-end when I asked a simple yes-no question."
-      },
-      {
-        "word": "Gravitate toward",
-        "meaning_zh": "被吸引到；傾向於",
-        "example": "People tend to gravitate toward positive and enthusiastic colleagues."
+        "word": "Approachable",
+        "meaning_zh": "易於親近的",
+        "example": "Our manager is very approachable, so feel free to share your ideas with her."
       },
       {
         "word": "Underestimate",
         "meaning_zh": "低估",
         "example": "Never underestimate the importance of preparation before a big presentation."
+      },
+      {
+        "word": "Networking",
+        "meaning_zh": "建立人脈",
+        "example": "Attending conferences is a great way to start networking with industry experts."
       }
     ],
     "podcast_script": [
       {
         "speaker": "Alex",
-        "text": "Hey Maya, I was reading this article about office small talk. It says it's actually crucial for networking. What do you think?"
+        "text": "Hey Maya, do you ever find small talk at the office a bit awkward?"
       },
       {
         "speaker": "Maya",
-        "text": "Oh, totally! I used to be so nervous about it, but now I realize it's just about being human, you know?"
+        "text": "Oh, totally! Sometimes I just don't know what to say when I'm stuck in the elevator with a senior manager."
       },
       {
         "speaker": "Alex",
-        "text": "Exactly. The article suggests avoiding 'How are you?' because it’s a bit of a dead-end."
+        "text": "I get that. But the article says it’s actually a key skill for our careers."
       },
       {
         "speaker": "Maya",
-        "text": "I agree. If you ask someone 'What are you working on?', it gives them so much more to talk about."
+        "text": "True. I guess it helps build rapport, right? It makes us seem more approachable."
       },
       {
         "speaker": "Alex",
-        "text": "True. But wait, should you ever bring up sensitive topics, or just stick to the light stuff?"
+        "text": "Exactly. Even just asking how their week is going can really break the ice."
       },
       {
         "speaker": "Maya",
-        "text": "Definitely stick to light topics. Keep it professional but friendly. It helps build rapport without being intrusive."
+        "text": "That's a good point. I usually just check my phone to avoid the silence."
       },
       {
         "speaker": "Alex",
-        "text": "That makes sense. I guess I've been overthinking it all this time."
+        "text": "I do that too, but maybe we should stop! What if we tried asking one simple question tomorrow?"
       },
       {
         "speaker": "Maya",
-        "text": "Don't worry, we've all been there! Just listen more than you speak, and you'll be fine."
+        "text": "Sounds like a plan. It might be scary at first, but practice makes perfect!"
       }
     ],
     "comprehension_quiz": [
       {
-        "question": "According to the article, why should you avoid asking 'How are you?' during small talk?",
+        "question": "According to the article, why is small talk considered important?",
         "options": [
-          "It is considered rude in a business setting.",
-          "It usually leads to a short, unengaging response.",
-          "It takes too much time to answer.",
-          "It is only used for close friends, not colleagues."
+          "It helps employees finish their tasks faster.",
+          "It is a necessary skill for career development and building connections.",
+          "It allows employees to use their phones during work hours.",
+          "It is the best way to avoid attending formal meetings."
         ],
         "correct_index": 1,
-        "explanation_zh": "文章提到 'How are you?' 常會導致對話中斷（dead-end response），因此建議使用開放式問題來延續對話。"
+        "explanation_zh": "文章提到小談話（small talk）是職涯成長的關鍵技能，有助於與同事建立關係。"
       },
       {
-        "question": "What does the author suggest you do if you feel 'stuck' during a conversation?",
+        "question": "Which of the following describes the author's advice for networking?",
         "options": [
-          "Change the subject immediately.",
-          "Ask a different person for help.",
-          "Focus on listening to the other person.",
-          "End the conversation politely."
+          "Focus on collecting as many business cards as possible.",
+          "Avoid speaking until you are spoken to.",
+          "Practice active listening and show genuine interest.",
+          "Only talk about professional topics like the economy."
         ],
         "correct_index": 2,
-        "explanation_zh": "文章中明確提到 'If you ever feel stuck, remember that listening is just as important as speaking.'，強調傾聽的重要性。"
+        "explanation_zh": "文章強調人脈建立不只是搜集名片，重點在於積極傾聽與建立有意義的連結。"
       }
     ],
     "speaking_questions": [
       "What is your go-to topic when you want to start a conversation with someone you don't know very well?",
-      "How do you handle small talk in a professional setting when you are feeling tired or busy?"
+      "If you were at a professional conference and didn't know anyone, what steps would you take to introduce yourself to others?"
     ]
   },
-  "latest_lesson_date": "2026-12-20"
+  "latest_lesson_date": "2026-12-21"
 }
