@@ -206,6 +206,12 @@
       "title": "Navigating Office Small Talk and Networking",
       "category": "Business Communication",
       "toeic_score": 550
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Navigating Office Small Talk and Networking",
+      "category": "Business & Daily English",
+      "toeic_score": 550
     }
   ],
   "vocab_bank": [
@@ -713,106 +719,116 @@
       "word": "Networking",
       "meaning_zh": "建立人脈",
       "date": "2026-12-21"
+    },
+    {
+      "word": "High-stakes",
+      "meaning_zh": "高風險的；至關重要的",
+      "date": "2026-12-22"
+    },
+    {
+      "word": "Solely",
+      "meaning_zh": "僅僅；唯一地",
+      "date": "2026-12-22"
     }
   ],
   "latest_topic": "Navigating Office Small Talk and Networking",
   "latest_questions": [
-    "What is your go-to topic when you want to start a conversation with someone you don't know very well?",
-    "If you were at a professional conference and didn't know anyone, what steps would you take to introduce yourself to others?"
+    "What is your favorite topic to talk about when you first meet someone at a social event?",
+    "In a high-stakes business meeting, how would you start a conversation to build rapport with a potential client?"
   ],
   "latest_lesson": {
     "topic_title": "Navigating Office Small Talk and Networking",
-    "category": "Business Communication",
-    "article": "In today’s fast-paced workplace, mastering small talk is just as important as finishing your daily tasks. Many employees feel nervous about starting a conversation, but it is actually a vital skill for career growth. Whether you are grabbing a coffee in the breakroom or waiting for a meeting to start, these brief interactions help you build rapport with colleagues. For instance, instead of looking at your phone, try asking, 'How is your week going so far?' or 'Are you working on anything interesting lately?' Not only do these questions break the ice, but they also show that you are approachable. If you were to attend a professional networking event, you would find that active listening is the secret ingredient. Never underestimate the power of a genuine smile and a follow-up question. Remember, networking isn't just about collecting business cards; it is about creating meaningful connections. Should you find yourself in a silent elevator, don't panic! A simple comment about the weather or a local event can turn an awkward moment into a great conversation. By practicing these small daily interactions, you will gain the confidence needed to handle larger meetings and presentations with ease.",
+    "category": "Business & Daily English",
+    "article": "In today’s fast-paced work environment, small talk is more than just filler; it is a vital networking tool. Whether you are grabbing a coffee in the breakroom or waiting for a meeting to start, these brief interactions can build rapport with colleagues. However, many professionals struggle to move beyond the weather. To make a lasting impression, try asking open-ended questions. Instead of saying, 'How was your weekend?', try 'What was the highlight of your weekend?' This simple shift invites more than a one-word answer. Furthermore, mastering professional small talk helps when you are in a high-stakes meeting. Rarely do we see someone succeed solely on technical skills. Rarely, too, do we find a leader who cannot connect with their team. By practicing these casual yet meaningful exchanges, you will feel less anxious during networking events. Remember, not only should you be prepared to share your own updates, but you must also listen actively to others. If you listen closely, you might find common interests that lead to future collaboration. Don't be afraid to step out of your comfort zone, because the best business opportunities often arise from the most unexpected conversations.",
     "vocabulary": [
       {
-        "word": "Build rapport",
-        "meaning_zh": "建立關係",
-        "example": "It is essential to build rapport with your team members to ensure smooth collaboration."
+        "word": "Rapport",
+        "meaning_zh": "融洽的關係；和諧一致",
+        "example": "We quickly built a good rapport with the new clients during the dinner."
       },
       {
-        "word": "Break the ice",
-        "meaning_zh": "打破僵局",
-        "example": "He told a funny story to break the ice before the formal meeting began."
+        "word": "Open-ended",
+        "meaning_zh": "開放式的（指無法用是或否回答的問題）",
+        "example": "Using open-ended questions is a great way to keep the conversation flowing."
       },
       {
-        "word": "Approachable",
-        "meaning_zh": "易於親近的",
-        "example": "Our manager is very approachable, so feel free to share your ideas with her."
+        "word": "High-stakes",
+        "meaning_zh": "高風險的；至關重要的",
+        "example": "This is a high-stakes project, so we need everyone to be fully focused."
       },
       {
-        "word": "Underestimate",
-        "meaning_zh": "低估",
-        "example": "Never underestimate the importance of preparation before a big presentation."
+        "word": "Solely",
+        "meaning_zh": "僅僅；唯一地",
+        "example": "Success is not solely about luck; it is about hard work and preparation."
       },
       {
-        "word": "Networking",
-        "meaning_zh": "建立人脈",
-        "example": "Attending conferences is a great way to start networking with industry experts."
+        "word": "Comfort zone",
+        "meaning_zh": "舒適圈",
+        "example": "Sometimes you have to step out of your comfort zone to grow professionally."
       }
     ],
     "podcast_script": [
       {
         "speaker": "Alex",
-        "text": "Hey Maya, do you ever find small talk at the office a bit awkward?"
+        "text": "Hey Maya, I read this interesting article about small talk at work. Do you find it easy to chat with colleagues?"
       },
       {
         "speaker": "Maya",
-        "text": "Oh, totally! Sometimes I just don't know what to say when I'm stuck in the elevator with a senior manager."
+        "text": "Honestly, Alex? Sometimes it’s a bit awkward. I usually stick to talking about the weather."
       },
       {
         "speaker": "Alex",
-        "text": "I get that. But the article says it’s actually a key skill for our careers."
+        "text": "Same here! But the article says we should use open-ended questions to build better rapport."
       },
       {
         "speaker": "Maya",
-        "text": "True. I guess it helps build rapport, right? It makes us seem more approachable."
+        "text": "That makes sense. Like, asking 'What was the highlight of your weekend?' instead of just 'How are you?'"
       },
       {
         "speaker": "Alex",
-        "text": "Exactly. Even just asking how their week is going can really break the ice."
+        "text": "Exactly. It sounds way more engaging. Also, it mentioned that rarely do we succeed solely on technical skills."
       },
       {
         "speaker": "Maya",
-        "text": "That's a good point. I usually just check my phone to avoid the silence."
+        "text": "That’s a good point. Networking is definitely a soft skill that really matters in high-stakes environments."
       },
       {
         "speaker": "Alex",
-        "text": "I do that too, but maybe we should stop! What if we tried asking one simple question tomorrow?"
+        "text": "Totally. I think I’ll try to step out of my comfort zone and start more meaningful chats tomorrow."
       },
       {
         "speaker": "Maya",
-        "text": "Sounds like a plan. It might be scary at first, but practice makes perfect!"
+        "text": "Good luck with that! Let me know if you discover any cool common interests with the team."
       }
     ],
     "comprehension_quiz": [
       {
-        "question": "According to the article, why is small talk considered important?",
+        "question": "According to the article, why should you ask open-ended questions?",
         "options": [
-          "It helps employees finish their tasks faster.",
-          "It is a necessary skill for career development and building connections.",
-          "It allows employees to use their phones during work hours.",
-          "It is the best way to avoid attending formal meetings."
-        ],
-        "correct_index": 1,
-        "explanation_zh": "文章提到小談話（small talk）是職涯成長的關鍵技能，有助於與同事建立關係。"
-      },
-      {
-        "question": "Which of the following describes the author's advice for networking?",
-        "options": [
-          "Focus on collecting as many business cards as possible.",
-          "Avoid speaking until you are spoken to.",
-          "Practice active listening and show genuine interest.",
-          "Only talk about professional topics like the economy."
+          "To finish meetings faster.",
+          "To force colleagues to share secrets.",
+          "To encourage more detailed and engaging responses.",
+          "To show off your advanced vocabulary."
         ],
         "correct_index": 2,
-        "explanation_zh": "文章強調人脈建立不只是搜集名片，重點在於積極傾聽與建立有意義的連結。"
+        "explanation_zh": "文章提到開放式問題能引導出超過一個字的回答，進而讓對話更具互動性。"
+      },
+      {
+        "question": "Which of the following is true about the author's view on professional success?",
+        "options": [
+          "It depends entirely on technical expertise.",
+          "It is rarely achieved through hard work.",
+          "It is often unrelated to social connection.",
+          "It is rarely achieved without the ability to connect with others."
+        ],
+        "correct_index": 3,
+        "explanation_zh": "文章提到很少有領導者無法與團隊建立連結並取得成功，意即人際連結對成功至關重要。"
       }
     ],
     "speaking_questions": [
-      "What is your go-to topic when you want to start a conversation with someone you don't know very well?",
-      "If you were at a professional conference and didn't know anyone, what steps would you take to introduce yourself to others?"
+      "What is your favorite topic to talk about when you first meet someone at a social event?",
+      "In a high-stakes business meeting, how would you start a conversation to build rapport with a potential client?"
     ]
   },
-  "latest_lesson_date": "2026-12-21"
+  "latest_lesson_date": "2026-12-22"
 }
