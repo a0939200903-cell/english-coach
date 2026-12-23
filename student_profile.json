@@ -212,6 +212,12 @@
       "title": "Navigating Office Small Talk and Networking",
       "category": "Business & Daily English",
       "toeic_score": 550
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Navigating Office Small Talk and Networking",
+      "category": "Business & Daily Life",
+      "toeic_score": 550
     }
   ],
   "vocab_bank": [
@@ -729,106 +735,111 @@
       "word": "Solely",
       "meaning_zh": "僅僅；唯一地",
       "date": "2026-12-22"
+    },
+    {
+      "word": "Collaboration",
+      "meaning_zh": "合作",
+      "date": "2026-12-23"
     }
   ],
   "latest_topic": "Navigating Office Small Talk and Networking",
   "latest_questions": [
-    "What is your favorite topic to talk about when you first meet someone at a social event?",
-    "In a high-stakes business meeting, how would you start a conversation to build rapport with a potential client?"
+    "What is your favorite way to start a conversation with someone you just met at a party?",
+    "If you were to attend a major networking event for your career, what is one question you would ask to impress a potential partner?"
   ],
   "latest_lesson": {
     "topic_title": "Navigating Office Small Talk and Networking",
-    "category": "Business & Daily English",
-    "article": "In today’s fast-paced work environment, small talk is more than just filler; it is a vital networking tool. Whether you are grabbing a coffee in the breakroom or waiting for a meeting to start, these brief interactions can build rapport with colleagues. However, many professionals struggle to move beyond the weather. To make a lasting impression, try asking open-ended questions. Instead of saying, 'How was your weekend?', try 'What was the highlight of your weekend?' This simple shift invites more than a one-word answer. Furthermore, mastering professional small talk helps when you are in a high-stakes meeting. Rarely do we see someone succeed solely on technical skills. Rarely, too, do we find a leader who cannot connect with their team. By practicing these casual yet meaningful exchanges, you will feel less anxious during networking events. Remember, not only should you be prepared to share your own updates, but you must also listen actively to others. If you listen closely, you might find common interests that lead to future collaboration. Don't be afraid to step out of your comfort zone, because the best business opportunities often arise from the most unexpected conversations.",
+    "category": "Business & Daily Life",
+    "article": "In today’s fast-paced office environment, small talk is more than just filler; it is a vital tool for building professional relationships. Many employees feel nervous when they have to chat with colleagues or clients. However, the secret lies in preparation. Instead of sticking to basic questions about the weather, try to ask open-ended questions that encourage others to share more. For instance, if you are at a networking event, you might ask, 'What project are you most excited about this month?' This approach shows genuine interest and helps you stand out. Not only does this build rapport, but it also creates opportunities for future collaboration. Remember, never had I seen such a positive change in team morale until we started these weekly coffee chats. If you were to practice these techniques, you would likely feel more confident in your networking skills. Whether you are grabbing coffee or waiting for a meeting to start, these small moments can lead to big career wins. Keep it simple, stay curious, and you will find that networking becomes much easier over time.",
     "vocabulary": [
       {
-        "word": "Rapport",
-        "meaning_zh": "融洽的關係；和諧一致",
-        "example": "We quickly built a good rapport with the new clients during the dinner."
+        "word": "Small talk",
+        "meaning_zh": "閒聊、客套話",
+        "example": "Small talk with colleagues can actually help you feel more comfortable in the office."
       },
       {
         "word": "Open-ended",
-        "meaning_zh": "開放式的（指無法用是或否回答的問題）",
-        "example": "Using open-ended questions is a great way to keep the conversation flowing."
+        "meaning_zh": "開放式的（問題）",
+        "example": "When meeting new clients, it is better to ask open-ended questions to keep the conversation going."
       },
       {
-        "word": "High-stakes",
-        "meaning_zh": "高風險的；至關重要的",
-        "example": "This is a high-stakes project, so we need everyone to be fully focused."
+        "word": "Build rapport",
+        "meaning_zh": "建立關係、建立融洽的關係",
+        "example": "Spending time listening to your teammates is a great way to build rapport."
       },
       {
-        "word": "Solely",
-        "meaning_zh": "僅僅；唯一地",
-        "example": "Success is not solely about luck; it is about hard work and preparation."
+        "word": "Stand out",
+        "meaning_zh": "脫穎而出、顯眼",
+        "example": "Your unique approach to problem-solving really makes you stand out in the team."
       },
       {
-        "word": "Comfort zone",
-        "meaning_zh": "舒適圈",
-        "example": "Sometimes you have to step out of your comfort zone to grow professionally."
+        "word": "Collaboration",
+        "meaning_zh": "合作",
+        "example": "Successful collaboration requires clear communication and mutual respect."
       }
     ],
     "podcast_script": [
       {
         "speaker": "Alex",
-        "text": "Hey Maya, I read this interesting article about small talk at work. Do you find it easy to chat with colleagues?"
+        "text": "Hey Maya, do you ever find office small talk a bit awkward?"
       },
       {
         "speaker": "Maya",
-        "text": "Honestly, Alex? Sometimes it’s a bit awkward. I usually stick to talking about the weather."
+        "text": "Oh, definitely! Sometimes I just don't know what to say besides 'How is your day?'"
       },
       {
         "speaker": "Alex",
-        "text": "Same here! But the article says we should use open-ended questions to build better rapport."
+        "text": "Exactly. The article suggests asking open-ended questions, like asking about their current projects."
       },
       {
         "speaker": "Maya",
-        "text": "That makes sense. Like, asking 'What was the highlight of your weekend?' instead of just 'How are you?'"
+        "text": "That’s a smart move. It’s way better than talking about the weather for the hundredth time."
       },
       {
         "speaker": "Alex",
-        "text": "Exactly. It sounds way more engaging. Also, it mentioned that rarely do we succeed solely on technical skills."
+        "text": "Totally. It really helps to build rapport with people you don't know well."
       },
       {
         "speaker": "Maya",
-        "text": "That’s a good point. Networking is definitely a soft skill that really matters in high-stakes environments."
+        "text": "I like that. It makes networking feel more natural and less like a chore."
       },
       {
         "speaker": "Alex",
-        "text": "Totally. I think I’ll try to step out of my comfort zone and start more meaningful chats tomorrow."
+        "text": "Right, and the article mentions that if you were to practice these, you'd feel much more confident."
       },
       {
         "speaker": "Maya",
-        "text": "Good luck with that! Let me know if you discover any cool common interests with the team."
+        "text": "I agree. I’ll try that during our next team lunch!"
       }
     ],
     "comprehension_quiz": [
       {
-        "question": "According to the article, why should you ask open-ended questions?",
+        "question": "According to the article, why is small talk important in an office?",
         "options": [
-          "To finish meetings faster.",
-          "To force colleagues to share secrets.",
-          "To encourage more detailed and engaging responses.",
-          "To show off your advanced vocabulary."
+          "It helps employees finish their work faster.",
+          "It is a useful tool for building professional relationships.",
+          "It is required by the company to avoid silence.",
+          "It helps the manager track employee performance."
         ],
-        "correct_index": 2,
-        "explanation_zh": "文章提到開放式問題能引導出超過一個字的回答，進而讓對話更具互動性。"
+        "correct_index": 1,
+        "explanation_zh": "文章提到 small talk 是建立專業關係的重要工具，不僅僅是為了填補時間。"
       },
       {
-        "question": "Which of the following is true about the author's view on professional success?",
+        "question": "What kind of questions does the article recommend using?",
         "options": [
-          "It depends entirely on technical expertise.",
-          "It is rarely achieved through hard work.",
-          "It is often unrelated to social connection.",
-          "It is rarely achieved without the ability to connect with others."
+          "Yes or no questions.",
+          "Questions about the weather.",
+          "Open-ended questions.",
+          "Questions about personal salary."
         ],
-        "correct_index": 3,
-        "explanation_zh": "文章提到很少有領導者無法與團隊建立連結並取得成功，意即人際連結對成功至關重要。"
+        "correct_index": 2,
+        "explanation_zh": "文章建議使用 open-ended questions（開放式問題）來鼓勵對方多分享，進而開啟對話。"
       }
     ],
     "speaking_questions": [
-      "What is your favorite topic to talk about when you first meet someone at a social event?",
-      "In a high-stakes business meeting, how would you start a conversation to build rapport with a potential client?"
+      "What is your favorite way to start a conversation with someone you just met at a party?",
+      "If you were to attend a major networking event for your career, what is one question you would ask to impress a potential partner?"
     ]
   },
-  "latest_lesson_date": "2026-12-22"
+  "latest_lesson_date": "2026-12-23"
 }
