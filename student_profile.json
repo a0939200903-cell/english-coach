@@ -224,6 +224,12 @@
       "title": "Navigating Office Small Talk and Networking",
       "category": "Business Communication",
       "toeic_score": 550
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Navigating Office Small Talk",
+      "category": "Business Communication",
+      "toeic_score": 550
     }
   ],
   "vocab_bank": [
@@ -746,106 +752,124 @@
       "word": "Collaboration",
       "meaning_zh": "合作",
       "date": "2026-12-23"
+    },
+    {
+      "word": "water cooler talk",
+      "meaning_zh": "辦公室閒聊",
+      "date": "2026-12-25"
+    },
+    {
+      "word": "not only... but (also)...",
+      "meaning_zh": "不僅...而且...",
+      "date": "2026-12-25"
     }
   ],
-  "latest_topic": "Navigating Office Small Talk and Networking",
+  "latest_topic": "Navigating Office Small Talk",
   "latest_questions": [
-    "How do you usually start a conversation with someone you don't know very well?",
-    "In a professional setting, what strategies do you use to maintain a good relationship with your colleagues or clients?"
+    "What is your favorite topic to talk about when you meet someone for the first time?",
+    "If you were assigned to a new team, what would you do to build rapport with your coworkers?"
   ],
   "latest_lesson": {
-    "topic_title": "Navigating Office Small Talk and Networking",
+    "topic_title": "Navigating Office Small Talk",
     "category": "Business Communication",
-    "article": "In today’s fast-paced work environment, mastering the art of small talk is just as important as meeting your deadlines. Many employees find it nerve-wracking to initiate a conversation with colleagues or managers, especially during coffee breaks. However, not only does small talk build rapport, but it also opens doors for future collaboration. If you were to approach a coworker, a simple 'How is your week going?' can break the ice effectively. Never underestimate the power of being approachable. Should you find yourself feeling awkward, remember that most people are just as nervous as you are. Recently, our team attended a networking event where we had to strike up conversations with strangers. It was challenging, but by asking open-ended questions, we managed to connect with industry experts. Rarely do we get opportunities to expand our network in such a relaxed setting. Whether you are in the breakroom or at a professional conference, the key is to be genuine. By practicing these micro-interactions daily, you will eventually find that building professional relationships becomes second nature. Stay consistent, stay curious, and you will surely see your networking skills improve over time.",
+    "article": "In today’s fast-paced work environment, mastering the art of 'water cooler talk' is just as important as hitting your KPIs. Many professionals feel awkward when they have to chat with colleagues during coffee breaks. However, not only is small talk a great way to build rapport, but it also helps you understand the team culture better. For instance, if you are stuck in an elevator with your manager, what do you say? Instead of talking about the weather, try asking about their recent projects or weekend plans. Rarely do we realize that these casual conversations can open doors to new opportunities. Should you find yourself feeling nervous, remember that most people are just as anxious as you are. By asking open-ended questions like 'How has your week been going so far?', you can easily keep the conversation flowing. Never underestimate the power of a friendly smile and a genuine interest in others. If you want to advance your career, you must learn to balance professional tasks with social interaction. Not only will you become more likable, but you will also feel more connected to your workplace, making your daily routine much more enjoyable.",
     "vocabulary": [
       {
-        "word": "Rapport",
-        "meaning_zh": "建立關係、融洽的關係",
-        "example": "He quickly built a good rapport with his new team members."
+        "word": "water cooler talk",
+        "meaning_zh": "辦公室閒聊",
+        "example": "He doesn't really enjoy water cooler talk, preferring to focus entirely on his work."
       },
       {
-        "word": "Break the ice",
-        "meaning_zh": "打破僵局",
-        "example": "A funny joke is a great way to break the ice at the start of a meeting."
+        "word": "build rapport",
+        "meaning_zh": "建立良好關係",
+        "example": "Spending time in the breakroom is a good way to build rapport with your new colleagues."
       },
       {
-        "word": "Strike up",
-        "meaning_zh": "開始（談話或關係）",
-        "example": "It is easy to strike up a conversation with people when you are traveling."
+        "word": "open-ended",
+        "meaning_zh": "開放式的",
+        "example": "To keep the conversation going, try asking open-ended questions rather than yes-no questions."
       },
       {
-        "word": "Underestimate",
+        "word": "underestimate",
         "meaning_zh": "低估",
-        "example": "Never underestimate the importance of active listening in a negotiation."
+        "example": "Never underestimate the importance of networking in the corporate world."
       },
       {
-        "word": "Second nature",
-        "meaning_zh": "習以為常的事、第二天性",
-        "example": "Driving becomes second nature after you have practiced for a few months."
+        "word": "not only... but (also)...",
+        "meaning_zh": "不僅...而且...",
+        "example": "Not only did he finish the report early, but he also volunteered to help others."
       }
     ],
     "podcast_script": [
       {
         "speaker": "Alex",
-        "text": "Hey Maya, did you read that article about office small talk? It really hit home for me."
+        "text": "Hey Maya, I just read this article about office small talk. Do you find it hard to talk to colleagues?"
       },
       {
         "speaker": "Maya",
-        "text": "Oh, totally! I used to be so nervous about talking to my boss near the coffee machine."
+        "text": "Honestly, Alex? Sometimes. Especially when I'm super busy. But I know it's important for building rapport."
       },
       {
         "speaker": "Alex",
-        "text": "Right? The article mentioned that if you were to approach someone with a simple question, it actually breaks the ice."
+        "text": "Exactly. The article mentioned 'water cooler talk.' It's not just wasting time, right?"
       },
       {
         "speaker": "Maya",
-        "text": "Exactly. I think we often underestimate how much a quick chat can help build rapport."
+        "text": "Totally. It’s how you connect with the team. But I sometimes struggle with what to say."
       },
       {
         "speaker": "Alex",
-        "text": "Speaking of which, should you ever find yourself at a networking event, what's your go-to opener?"
+        "text": "The tip about using open-ended questions really helped me. Instead of 'Is it hot today?', try 'How is your project going?'"
       },
       {
         "speaker": "Maya",
-        "text": "I usually just ask what they are currently working on. It’s simple but works every time."
+        "text": "That's a great point. It makes the other person talk more, which takes the pressure off me."
       },
       {
         "speaker": "Alex",
-        "text": "That’s a solid tip. Rarely do I know what to say, so I end up just standing there."
+        "text": "Exactly! And did you notice the grammar tip? 'Rarely do we realize'—it sounds so professional."
       },
       {
         "speaker": "Maya",
-        "text": "Don't worry, Alex! It'll become second nature once you do it a few more times."
+        "text": "Oh, right! Inversion makes the sentence sound more formal and emphatic. I should use that more."
+      },
+      {
+        "speaker": "Alex",
+        "text": "It's all about practice. Small talk is a skill, just like anything else in business."
+      },
+      {
+        "speaker": "Maya",
+        "text": "Agreed. Let’s try to have a better conversation during our next coffee break!"
       }
     ],
     "comprehension_quiz": [
       {
-        "question": "What is the main benefit of small talk mentioned in the text?",
+        "question": "According to the article, why is small talk beneficial in the workplace?",
         "options": [
-          "It helps employees finish their deadlines faster.",
-          "It builds rapport and helps in future collaboration.",
-          "It allows employees to avoid working during coffee breaks.",
-          "It makes managers stop asking for reports."
+          "It helps employees finish their KPIs faster.",
+          "It is a way to build rapport and understand company culture.",
+          "It is the only way to get a promotion.",
+          "It allows employees to avoid talking about work."
         ],
         "correct_index": 1,
-        "explanation_zh": "文章提到小談話不僅能建立融洽關係（rapport），還能為未來的合作打開大門。"
+        "explanation_zh": "文中提到小聊不僅能建立良好關係，還能讓你更了解團隊文化。"
       },
       {
-        "question": "What does the phrase 'break the ice' mean in the context of the article?",
+        "question": "Which of the following sentences uses the inversion structure mentioned in the text?",
         "options": [
-          "To destroy office equipment.",
-          "To end a business relationship.",
-          "To make people feel more relaxed and comfortable.",
-          "To stop a conversation immediately."
+          "Rarely we do realize the importance of small talk.",
+          "We rarely do realize the importance of small talk.",
+          "Rarely do we realize the importance of small talk.",
+          "Do we rarely realize the importance of small talk?"
         ],
         "correct_index": 2,
-        "explanation_zh": "break the ice 意指「打破僵局」，讓初次見面或緊張的人們感到放鬆。"
+        "explanation_zh": "當句首使用否定副詞（如 Rarely）時，句子需要進行倒裝（Inversion），即助動詞需移至主詞前。"
       }
     ],
     "speaking_questions": [
-      "How do you usually start a conversation with someone you don't know very well?",
-      "In a professional setting, what strategies do you use to maintain a good relationship with your colleagues or clients?"
+      "What is your favorite topic to talk about when you meet someone for the first time?",
+      "If you were assigned to a new team, what would you do to build rapport with your coworkers?"
     ]
   },
-  "latest_lesson_date": "2026-12-24"
+  "latest_lesson_date": "2026-12-25"
 }
