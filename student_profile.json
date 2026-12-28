@@ -242,6 +242,12 @@
       "title": "Navigating Office Small Talk",
       "category": "Business Communication",
       "toeic_score": 550
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Navigating Office Small Talk and Networking",
+      "category": "Business Communication",
+      "toeic_score": 550
     }
   ],
   "vocab_bank": [
@@ -799,106 +805,111 @@
       "word": "Idle chatter",
       "meaning_zh": "閒聊；無意義的談話",
       "date": "2026-12-27"
+    },
+    {
+      "word": "Step out of one's comfort zone",
+      "meaning_zh": "走出舒適圈",
+      "date": "2026-12-28"
     }
   ],
-  "latest_topic": "Navigating Office Small Talk",
+  "latest_topic": "Navigating Office Small Talk and Networking",
   "latest_questions": [
-    "What do you usually talk about when you are chatting with your friends or colleagues during a coffee break?",
-    "If you were assigned to a new project team, how would you initiate a conversation with a teammate you don't know well?"
+    "What is one simple question you usually ask to start a conversation with someone you just met at a party?",
+    "If you were assigned to work with a colleague you have never spoken to, how would you initiate a professional conversation?"
   ],
   "latest_lesson": {
-    "topic_title": "Navigating Office Small Talk",
+    "topic_title": "Navigating Office Small Talk and Networking",
     "category": "Business Communication",
-    "article": "In today’s fast-paced work environment, mastering the art of small talk is surprisingly vital. Many employees view casual chats as a waste of time, but building rapport is actually a key professional skill. For instance, never had I imagined that a simple conversation by the coffee machine could lead to a major project collaboration. If I had known the importance of networking earlier, I would have been more proactive. Whether you are discussing weekend plans or the latest industry trends, the goal is to show genuine interest in your colleagues. However, striking the right balance is essential. You should avoid overly personal topics and keep the mood light. Not only does this improve office morale, but it also helps you feel more comfortable in your workplace. Remember, if you were to encounter a difficult client, having strong relationships with your team can provide the support you need. Ultimately, small talk is not just idle chatter; it is a strategic tool for career growth. By being a better listener and asking open-ended questions, you can transform brief encounters into meaningful connections that benefit your professional journey in the long run. So, next time you are at the office, don't just stare at your screen. Say hello!",
+    "article": "In today’s fast-paced work environment, mastering the art of small talk is just as important as meeting your deadlines. Many employees find it nerve-wracking to initiate a conversation with colleagues they do not know well. However, building rapport is essential for professional growth. If you were to attend a company networking event, would you walk up to a stranger and start a conversation? Not only does small talk break the ice, but it also helps you understand the company culture better. For instance, you might comment on a recent project or ask about a coworker's weekend plans. Never underestimate the power of a simple 'How is your week going?' to start a meaningful dialogue. Little do people realize that these brief interactions often lead to bigger opportunities. If you had practiced your conversational skills earlier, you might have felt more confident during last month's team meeting. Remember, communication is a skill that improves with time. Don't be afraid to step out of your comfort zone. By consistently engaging with others, you will soon find that professional networking becomes second nature. Start small, be genuine, and watch your professional circle expand steadily.",
     "vocabulary": [
       {
+        "word": "Break the ice",
+        "meaning_zh": "打破僵局",
+        "example": "He told a funny joke to break the ice at the beginning of the meeting."
+      },
+      {
         "word": "Rapport",
-        "meaning_zh": "融洽的關係；和諧的氣氛",
-        "example": "He quickly built a good rapport with his new colleagues."
+        "meaning_zh": "建立關係、融洽的關係",
+        "example": "It is important to build a good rapport with your new clients."
       },
       {
-        "word": "Proactive",
-        "meaning_zh": "主動的；積極的",
-        "example": "Companies are looking for proactive employees who can solve problems before they happen."
+        "word": "Underestimate",
+        "meaning_zh": "低估",
+        "example": "Never underestimate the importance of active listening in a conversation."
       },
       {
-        "word": "Idle chatter",
-        "meaning_zh": "閒聊；無意義的談話",
-        "example": "We shouldn't spend the whole meeting on idle chatter; we have a lot to cover."
+        "word": "Second nature",
+        "meaning_zh": "習以為常的事、第二天性",
+        "example": "Driving a car eventually becomes second nature after a few months of practice."
       },
       {
-        "word": "Open-ended",
-        "meaning_zh": "開放式的（問題）",
-        "example": "To get more information, try asking open-ended questions instead of 'yes' or 'no' questions."
-      },
-      {
-        "word": "In the long run",
-        "meaning_zh": "從長遠來看",
-        "example": "It might seem expensive now, but it will save you money in the long run."
+        "word": "Step out of one's comfort zone",
+        "meaning_zh": "走出舒適圈",
+        "example": "I had to step out of my comfort zone to give a presentation in front of the board."
       }
     ],
     "podcast_script": [
       {
         "speaker": "Alex",
-        "text": "Hey Maya, did you read that article about office small talk? It’s pretty interesting."
+        "text": "Hey Maya, I read this interesting article about office small talk today. It says it's super important for networking."
       },
       {
         "speaker": "Maya",
-        "text": "Oh, for sure! I used to think chatting by the coffee machine was just a waste of time."
+        "text": "Oh, tell me about it! I used to be so nervous about talking to people in the breakroom."
       },
       {
         "speaker": "Alex",
-        "text": "Same here. But the article says it actually helps build rapport, which is super important."
+        "text": "Same here. I always felt like I didn't know what to say to break the ice."
       },
       {
         "speaker": "Maya",
-        "text": "Exactly. Like, never had I realized how much a quick chat could lead to new opportunities."
+        "text": "Exactly. But the article mentioned that simple questions like 'How is your week?' really help."
       },
       {
         "speaker": "Alex",
-        "text": "Right? If I had known that earlier, I definitely would have talked to more people."
+        "text": "Right. It also mentioned that if you had practiced earlier, you would feel more confident now."
       },
       {
         "speaker": "Maya",
-        "text": "Well, it’s never too late to start. Just keep it light and avoid personal stuff."
+        "text": "That's a fair point. Little do people realize that these small chats lead to big career moves."
       },
       {
         "speaker": "Alex",
-        "text": "Good point. I guess the key is just being a better listener, right?"
+        "text": "I guess I really need to step out of my comfort zone more often."
       },
       {
         "speaker": "Maya",
-        "text": "Totally. Ask open-ended questions and show you actually care about what they say."
+        "text": "Definitely! Once you start doing it, it’ll eventually become second nature to you."
       }
     ],
     "comprehension_quiz": [
       {
-        "question": "According to the text, what is a benefit of small talk in the workplace?",
+        "question": "According to the article, why is small talk important in the workplace?",
         "options": [
-          "It helps employees finish their work faster.",
-          "It is a strategic tool for building professional connections.",
-          "It allows employees to avoid talking about work tasks.",
-          "It ensures that everyone has the same weekend plans."
+          "It helps you finish your deadlines faster.",
+          "It is a requirement for getting a promotion.",
+          "It helps build rapport and improve professional connections.",
+          "It allows you to avoid talking about work projects."
         ],
-        "correct_index": 1,
-        "explanation_zh": "文章指出閒聊（small talk）不僅是無意義的談話，更是建立專業連結的策略性工具。"
+        "correct_index": 2,
+        "explanation_zh": "文章提到小聊（small talk）能幫助建立融洽關係（rapport）並增進專業人脈，這是職場成長的關鍵。"
       },
       {
-        "question": "Which sentence correctly uses the grammatical structure mentioned in the text?",
+        "question": "Which sentence from the text uses an advanced grammatical inversion?",
         "options": [
-          "Never I had imagined that it would work.",
-          "Never had I imagined that it would work.",
-          "I had never imagined that it would work, had I?",
-          "Never I imagined had that it would work."
+          "Never underestimate the power of a simple question.",
+          "Little do people realize that these brief interactions lead to opportunities.",
+          "If you were to attend a networking event, would you walk up to a stranger?",
+          "Communication is a skill that improves with time."
         ],
         "correct_index": 1,
-        "explanation_zh": "當句子以否定副詞（如 Never）開頭時，必須使用倒裝句結構（助動詞 + 主詞 + 動詞）。"
+        "explanation_zh": "Little do people realize 是一個倒裝結構（Inversion），用於強調人們通常忽略某事，符合題目要求的高級語法練習。"
       }
     ],
     "speaking_questions": [
-      "What do you usually talk about when you are chatting with your friends or colleagues during a coffee break?",
-      "If you were assigned to a new project team, how would you initiate a conversation with a teammate you don't know well?"
+      "What is one simple question you usually ask to start a conversation with someone you just met at a party?",
+      "If you were assigned to work with a colleague you have never spoken to, how would you initiate a professional conversation?"
     ]
   },
-  "latest_lesson_date": "2026-12-27"
+  "latest_lesson_date": "2026-12-28"
 }
