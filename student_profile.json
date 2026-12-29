@@ -248,6 +248,12 @@
       "title": "Navigating Office Small Talk and Networking",
       "category": "Business Communication",
       "toeic_score": 550
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Navigating Office Small Talk and Networking",
+      "category": "Business & Daily Life",
+      "toeic_score": 550
     }
   ],
   "vocab_bank": [
@@ -814,102 +820,102 @@
   ],
   "latest_topic": "Navigating Office Small Talk and Networking",
   "latest_questions": [
-    "What is one simple question you usually ask to start a conversation with someone you just met at a party?",
-    "If you were assigned to work with a colleague you have never spoken to, how would you initiate a professional conversation?"
+    "What is your go-to topic when you want to start a conversation with someone you don't know well?",
+    "If you were asked to give a presentation to a new client, how would you start the conversation to build rapport?"
   ],
   "latest_lesson": {
     "topic_title": "Navigating Office Small Talk and Networking",
-    "category": "Business Communication",
-    "article": "In today’s fast-paced work environment, mastering the art of small talk is just as important as meeting your deadlines. Many employees find it nerve-wracking to initiate a conversation with colleagues they do not know well. However, building rapport is essential for professional growth. If you were to attend a company networking event, would you walk up to a stranger and start a conversation? Not only does small talk break the ice, but it also helps you understand the company culture better. For instance, you might comment on a recent project or ask about a coworker's weekend plans. Never underestimate the power of a simple 'How is your week going?' to start a meaningful dialogue. Little do people realize that these brief interactions often lead to bigger opportunities. If you had practiced your conversational skills earlier, you might have felt more confident during last month's team meeting. Remember, communication is a skill that improves with time. Don't be afraid to step out of your comfort zone. By consistently engaging with others, you will soon find that professional networking becomes second nature. Start small, be genuine, and watch your professional circle expand steadily.",
+    "category": "Business & Daily Life",
+    "article": "In the modern office, mastering small talk is more than just being polite; it is a vital networking skill. Whether you are grabbing coffee or waiting for a meeting to start, these brief conversations help build rapport with your colleagues. Often, we worry that our questions might sound awkward or too formal. However, it is better to ask a simple open-ended question than to sit in silence. For example, instead of asking 'How are you?', which usually leads to a short answer, try asking 'What are you working on this week?' or 'Do you have any fun plans for the weekend?'. If you feel nervous, remember that rarely do people judge you for trying to connect. In fact, if you had not started the conversation, they might have felt just as shy. Furthermore, not only does this improve your social life at work, but it also opens doors for future collaborations. Never underestimate the power of a friendly smile and a genuine question. By practicing these small interactions daily, you will find yourself becoming more confident in professional settings, and eventually, these chats will feel like second nature to you.",
     "vocabulary": [
       {
-        "word": "Break the ice",
-        "meaning_zh": "打破僵局",
-        "example": "He told a funny joke to break the ice at the beginning of the meeting."
+        "word": "build rapport",
+        "meaning_zh": "建立良好關係",
+        "example": "It is important to build rapport with your new clients during the first meeting."
       },
       {
-        "word": "Rapport",
-        "meaning_zh": "建立關係、融洽的關係",
-        "example": "It is important to build a good rapport with your new clients."
+        "word": "open-ended",
+        "meaning_zh": "開放式的（問題）",
+        "example": "Ask open-ended questions if you want to keep the conversation going."
       },
       {
-        "word": "Underestimate",
+        "word": "underestimate",
         "meaning_zh": "低估",
-        "example": "Never underestimate the importance of active listening in a conversation."
+        "example": "Never underestimate the importance of clear communication in the workplace."
       },
       {
-        "word": "Second nature",
-        "meaning_zh": "習以為常的事、第二天性",
-        "example": "Driving a car eventually becomes second nature after a few months of practice."
+        "word": "second nature",
+        "meaning_zh": "習以為常的事；第二天性",
+        "example": "After a few months, using the new software became second nature to the team."
       },
       {
-        "word": "Step out of one's comfort zone",
-        "meaning_zh": "走出舒適圈",
-        "example": "I had to step out of my comfort zone to give a presentation in front of the board."
+        "word": "not only... but also...",
+        "meaning_zh": "不僅...而且...",
+        "example": "He is not only a hard worker but also a great team player."
       }
     ],
     "podcast_script": [
       {
         "speaker": "Alex",
-        "text": "Hey Maya, I read this interesting article about office small talk today. It says it's super important for networking."
+        "text": "Hey Maya, do you ever find office small talk a bit stressful?"
       },
       {
         "speaker": "Maya",
-        "text": "Oh, tell me about it! I used to be so nervous about talking to people in the breakroom."
+        "text": "Oh, definitely. Sometimes I just don't know what to say at the coffee machine."
       },
       {
         "speaker": "Alex",
-        "text": "Same here. I always felt like I didn't know what to say to break the ice."
+        "text": "Same here. But I just read that asking open-ended questions really helps."
       },
       {
         "speaker": "Maya",
-        "text": "Exactly. But the article mentioned that simple questions like 'How is your week?' really help."
+        "text": "That makes sense. Like asking 'What are you working on?' instead of just saying 'Hi'."
       },
       {
         "speaker": "Alex",
-        "text": "Right. It also mentioned that if you had practiced earlier, you would feel more confident now."
+        "text": "Exactly. It's not only about being polite, but it also helps build rapport."
       },
       {
         "speaker": "Maya",
-        "text": "That's a fair point. Little do people realize that these small chats lead to big career moves."
+        "text": "I guess I've been underestimating how much those quick chats matter."
       },
       {
         "speaker": "Alex",
-        "text": "I guess I really need to step out of my comfort zone more often."
+        "text": "Right? If you hadn't started talking to me last week, we wouldn't be friends now!"
       },
       {
         "speaker": "Maya",
-        "text": "Definitely! Once you start doing it, it’ll eventually become second nature to you."
+        "text": "You're right! I'll try to make it second nature from now on."
       }
     ],
     "comprehension_quiz": [
       {
-        "question": "According to the article, why is small talk important in the workplace?",
+        "question": "According to the article, why is small talk important in the office?",
         "options": [
-          "It helps you finish your deadlines faster.",
-          "It is a requirement for getting a promotion.",
-          "It helps build rapport and improve professional connections.",
-          "It allows you to avoid talking about work projects."
-        ],
-        "correct_index": 2,
-        "explanation_zh": "文章提到小聊（small talk）能幫助建立融洽關係（rapport）並增進專業人脈，這是職場成長的關鍵。"
-      },
-      {
-        "question": "Which sentence from the text uses an advanced grammatical inversion?",
-        "options": [
-          "Never underestimate the power of a simple question.",
-          "Little do people realize that these brief interactions lead to opportunities.",
-          "If you were to attend a networking event, would you walk up to a stranger?",
-          "Communication is a skill that improves with time."
+          "It helps you finish your work faster.",
+          "It is a necessary skill for networking and building rapport.",
+          "It allows you to avoid doing difficult tasks.",
+          "It is required by the company's human resources policy."
         ],
         "correct_index": 1,
-        "explanation_zh": "Little do people realize 是一個倒裝結構（Inversion），用於強調人們通常忽略某事，符合題目要求的高級語法練習。"
+        "explanation_zh": "文章提到小聊不僅是禮貌，更是建立良好關係（rapport）與職場人脈的重要技能。"
+      },
+      {
+        "question": "Which of the following is an example of an open-ended question?",
+        "options": [
+          "Do you like coffee?",
+          "Is it raining outside?",
+          "What are your plans for the weekend?",
+          "Are you busy today?"
+        ],
+        "correct_index": 2,
+        "explanation_zh": "開放式問題（open-ended questions）通常以 What, How 等開頭，無法只用 Yes 或 No 回答，能鼓勵對方多說話。"
       }
     ],
     "speaking_questions": [
-      "What is one simple question you usually ask to start a conversation with someone you just met at a party?",
-      "If you were assigned to work with a colleague you have never spoken to, how would you initiate a professional conversation?"
+      "What is your go-to topic when you want to start a conversation with someone you don't know well?",
+      "If you were asked to give a presentation to a new client, how would you start the conversation to build rapport?"
     ]
   },
-  "latest_lesson_date": "2026-12-28"
+  "latest_lesson_date": "2026-12-29"
 }
