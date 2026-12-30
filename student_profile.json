@@ -254,6 +254,12 @@
       "title": "Navigating Office Small Talk and Networking",
       "category": "Business & Daily Life",
       "toeic_score": 550
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Navigating Office Small Talk",
+      "category": "Business Communication",
+      "toeic_score": 550
     }
   ],
   "vocab_bank": [
@@ -816,106 +822,116 @@
       "word": "Step out of one's comfort zone",
       "meaning_zh": "走出舒適圈",
       "date": "2026-12-28"
+    },
+    {
+      "word": "KPIs (Key Performance Indicators)",
+      "meaning_zh": "關鍵績效指標",
+      "date": "2026-12-30"
+    },
+    {
+      "word": "Foster",
+      "meaning_zh": "培養/促進",
+      "date": "2026-12-30"
     }
   ],
-  "latest_topic": "Navigating Office Small Talk and Networking",
+  "latest_topic": "Navigating Office Small Talk",
   "latest_questions": [
-    "What is your go-to topic when you want to start a conversation with someone you don't know well?",
-    "If you were asked to give a presentation to a new client, how would you start the conversation to build rapport?"
+    "What is your favorite way to start a conversation with someone you just met at a social event?",
+    "If you were tasked with improving communication in your office, what is one strategy you would suggest to your manager?"
   ],
   "latest_lesson": {
-    "topic_title": "Navigating Office Small Talk and Networking",
-    "category": "Business & Daily Life",
-    "article": "In the modern office, mastering small talk is more than just being polite; it is a vital networking skill. Whether you are grabbing coffee or waiting for a meeting to start, these brief conversations help build rapport with your colleagues. Often, we worry that our questions might sound awkward or too formal. However, it is better to ask a simple open-ended question than to sit in silence. For example, instead of asking 'How are you?', which usually leads to a short answer, try asking 'What are you working on this week?' or 'Do you have any fun plans for the weekend?'. If you feel nervous, remember that rarely do people judge you for trying to connect. In fact, if you had not started the conversation, they might have felt just as shy. Furthermore, not only does this improve your social life at work, but it also opens doors for future collaborations. Never underestimate the power of a friendly smile and a genuine question. By practicing these small interactions daily, you will find yourself becoming more confident in professional settings, and eventually, these chats will feel like second nature to you.",
+    "topic_title": "Navigating Office Small Talk",
+    "category": "Business Communication",
+    "article": "In today’s fast-paced work environment, mastering the art of small talk is just as vital as hitting your KPIs. Imagine you are in the breakroom, and a colleague walks in. Instead of diving straight into business, a simple 'How’s your week going?' can bridge the gap. Not only does this build rapport, but it also creates a relaxed atmosphere for collaboration. However, many professionals struggle to move beyond weather talk. If you want to sound more professional, try asking open-ended questions like, 'What are you working on these days?' or 'How did that project turn out?' These questions show genuine interest and keep the conversation flowing. Never underestimate the power of a casual chat; it is often in these moments that the most creative ideas are born. Remember, rarely do we see such effective networking happen during formal meetings. By practicing these small interactions, you can improve your confidence and foster better relationships. If you were to start a conversation today, would you feel prepared? Taking a few minutes to connect with your team is never a waste of time. It is, in fact, an investment in your workplace culture.",
     "vocabulary": [
       {
-        "word": "build rapport",
-        "meaning_zh": "建立良好關係",
-        "example": "It is important to build rapport with your new clients during the first meeting."
+        "word": "KPIs (Key Performance Indicators)",
+        "meaning_zh": "關鍵績效指標",
+        "example": "Our team is working hard to ensure we hit our quarterly KPIs."
       },
       {
-        "word": "open-ended",
-        "meaning_zh": "開放式的（問題）",
-        "example": "Ask open-ended questions if you want to keep the conversation going."
+        "word": "Build rapport",
+        "meaning_zh": "建立關係/情誼",
+        "example": "It is important to build rapport with clients before discussing contracts."
       },
       {
-        "word": "underestimate",
+        "word": "Open-ended",
+        "meaning_zh": "開放式的（無法只用是或否回答的）",
+        "example": "Try using open-ended questions to encourage your colleagues to share more information."
+      },
+      {
+        "word": "Underestimate",
         "meaning_zh": "低估",
-        "example": "Never underestimate the importance of clear communication in the workplace."
+        "example": "Never underestimate the influence of positive communication in the office."
       },
       {
-        "word": "second nature",
-        "meaning_zh": "習以為常的事；第二天性",
-        "example": "After a few months, using the new software became second nature to the team."
-      },
-      {
-        "word": "not only... but also...",
-        "meaning_zh": "不僅...而且...",
-        "example": "He is not only a hard worker but also a great team player."
+        "word": "Foster",
+        "meaning_zh": "培養/促進",
+        "example": "The manager tries to foster a supportive environment for all team members."
       }
     ],
     "podcast_script": [
       {
         "speaker": "Alex",
-        "text": "Hey Maya, do you ever find office small talk a bit stressful?"
+        "text": "Hey Maya, do you ever find office small talk a bit awkward?"
       },
       {
         "speaker": "Maya",
-        "text": "Oh, definitely. Sometimes I just don't know what to say at the coffee machine."
+        "text": "Honestly, Alex? Sometimes! It’s tough to know what to say besides talking about the weather."
       },
       {
         "speaker": "Alex",
-        "text": "Same here. But I just read that asking open-ended questions really helps."
+        "text": "Exactly. I read that asking open-ended questions is the key to building better rapport."
       },
       {
         "speaker": "Maya",
-        "text": "That makes sense. Like asking 'What are you working on?' instead of just saying 'Hi'."
+        "text": "That makes sense. Instead of 'Is it busy?', maybe 'What are you focusing on today?' works better?"
       },
       {
         "speaker": "Alex",
-        "text": "Exactly. It's not only about being polite, but it also helps build rapport."
+        "text": "Right. It shows you actually care about their work, not just making noise."
       },
       {
         "speaker": "Maya",
-        "text": "I guess I've been underestimating how much those quick chats matter."
+        "text": "True. But what if they are super busy and don't want to chat?"
       },
       {
         "speaker": "Alex",
-        "text": "Right? If you hadn't started talking to me last week, we wouldn't be friends now!"
+        "text": "Well, rarely do people mind a quick, polite question. Just keep it brief."
       },
       {
         "speaker": "Maya",
-        "text": "You're right! I'll try to make it second nature from now on."
+        "text": "Good point. I guess it’s all about finding that balance between being friendly and professional."
       }
     ],
     "comprehension_quiz": [
       {
-        "question": "According to the article, why is small talk important in the office?",
+        "question": "What is the main advice given in the article regarding small talk?",
         "options": [
-          "It helps you finish your work faster.",
-          "It is a necessary skill for networking and building rapport.",
-          "It allows you to avoid doing difficult tasks.",
-          "It is required by the company's human resources policy."
+          "Focus only on formal meeting topics.",
+          "Use open-ended questions to improve communication.",
+          "Avoid talking to colleagues to save time.",
+          "Discuss the weather to keep things professional."
         ],
         "correct_index": 1,
-        "explanation_zh": "文章提到小聊不僅是禮貌，更是建立良好關係（rapport）與職場人脈的重要技能。"
+        "explanation_zh": "文章提到使用開放式問題（open-ended questions）可以展現真誠興趣並讓對話流暢，因此選項 1 是正確的。"
       },
       {
-        "question": "Which of the following is an example of an open-ended question?",
+        "question": "Which sentence correctly uses the inversion structure mentioned in the text?",
         "options": [
-          "Do you like coffee?",
-          "Is it raining outside?",
-          "What are your plans for the weekend?",
-          "Are you busy today?"
+          "Rarely we see such effective networking.",
+          "We rarely see such effective networking.",
+          "Rarely do we see such effective networking.",
+          "Do we see rarely such effective networking."
         ],
         "correct_index": 2,
-        "explanation_zh": "開放式問題（open-ended questions）通常以 What, How 等開頭，無法只用 Yes 或 No 回答，能鼓勵對方多說話。"
+        "explanation_zh": "當句首使用否定副詞（如 Rarely）時，句子需要進行倒裝（Inversion），即助動詞 do/does 需移至主詞前。"
       }
     ],
     "speaking_questions": [
-      "What is your go-to topic when you want to start a conversation with someone you don't know well?",
-      "If you were asked to give a presentation to a new client, how would you start the conversation to build rapport?"
+      "What is your favorite way to start a conversation with someone you just met at a social event?",
+      "If you were tasked with improving communication in your office, what is one strategy you would suggest to your manager?"
     ]
   },
-  "latest_lesson_date": "2026-12-29"
+  "latest_lesson_date": "2026-12-30"
 }
