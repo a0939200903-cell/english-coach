@@ -266,6 +266,12 @@
       "title": "Navigating Office Small Talk and Networking",
       "category": "Business Communication",
       "toeic_score": 550
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Navigating Office Small Talk and Professional Boundaries",
+      "category": "Business English & Daily Conversation",
+      "toeic_score": 550
     }
   ],
   "vocab_bank": [
@@ -843,114 +849,124 @@
       "word": "Approachble",
       "meaning_zh": "平易近人的；好親近的",
       "date": "2026-12-31"
+    },
+    {
+      "word": "Trajectory",
+      "meaning_zh": "軌跡、發展路徑",
+      "date": "2027-01-01"
+    },
+    {
+      "word": "Seasoned",
+      "meaning_zh": "經驗豐富的",
+      "date": "2027-01-01"
     }
   ],
-  "latest_topic": "Navigating Office Small Talk and Networking",
+  "latest_topic": "Navigating Office Small Talk and Professional Boundaries",
   "latest_questions": [
-    "What is one simple question you can ask a new person you meet at a social gathering to start a conversation?",
-    "If you were in a meeting with a new client, what strategy would you use to build a positive relationship with them?"
+    "What is your favorite way to start a conversation with someone you just met at a social event?",
+    "How do you balance being friendly with your colleagues while still maintaining your productivity in a busy office?"
   ],
   "latest_lesson": {
-    "topic_title": "Navigating Office Small Talk and Networking",
-    "category": "Business Communication",
-    "article": "In today’s fast-paced corporate world, mastering the art of small talk is just as important as meeting your KPIs. Many employees focus solely on technical tasks, but building rapport with colleagues can significantly boost your career growth. Imagine you are at a networking event or standing by the coffee machine; instead of checking your phone, try striking up a conversation. Never had I realized how much a simple chat could open doors until I started attending these informal gatherings. If I were you, I would start by asking open-ended questions about projects or weekend plans. Not only does this show genuine interest, but it also helps you understand the company culture better. However, do not be overly aggressive with your networking. It is essential to strike a balance between being professional and approachable. If you had listened to my advice earlier, you would have felt more comfortable during yesterday's team lunch. Remember, networking is not just about exchanging business cards; it is about creating meaningful connections. By consistently practicing these interactions, you will eventually find that building professional relationships becomes second nature. Keep it light, stay curious, and you will see the positive impact on your daily work life soon.",
+    "topic_title": "Navigating Office Small Talk and Professional Boundaries",
+    "category": "Business English & Daily Conversation",
+    "article": "In today’s fast-paced work environment, mastering the art of small talk is just as crucial as meeting your project deadlines. Many employees feel awkward when they have to chat with colleagues during coffee breaks. However, building rapport is essential for a healthy team dynamic. Not only does it make the workday more enjoyable, but it also opens doors for future collaborations. The key is to keep things light and professional. Never had I realized how much a simple conversation could change a teammate's perception of me until I started practicing active listening. If I were to give advice, I would suggest focusing on neutral topics like weekend plans or shared office experiences. Should you find yourself in an uncomfortable situation, it is perfectly fine to politely excuse yourself to attend to a task. Remember, the goal is to create a friendly atmosphere without sacrificing your productivity. By balancing your focus between tasks and people, you establish yourself as someone who is both reliable and approachable. Whether you are a newcomer or a seasoned professional, refining these soft skills will undoubtedly boost your career trajectory. It is all about finding that perfect balance between being friendly and staying focused on your primary responsibilities.",
     "vocabulary": [
       {
         "word": "Rapport",
-        "meaning_zh": "融洽關係；和諧的關係",
-        "example": "It is important to build a good rapport with your new clients during the first meeting."
+        "meaning_zh": "融洽的關係",
+        "example": "Developing a good rapport with your coworkers is essential for effective teamwork."
       },
       {
-        "word": "Strike up",
-        "meaning_zh": "開始（交談、友誼等）",
-        "example": "He is very friendly and can strike up a conversation with anyone he meets."
+        "word": "Active listening",
+        "meaning_zh": "積極傾聽",
+        "example": "Active listening involves paying full attention to the speaker and providing feedback."
       },
       {
-        "word": "Open-ended",
-        "meaning_zh": "開放式的（無法用簡單是非回答的問題）",
-        "example": "To get more information, try asking open-ended questions instead of yes-no questions."
+        "word": "Approachable",
+        "meaning_zh": "平易近人的",
+        "example": "She is a very approachable manager who always listens to her team's concerns."
       },
       {
-        "word": "Second nature",
-        "meaning_zh": "習以為常的事；第二天性",
-        "example": "Driving a car eventually becomes second nature after you practice for a while."
+        "word": "Trajectory",
+        "meaning_zh": "軌跡、發展路徑",
+        "example": "His career trajectory changed significantly after he finished his MBA."
       },
       {
-        "word": "Approachble",
-        "meaning_zh": "平易近人的；好親近的",
-        "example": "The manager is very approachable, so feel free to ask her if you have any concerns."
+        "word": "Seasoned",
+        "meaning_zh": "經驗豐富的",
+        "example": "The company decided to hire a seasoned professional to lead the new project."
       }
     ],
     "podcast_script": [
       {
         "speaker": "Alex",
-        "text": "Hey Maya, I just read a piece about small talk in the office. It’s actually quite relevant for us, right?"
+        "text": "Hey Maya, do you ever find office small talk a bit stressful?"
       },
       {
         "speaker": "Maya",
-        "text": "Oh, totally! I used to think small talk was just a waste of time, but I’ve realized it’s key for networking."
+        "text": "Honestly, Alex? All the time. Sometimes I just want to finish my coffee in peace."
       },
       {
         "speaker": "Alex",
-        "text": "Exactly. The article mentioned that building rapport is just as important as hitting your KPIs."
+        "text": "I get that. But the article I read today says it is actually super important for building rapport."
       },
       {
         "speaker": "Maya",
-        "text": "That’s true. By the way, did you notice that cool grammar structure? 'Never had I realized how much a simple chat could open doors.'"
+        "text": "I guess that makes sense. It does help you connect with people outside of just talking about spreadsheets."
       },
       {
         "speaker": "Alex",
-        "text": "Yeah, it’s a bit formal, but it sounds impressive. It’s called inversion, right?"
+        "text": "Exactly. Never had I realized how much those small interactions matter until I started making an effort."
       },
       {
         "speaker": "Maya",
-        "text": "Spot on. And it also touched on conditionals, like 'If I were you, I would start by asking open-ended questions.'"
+        "text": "That is a fair point. Do you have any go-to topics for when things get awkward?"
       },
       {
         "speaker": "Alex",
-        "text": "I really need to use those more often. Sometimes I just don't know how to start a conversation with someone new."
+        "text": "I usually stick to weekend plans or maybe a quick comment about the office coffee."
       },
       {
         "speaker": "Maya",
-        "text": "Just keep it simple! Ask about their weekend or their current project. It’ll become second nature eventually."
+        "text": "Smart. Keep it neutral, right? If I were to try that, I think I would feel much more comfortable."
       },
       {
         "speaker": "Alex",
-        "text": "That makes sense. I’ll try to be more approachable at tomorrow's team meeting."
+        "text": "Totally. And if you’re busy, you can always just be polite and head back to your desk."
       },
       {
         "speaker": "Maya",
-        "text": "Good luck! I’m sure you’ll do great."
+        "text": "True. It is all about balance. Thanks for the tip, Alex!"
       }
     ],
     "comprehension_quiz": [
       {
-        "question": "According to the article, why is small talk important in a professional environment?",
+        "question": "According to the article, why is small talk important in the workplace?",
         "options": [
-          "It helps employees finish their technical tasks faster.",
-          "It is a mandatory requirement to meet KPIs.",
-          "It helps build rapport and improves career growth.",
-          "It allows employees to avoid doing actual work."
+          "It helps employees finish their tasks faster.",
+          "It is required by company policy.",
+          "It helps build rapport and improve team dynamics.",
+          "It allows employees to avoid doing their work."
         ],
         "correct_index": 2,
-        "explanation_zh": "文章提到與同事建立融洽關係（rapport）對於職業發展有很大幫助，而不僅僅是完成技術性任務。"
+        "explanation_zh": "文中提到 small talk 對於建立良好的團隊關係（rapport）至關重要，能讓工作環境更和諧。"
       },
       {
-        "question": "Which of the following describes the author's advice on networking?",
+        "question": "What does the author suggest if you feel uncomfortable during a conversation?",
         "options": [
-          "You should focus only on exchanging as many business cards as possible.",
-          "You should be aggressive to ensure people remember you.",
-          "You should avoid asking open-ended questions.",
-          "You should balance professional behavior with an approachable attitude."
+          "Stay and continue talking to be polite.",
+          "Politely excuse yourself to return to your tasks.",
+          "Change the subject to a controversial topic.",
+          "Ask the colleague to leave immediately."
         ],
-        "correct_index": 3,
-        "explanation_zh": "文章最後強調要在專業與平易近人之間取得平衡，並非只是交換名片。"
+        "correct_index": 1,
+        "explanation_zh": "文中建議若感到不自在，可以禮貌地找藉口離開去處理工作，這與選項 1 相符。"
       }
     ],
     "speaking_questions": [
-      "What is one simple question you can ask a new person you meet at a social gathering to start a conversation?",
-      "If you were in a meeting with a new client, what strategy would you use to build a positive relationship with them?"
+      "What is your favorite way to start a conversation with someone you just met at a social event?",
+      "How do you balance being friendly with your colleagues while still maintaining your productivity in a busy office?"
     ]
   },
-  "latest_lesson_date": "2026-12-31"
+  "latest_lesson_date": "2027-01-01"
 }
